@@ -5950,6 +5950,58 @@
               "parentId": "root-editors-neovim-programming-languages-support"
             },
             {
+              "id": "root-editors-neovim-programming-languages-support-alessandropietrobelli-dotnet-tree-nvim",
+              "title": "alessandropietrobelli/dotnet-tree.nvim",
+              "kind": "repo",
+              "repo": "alessandropietrobelli/dotnet-tree.nvim",
+              "url": "https://github.com/alessandropietrobelli/dotnet-tree.nvim",
+              "description": "A .NET solution explorer as a neo-tree source, showing solution folders, projects, project references and package versions, with support for many dotnet actions.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "Programming Languages Support",
+                "alessandropietrobelli/dotnet-tree.nvim"
+              ],
+              "parentId": "root-editors-neovim-programming-languages-support"
+            },
+            {
+              "id": "root-editors-neovim-programming-languages-support-alessandropietrobelli-dotnet-counters-nvim",
+              "title": "alessandropietrobelli/dotnet-counters.nvim",
+              "kind": "repo",
+              "repo": "alessandropietrobelli/dotnet-counters.nvim",
+              "url": "https://github.com/alessandropietrobelli/dotnet-counters.nvim",
+              "description": "Live .NET runtime metrics (CPU, memory, GC, exceptions, HTTP latency) drawn as graphs in a side panel that opens with nvim-dap debug sessions.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "Programming Languages Support",
+                "alessandropietrobelli/dotnet-counters.nvim"
+              ],
+              "parentId": "root-editors-neovim-programming-languages-support"
+            },
+            {
               "id": "root-editors-neovim-programming-languages-support-golang",
               "title": "Golang",
               "kind": "section",
@@ -7865,6 +7917,33 @@
                     "Programming Languages Support",
                     "Markdown and LaTeX",
                     "itsfernn/vimtex-follow"
+                  ],
+                  "parentId": "root-editors-neovim-programming-languages-support-markdown-and-latex"
+                },
+                {
+                  "id": "root-editors-neovim-programming-languages-support-markdown-and-latex-ywsrock-nvim-md-preview",
+                  "title": "ywsrock/nvim-md-preview",
+                  "kind": "repo",
+                  "repo": "ywsrock/nvim-md-preview",
+                  "url": "https://github.com/ywsrock/nvim-md-preview",
+                  "description": "Markdown preview in your browser with two-way cursor sync, Mermaid and KaTeX support, and PDF/DOCX/HTML/EPUB export.",
+                  "external": false,
+                  "sourceRepo": "rockerboo/awesome-neovim",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Neovim",
+                    "Programming Languages Support",
+                    "Markdown and LaTeX",
+                    "ywsrock/nvim-md-preview"
                   ],
                   "parentId": "root-editors-neovim-programming-languages-support-markdown-and-latex"
                 }
@@ -23298,6 +23377,32 @@
               "parentId": "root-editors-neovim-utility"
             },
             {
+              "id": "root-editors-neovim-utility-alexcloudstar-cheatsheet-nvim",
+              "title": "alexcloudstar/cheatsheet.nvim",
+              "kind": "repo",
+              "repo": "alexcloudstar/cheatsheet.nvim",
+              "url": "https://github.com/alexcloudstar/cheatsheet.nvim",
+              "description": "Telescope cheatsheet for your keybindings; look up a key by task or keyword and add your own keys.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "Utility",
+                "alexcloudstar/cheatsheet.nvim"
+              ],
+              "parentId": "root-editors-neovim-utility"
+            },
+            {
               "id": "root-editors-neovim-utility-csv-files",
               "title": "CSV Files",
               "kind": "section",
@@ -27879,6 +27984,32 @@
                 "mm4cN/nvim-conan"
               ],
               "parentId": "root-editors-neovim-dependency-management"
+            },
+            {
+              "id": "root-editors-neovim-dependency-management-alessandropietrobelli-nuget-nvim",
+              "title": "alessandropietrobelli/nuget.nvim",
+              "kind": "repo",
+              "repo": "alessandropietrobelli/nuget.nvim",
+              "url": "https://github.com/alessandropietrobelli/nuget.nvim",
+              "description": "NuGet package manager for .NET solutions.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "Dependency Management",
+                "alessandropietrobelli/nuget.nvim"
+              ],
+              "parentId": "root-editors-neovim-dependency-management"
             }
           ],
           "stars": 0,
@@ -31133,6 +31264,32 @@
               "parentId": "root-editors-neovim-scrolling"
             },
             {
+              "id": "root-editors-neovim-scrolling-lfscamargo-macscroll-nvim",
+              "title": "LFSCamargo/macscroll.nvim",
+              "kind": "repo",
+              "repo": "lfscamargo/macscroll.nvim",
+              "url": "https://github.com/lfscamargo/macscroll.nvim",
+              "description": "macOS trackpad and mouse-wheel scrolling delivered by a Darwin handler so terminals cannot drop sideways motion.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "Scrolling",
+                "LFSCamargo/macscroll.nvim"
+              ],
+              "parentId": "root-editors-neovim-scrolling"
+            },
+            {
               "id": "root-editors-neovim-scrolling-scrollbar",
               "title": "Scrollbar",
               "kind": "section",
@@ -33762,6 +33919,32 @@
               "parentId": "root-editors-neovim-editing-support"
             },
             {
+              "id": "root-editors-neovim-editing-support-longyinstudio-suda-nvim",
+              "title": "LongYinStudio/suda.nvim",
+              "kind": "repo",
+              "repo": "longyinstudio/suda.nvim",
+              "url": "https://github.com/longyinstudio/suda.nvim",
+              "description": "Transparent, \"sudo-like\" privilege elevation without virtual URI hacks.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "Editing Support",
+                "LongYinStudio/suda.nvim"
+              ],
+              "parentId": "root-editors-neovim-editing-support"
+            },
+            {
               "id": "root-editors-neovim-editing-support-comment",
               "title": "Comment",
               "kind": "section",
@@ -34896,6 +35079,32 @@
                 "Neovim",
                 "Formatting",
                 "stevearc/conform.nvim"
+              ],
+              "parentId": "root-editors-neovim-formatting"
+            },
+            {
+              "id": "root-editors-neovim-formatting-javanoo6-intellij-formatter-nvim",
+              "title": "javanoo6/intellij-formatter.nvim",
+              "kind": "repo",
+              "repo": "javanoo6/intellij-formatter.nvim",
+              "url": "https://github.com/javanoo6/intellij-formatter.nvim",
+              "description": "IntelliJ-powered formatting through conform.nvim, with EditorConfig support, Java import cleanup, and a reusable daemon.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "Formatting",
+                "javanoo6/intellij-formatter.nvim"
               ],
               "parentId": "root-editors-neovim-formatting"
             },
@@ -37425,6 +37634,32 @@
               "parentId": "root-editors-neovim-game"
             },
             {
+              "id": "root-editors-neovim-game-navasvarela-vimdojo",
+              "title": "navasvarela/vimdojo",
+              "kind": "repo",
+              "repo": "navasvarela/vimdojo",
+              "url": "https://github.com/navasvarela/vimdojo",
+              "description": "Puzzle game for learning Vim motions and workflows, scored on keystrokes against par.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "Game",
+                "navasvarela/vimdojo"
+              ],
+              "parentId": "root-editors-neovim-game"
+            },
+            {
               "id": "root-editors-neovim-game-competitive-programming",
               "title": "Competitive Programming",
               "kind": "section",
@@ -39451,6 +39686,32 @@
                 "gamjagoon/earlgrey.nvim"
               ],
               "parentId": "root-editors-neovim-pre-made-configuration"
+            },
+            {
+              "id": "root-editors-neovim-pre-made-configuration-lfscamargo-nvim-setup",
+              "title": "LFSCamargo/nvim.setup",
+              "kind": "repo",
+              "repo": "lfscamargo/nvim.setup",
+              "url": "https://github.com/lfscamargo/nvim.setup",
+              "description": "Portable config with a file tree, editor tabs, and independent AI CLI chats in one window.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "Pre-made Configuration",
+                "LFSCamargo/nvim.setup"
+              ],
+              "parentId": "root-editors-neovim-pre-made-configuration"
             }
           ],
           "stars": 0,
@@ -39920,7 +40181,7 @@
                   "sourceRepo": "rockerboo/awesome-neovim",
                   "depth": 3,
                   "children": [],
-                  "stars": 65,
+                  "stars": 64,
                   "forks": 11,
                   "language": "Nix",
                   "license": "BSD-3-Clause",
@@ -39928,8 +40189,8 @@
                     "neovim-plugins",
                     "nix-flake"
                   ],
-                  "updated": "2026-10-31T20:48:54Z",
-                  "pushed": "2026-10-31T20:48:50Z",
+                  "updated": "2026-11-07T21:03:38Z",
+                  "pushed": "2026-11-07T21:03:34Z",
                   "awesome": true,
                   "path": [
                     "Neovim",
@@ -40633,14 +40894,14 @@
               "depth": 2,
               "children": [],
               "stars": 2133,
-              "forks": 145,
+              "forks": 146,
               "language": null,
               "license": "MIT",
               "topics": [
                 "awesome",
                 "vim"
               ],
-              "updated": "2026-10-28T12:13:04Z",
+              "updated": "2026-11-04T05:29:58Z",
               "pushed": "2025-06-06T18:42:55Z",
               "awesome": true,
               "path": [
@@ -40874,8 +41135,8 @@
           "parentId": "root-editors-neovim"
         }
       ],
-      "stars": 21535,
-      "forks": 1080,
+      "stars": 21555,
+      "forks": 1085,
       "language": "Shell",
       "license": "CC0-1.0",
       "topics": [
@@ -40885,8 +41146,8 @@
         "neovim-plugins",
         "nvim-lua"
       ],
-      "updated": "2026-11-01T06:40:25Z",
-      "pushed": "2026-10-31T19:27:34Z",
+      "updated": "2026-11-08T07:57:01Z",
+      "pushed": "2026-11-08T05:25:40Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -40905,7 +41166,7 @@
       "sourceRepo": "sindresorhus/awesome",
       "depth": 1,
       "children": [],
-      "stars": 9407,
+      "stars": 9411,
       "forks": 599,
       "language": null,
       "license": "Unlicense",
@@ -40913,7 +41174,7 @@
         "awesome-list",
         "emacs"
       ],
-      "updated": "2026-11-01T06:53:28Z",
+      "updated": "2026-11-06T22:56:47Z",
       "pushed": "2026-09-02T15:57:43Z",
       "awesome": true,
       "readmeStatus": "empty",
@@ -47384,8 +47645,8 @@
           "parentId": "root-editors-visual-studio-code"
         }
       ],
-      "stars": 29184,
-      "forks": 1449,
+      "stars": 29202,
+      "forks": 1454,
       "language": "JavaScript",
       "license": "CC0-1.0",
       "topics": [
@@ -47401,7 +47662,7 @@
         "vscode-extension",
         "vscode-theme"
       ],
-      "updated": "2026-11-01T03:03:11Z",
+      "updated": "2026-11-08T07:36:18Z",
       "pushed": "2026-06-21T09:36:55Z",
       "awesome": true,
       "readmeStatus": "expanded",

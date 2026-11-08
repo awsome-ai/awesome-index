@@ -7843,7 +7843,7 @@
               "language": null,
               "license": null,
               "topics": [],
-              "updated": "2026-10-30T09:40:54Z",
+              "updated": "2026-11-03T10:39:29Z",
               "pushed": "2021-07-23T08:15:07Z",
               "awesome": true,
               "path": [
@@ -7895,7 +7895,7 @@
           "parentId": "root-front-end-development-web-performance-optimization"
         }
       ],
-      "stars": 9156,
+      "stars": 9166,
       "forks": 616,
       "language": null,
       "license": "MIT",
@@ -7907,7 +7907,7 @@
         "webperf-metrics",
         "webperformance"
       ],
-      "updated": "2026-11-01T06:53:53Z",
+      "updated": "2026-11-08T03:46:55Z",
       "pushed": "2026-10-16T03:50:58Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -8176,33 +8176,6 @@
               "url": "https://github.com/troxler/awesome-css-frameworks#class-less",
               "children": [
                 {
-                  "id": "root-front-end-development-css-frameworks-class-less-pico-css",
-                  "title": "Pico.css",
-                  "kind": "link",
-                  "repo": "",
-                  "url": "https://picocss.com/",
-                  "description": "Elegant styles for all native HTML elements, dark mode automatically enabled.",
-                  "external": true,
-                  "sourceRepo": "troxler/awesome-css-frameworks",
-                  "depth": 3,
-                  "children": [],
-                  "stars": 0,
-                  "forks": 0,
-                  "language": null,
-                  "license": null,
-                  "topics": [],
-                  "updated": null,
-                  "pushed": null,
-                  "awesome": false,
-                  "path": [
-                    "CSS",
-                    "Frameworks",
-                    "Class-less",
-                    "Pico.css"
-                  ],
-                  "parentId": "root-front-end-development-css-frameworks-class-less"
-                },
-                {
                   "id": "root-front-end-development-css-frameworks-class-less-mvp-css",
                   "title": "MVP.css",
                   "kind": "link",
@@ -8385,33 +8358,6 @@
                     "Frameworks",
                     "Very Lightweight",
                     "Picnic CSS"
-                  ],
-                  "parentId": "root-front-end-development-css-frameworks-very-lightweight"
-                },
-                {
-                  "id": "root-front-end-development-css-frameworks-very-lightweight-chota",
-                  "title": "Chota",
-                  "kind": "link",
-                  "repo": "",
-                  "url": "https://jenil.github.io/chota/",
-                  "description": "Really small CSS framework.",
-                  "external": true,
-                  "sourceRepo": "troxler/awesome-css-frameworks",
-                  "depth": 3,
-                  "children": [],
-                  "stars": 0,
-                  "forks": 0,
-                  "language": null,
-                  "license": null,
-                  "topics": [],
-                  "updated": null,
-                  "pushed": null,
-                  "awesome": false,
-                  "path": [
-                    "CSS",
-                    "Frameworks",
-                    "Very Lightweight",
-                    "Chota"
                   ],
                   "parentId": "root-front-end-development-css-frameworks-very-lightweight"
                 }
@@ -9319,6 +9265,33 @@
                   "parentId": "root-front-end-development-css-frameworks-stalled-development"
                 },
                 {
+                  "id": "root-front-end-development-css-frameworks-stalled-development-pico-css",
+                  "title": "Pico.css",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://picocss.com/",
+                  "description": "Elegant styles for all native HTML elements, dark mode automatically enabled.",
+                  "external": true,
+                  "sourceRepo": "troxler/awesome-css-frameworks",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "CSS",
+                    "Frameworks",
+                    "Stalled Development",
+                    "Pico.css"
+                  ],
+                  "parentId": "root-front-end-development-css-frameworks-stalled-development"
+                },
+                {
                   "id": "root-front-end-development-css-frameworks-stalled-development-tachyons",
                   "title": "Tachyons",
                   "kind": "link",
@@ -9369,33 +9342,6 @@
                     "Frameworks",
                     "Stalled Development",
                     "Bourbon"
-                  ],
-                  "parentId": "root-front-end-development-css-frameworks-stalled-development"
-                },
-                {
-                  "id": "root-front-end-development-css-frameworks-stalled-development-water-css",
-                  "title": "Water.css",
-                  "kind": "link",
-                  "repo": "",
-                  "url": "https://watercss.kognise.dev/",
-                  "description": "Just-add-CSS collection of styles to make simple websites just a little nicer.",
-                  "external": true,
-                  "sourceRepo": "troxler/awesome-css-frameworks",
-                  "depth": 3,
-                  "children": [],
-                  "stars": 0,
-                  "forks": 0,
-                  "language": null,
-                  "license": null,
-                  "topics": [],
-                  "updated": null,
-                  "pushed": null,
-                  "awesome": false,
-                  "path": [
-                    "CSS",
-                    "Frameworks",
-                    "Stalled Development",
-                    "Water.css"
                   ],
                   "parentId": "root-front-end-development-css-frameworks-stalled-development"
                 },
@@ -9508,6 +9454,33 @@
                   "parentId": "root-front-end-development-css-frameworks-stalled-development"
                 },
                 {
+                  "id": "root-front-end-development-css-frameworks-stalled-development-chota",
+                  "title": "Chota",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://jenil.github.io/chota/",
+                  "description": "Really small CSS framework.",
+                  "external": true,
+                  "sourceRepo": "troxler/awesome-css-frameworks",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "CSS",
+                    "Frameworks",
+                    "Stalled Development",
+                    "Chota"
+                  ],
+                  "parentId": "root-front-end-development-css-frameworks-stalled-development"
+                },
+                {
                   "id": "root-front-end-development-css-frameworks-stalled-development-blaze-ui",
                   "title": "Blaze UI",
                   "kind": "link",
@@ -9605,8 +9578,8 @@
               "parentId": "root-front-end-development-css-frameworks"
             }
           ],
-          "stars": 9568,
-          "forks": 498,
+          "stars": 9585,
+          "forks": 499,
           "language": "CSS",
           "license": null,
           "topics": [
@@ -9619,8 +9592,8 @@
             "list",
             "scss"
           ],
-          "updated": "2026-11-01T07:40:49Z",
-          "pushed": "2026-06-08T20:32:07Z",
+          "updated": "2026-11-08T06:22:48Z",
+          "pushed": "2026-11-07T21:20:23Z",
           "awesome": true,
           "readmeStatus": "expanded",
           "path": [
@@ -10784,8 +10757,8 @@
           "parentId": "root-front-end-development-css"
         }
       ],
-      "stars": 5651,
-      "forks": 457,
+      "stars": 5655,
+      "forks": 458,
       "language": null,
       "license": "CC-BY-SA-4.0",
       "topics": [
@@ -10794,7 +10767,7 @@
         "css",
         "list"
       ],
-      "updated": "2026-11-01T07:01:44Z",
+      "updated": "2026-11-05T23:39:27Z",
       "pushed": "2024-10-30T07:00:24Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -17097,8 +17070,8 @@
                   "sourceRepo": "enaqx/awesome-react",
                   "depth": 4,
                   "children": [],
-                  "stars": 48777,
-                  "forks": 3870,
+                  "stars": 48826,
+                  "forks": 3874,
                   "language": null,
                   "license": "CC0-1.0",
                   "topics": [
@@ -17108,7 +17081,7 @@
                     "react-component",
                     "react-components"
                   ],
-                  "updated": "2026-11-01T09:36:54Z",
+                  "updated": "2026-11-08T06:25:22Z",
                   "pushed": "2026-01-26T16:36:45Z",
                   "awesome": true,
                   "path": [
@@ -19481,8 +19454,8 @@
           "parentId": "root-front-end-development-react"
         }
       ],
-      "stars": 75121,
-      "forks": 7695,
+      "stars": 75212,
+      "forks": 7697,
       "language": null,
       "license": null,
       "topics": [
@@ -19497,7 +19470,7 @@
         "tutorial",
         "typescript"
       ],
-      "updated": "2026-11-01T07:40:29Z",
+      "updated": "2026-11-08T07:36:30Z",
       "pushed": "2026-09-04T01:13:20Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -25330,8 +25303,8 @@
                   "sourceRepo": "web-padawan/awesome-web-components",
                   "depth": 3,
                   "children": [],
-                  "stars": 1385,
-                  "forks": 212,
+                  "stars": 1387,
+                  "forks": 215,
                   "language": "TypeScript",
                   "license": "MIT",
                   "topics": [
@@ -25339,8 +25312,8 @@
                     "opensource",
                     "webcomponents"
                   ],
-                  "updated": "2026-11-01T04:31:55Z",
-                  "pushed": "2026-10-30T19:10:03Z",
+                  "updated": "2026-11-08T07:29:30Z",
+                  "pushed": "2026-11-06T21:56:14Z",
                   "awesome": true,
                   "path": [
                     "Web Components",
@@ -34819,8 +34792,8 @@
           "parentId": "root-front-end-development-web-components"
         }
       ],
-      "stars": 3614,
-      "forks": 217,
+      "stars": 3618,
+      "forks": 220,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -34831,7 +34804,7 @@
         "web-components",
         "webcomponents"
       ],
-      "updated": "2026-11-01T00:01:04Z",
+      "updated": "2026-11-08T05:53:55Z",
       "pushed": "2026-10-15T08:40:49Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -37954,8 +37927,8 @@
           "parentId": "root-front-end-development-angular"
         }
       ],
-      "stars": 10103,
-      "forks": 1430,
+      "stars": 10096,
+      "forks": 1434,
       "language": "HTML",
       "license": "CC0-1.0",
       "topics": [
@@ -37969,8 +37942,8 @@
         "awesome",
         "awesome-list"
       ],
-      "updated": "2026-10-31T16:38:19Z",
-      "pushed": "2026-10-31T16:38:15Z",
+      "updated": "2026-11-08T04:26:31Z",
+      "pushed": "2026-11-08T00:15:46Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -42736,7 +42709,7 @@
           "parentId": "root-front-end-development-html5"
         }
       ],
-      "stars": 2816,
+      "stars": 2820,
       "forks": 260,
       "language": null,
       "license": "MIT",
@@ -42745,7 +42718,7 @@
         "awesome-list",
         "list"
       ],
-      "updated": "2026-10-31T10:50:35Z",
+      "updated": "2026-11-05T01:26:44Z",
       "pushed": "2023-09-26T08:12:13Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -42810,15 +42783,15 @@
           "parentId": "root-front-end-development-svg"
         }
       ],
-      "stars": 4662,
-      "forks": 431,
+      "stars": 4663,
+      "forks": 441,
       "language": "Shell",
       "license": null,
       "topics": [
         "awesome-list",
         "svg"
       ],
-      "updated": "2026-11-01T07:06:05Z",
+      "updated": "2026-11-08T07:50:38Z",
       "pushed": "2026-07-16T16:17:42Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -45027,8 +45000,8 @@
           "parentId": "root-front-end-development-canvas"
         }
       ],
-      "stars": 1868,
-      "forks": 189,
+      "stars": 1869,
+      "forks": 191,
       "language": "Markdown",
       "license": "MIT",
       "topics": [
@@ -45042,7 +45015,7 @@
         "javascript",
         "particles"
       ],
-      "updated": "2026-10-26T11:52:40Z",
+      "updated": "2026-11-04T03:47:46Z",
       "pushed": "2026-06-14T09:29:51Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -73264,8 +73237,8 @@
           "parentId": "root-front-end-development-android-ui"
         }
       ],
-      "stars": 58249,
-      "forks": 10246,
+      "stars": 58354,
+      "forks": 10243,
       "language": null,
       "license": "MIT",
       "topics": [
@@ -73273,7 +73246,7 @@
         "awesome",
         "ui"
       ],
-      "updated": "2026-11-01T07:44:18Z",
+      "updated": "2026-11-08T08:31:14Z",
       "pushed": "2026-06-05T05:39:52Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -73293,12 +73266,12 @@
       "sourceRepo": "sindresorhus/awesome",
       "depth": 1,
       "children": [],
-      "stars": 11223,
+      "stars": 11225,
       "forks": 1327,
       "language": null,
       "license": null,
       "topics": [],
-      "updated": "2026-11-01T07:50:44Z",
+      "updated": "2026-11-07T07:22:10Z",
       "pushed": "2018-03-08T08:57:40Z",
       "awesome": true,
       "readmeStatus": "empty",
@@ -79625,7 +79598,7 @@
         }
       ],
       "stars": 2000,
-      "forks": 285,
+      "forks": 291,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -79637,7 +79610,7 @@
         "wai-aria",
         "wcag"
       ],
-      "updated": "2026-10-30T16:07:51Z",
+      "updated": "2026-11-08T08:03:46Z",
       "pushed": "2026-08-03T22:10:04Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -83136,7 +83109,7 @@
           "parentId": "root-front-end-development-d3"
         }
       ],
-      "stars": 5325,
+      "stars": 5323,
       "forks": 312,
       "language": null,
       "license": "NOASSERTION",
@@ -83147,7 +83120,7 @@
         "javascript",
         "maps"
       ],
-      "updated": "2026-10-31T13:58:26Z",
+      "updated": "2026-11-05T22:21:00Z",
       "pushed": "2023-01-13T16:10:34Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -87245,8 +87218,8 @@
           "parentId": "root-front-end-development-emails"
         }
       ],
-      "stars": 2768,
-      "forks": 272,
+      "stars": 2769,
+      "forks": 275,
       "language": null,
       "license": null,
       "topics": [
@@ -87261,7 +87234,7 @@
         "jdion",
         "responsive-email"
       ],
-      "updated": "2026-10-29T21:36:16Z",
+      "updated": "2026-11-05T21:20:12Z",
       "pushed": "2024-10-03T21:09:35Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -87932,7 +87905,7 @@
         "javascript",
         "jquery"
       ],
-      "updated": "2026-10-26T12:02:15Z",
+      "updated": "2026-11-02T14:35:29Z",
       "pushed": "2026-01-01T15:37:15Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -91423,8 +91396,8 @@
           "parentId": "root-front-end-development-web-audio"
         }
       ],
-      "stars": 1406,
-      "forks": 172,
+      "stars": 1405,
+      "forks": 180,
       "language": null,
       "license": null,
       "topics": [
@@ -91435,7 +91408,7 @@
         "midi",
         "webaudio"
       ],
-      "updated": "2026-10-30T06:03:25Z",
+      "updated": "2026-11-05T00:39:27Z",
       "pushed": "2026-10-26T08:37:45Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -95997,8 +95970,8 @@
           "parentId": "root-front-end-development-static-website-services"
         }
       ],
-      "stars": 1993,
-      "forks": 191,
+      "stars": 1995,
+      "forks": 192,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -96006,7 +95979,7 @@
         "awesome-list",
         "list"
       ],
-      "updated": "2026-10-28T23:33:06Z",
+      "updated": "2026-11-02T11:15:52Z",
       "pushed": "2026-04-20T16:35:39Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -96821,12 +96794,12 @@
           "parentId": "root-front-end-development-cycle-js"
         }
       ],
-      "stars": 822,
+      "stars": 820,
       "forks": 70,
       "language": null,
       "license": null,
       "topics": [],
-      "updated": "2026-09-28T07:19:59Z",
+      "updated": "2026-11-02T19:59:12Z",
       "pushed": "2026-09-28T07:19:54Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -96940,7 +96913,7 @@
       "language": null,
       "license": null,
       "topics": [],
-      "updated": "2026-09-20T00:00:41Z",
+      "updated": "2026-11-08T07:50:55Z",
       "pushed": "2022-06-25T03:10:05Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -100956,8 +100929,8 @@
                   "sourceRepo": "vuejs/awesome-vue",
                   "depth": 3,
                   "children": [],
-                  "stars": 17287,
-                  "forks": 1339,
+                  "stars": 17285,
+                  "forks": 1341,
                   "language": "JavaScript",
                   "license": "MIT",
                   "topics": [
@@ -100966,7 +100939,7 @@
                     "vite",
                     "vitejs"
                   ],
-                  "updated": "2026-11-01T06:45:08Z",
+                  "updated": "2026-11-07T11:39:33Z",
                   "pushed": "2026-02-04T13:10:54Z",
                   "awesome": true,
                   "path": [
@@ -101535,6 +101508,33 @@
                     "Resources",
                     "External Resources",
                     "TODOvue Blog"
+                  ],
+                  "parentId": "root-front-end-development-vue-js-resources-external-resources"
+                },
+                {
+                  "id": "root-front-end-development-vue-js-resources-external-resources-frontendatlas-vue-interview-questions",
+                  "title": "FrontendAtlas Vue Interview Questions",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://frontendatlas.com/vue/interview-questions",
+                  "description": "Vue interview questions with explained answers and runnable examples; free to read, some coding exercises are paid.",
+                  "external": true,
+                  "sourceRepo": "vuejs/awesome-vue",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Vue.js",
+                    "Resources",
+                    "External Resources",
+                    "FrontendAtlas Vue Interview Questions"
                   ],
                   "parentId": "root-front-end-development-vue-js-resources-external-resources"
                 }
@@ -111209,6 +111209,60 @@
                     "vixl"
                   ],
                   "parentId": "root-front-end-development-vue-js-projects-using-vue-js-open-source"
+                },
+                {
+                  "id": "root-front-end-development-vue-js-projects-using-vue-js-open-source-oxynote",
+                  "title": "Oxynote",
+                  "kind": "repo",
+                  "repo": "oxynote/oxynote",
+                  "url": "https://github.com/oxynote/oxynote",
+                  "description": "Self-hosted collaborative documentation built with Nuxt 4, Tiptap and Yjs: live Prometheus charts as editor blocks, draft reviews with visual diffs, and an Electron desktop build.",
+                  "external": false,
+                  "sourceRepo": "vuejs/awesome-vue",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Vue.js",
+                    "Projects Using Vue.js",
+                    "Open Source",
+                    "Oxynote"
+                  ],
+                  "parentId": "root-front-end-development-vue-js-projects-using-vue-js-open-source"
+                },
+                {
+                  "id": "root-front-end-development-vue-js-projects-using-vue-js-open-source-edgechat",
+                  "title": "EdgeChat",
+                  "kind": "repo",
+                  "repo": "aozorae/edgechat",
+                  "url": "https://github.com/aozorae/edgechat",
+                  "description": "Open-source team chat built with Vue 3, Vite, and Cloudflare Workers, with group and direct messages, Telegram bridging, file sharing, and WebRTC voice calls.",
+                  "external": false,
+                  "sourceRepo": "vuejs/awesome-vue",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Vue.js",
+                    "Projects Using Vue.js",
+                    "Open Source",
+                    "EdgeChat"
+                  ],
+                  "parentId": "root-front-end-development-vue-js-projects-using-vue-js-open-source"
                 }
               ],
               "stars": 0,
@@ -111393,33 +111447,6 @@
                     "Projects Using Vue.js",
                     "Commercial Products",
                     "Moonitor"
-                  ],
-                  "parentId": "root-front-end-development-vue-js-projects-using-vue-js-commercial-products"
-                },
-                {
-                  "id": "root-front-end-development-vue-js-projects-using-vue-js-commercial-products-deskree",
-                  "title": "Deskree",
-                  "kind": "link",
-                  "repo": "",
-                  "url": "https://deskree.com/",
-                  "description": "Online collaboration platform that combines Ideas, Tasks, and Issues in one place.",
-                  "external": true,
-                  "sourceRepo": "vuejs/awesome-vue",
-                  "depth": 3,
-                  "children": [],
-                  "stars": 0,
-                  "forks": 0,
-                  "language": null,
-                  "license": null,
-                  "topics": [],
-                  "updated": null,
-                  "pushed": null,
-                  "awesome": false,
-                  "path": [
-                    "Vue.js",
-                    "Projects Using Vue.js",
-                    "Commercial Products",
-                    "Deskree"
                   ],
                   "parentId": "root-front-end-development-vue-js-projects-using-vue-js-commercial-products"
                 },
@@ -111640,33 +111667,6 @@
                   "parentId": "root-front-end-development-vue-js-projects-using-vue-js-commercial-products"
                 },
                 {
-                  "id": "root-front-end-development-vue-js-projects-using-vue-js-commercial-products-he3",
-                  "title": "He3",
-                  "kind": "link",
-                  "repo": "",
-                  "url": "https://he3.app",
-                  "description": "Free and Modern Developer Utilities Toolbox.",
-                  "external": true,
-                  "sourceRepo": "vuejs/awesome-vue",
-                  "depth": 3,
-                  "children": [],
-                  "stars": 0,
-                  "forks": 0,
-                  "language": null,
-                  "license": null,
-                  "topics": [],
-                  "updated": null,
-                  "pushed": null,
-                  "awesome": false,
-                  "path": [
-                    "Vue.js",
-                    "Projects Using Vue.js",
-                    "Commercial Products",
-                    "He3"
-                  ],
-                  "parentId": "root-front-end-development-vue-js-projects-using-vue-js-commercial-products"
-                },
-                {
                   "id": "root-front-end-development-vue-js-projects-using-vue-js-commercial-products-runjs",
                   "title": "RunJS",
                   "kind": "link",
@@ -111771,6 +111771,33 @@
                     "Projects Using Vue.js",
                     "Commercial Products",
                     "Fynk"
+                  ],
+                  "parentId": "root-front-end-development-vue-js-projects-using-vue-js-commercial-products"
+                },
+                {
+                  "id": "root-front-end-development-vue-js-projects-using-vue-js-commercial-products-beekeeper-studio",
+                  "title": "Beekeeper Studio",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://www.beekeeperstudio.io",
+                  "description": "Cross-platform SQL editor and database client built with Vue.js and Electron, with a free open-source Community Edition.",
+                  "external": true,
+                  "sourceRepo": "vuejs/awesome-vue",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Vue.js",
+                    "Projects Using Vue.js",
+                    "Commercial Products",
+                    "Beekeeper Studio"
                   ],
                   "parentId": "root-front-end-development-vue-js-projects-using-vue-js-commercial-products"
                 }
@@ -113446,33 +113473,6 @@
                   "parentId": "root-front-end-development-vue-js-projects-using-vue-js-apps-websites"
                 },
                 {
-                  "id": "root-front-end-development-vue-js-projects-using-vue-js-apps-websites-gamevix",
-                  "title": "GameVix",
-                  "kind": "link",
-                  "repo": "",
-                  "url": "https://www.gamevix.com/",
-                  "description": "Swap your used video game discs with others, hassle free. PWA with Material Design.",
-                  "external": true,
-                  "sourceRepo": "vuejs/awesome-vue",
-                  "depth": 3,
-                  "children": [],
-                  "stars": 0,
-                  "forks": 0,
-                  "language": null,
-                  "license": null,
-                  "topics": [],
-                  "updated": null,
-                  "pushed": null,
-                  "awesome": false,
-                  "path": [
-                    "Vue.js",
-                    "Projects Using Vue.js",
-                    "Apps/Websites",
-                    "GameVix"
-                  ],
-                  "parentId": "root-front-end-development-vue-js-projects-using-vue-js-apps-websites"
-                },
-                {
                   "id": "root-front-end-development-vue-js-projects-using-vue-js-apps-websites-vivifyscrum",
                   "title": "VivifyScrum",
                   "kind": "link",
@@ -115093,33 +115093,6 @@
                   "parentId": "root-front-end-development-vue-js-projects-using-vue-js-apps-websites"
                 },
                 {
-                  "id": "root-front-end-development-vue-js-projects-using-vue-js-apps-websites-narrandum",
-                  "title": "Narrandum",
-                  "kind": "link",
-                  "repo": "",
-                  "url": "https://narrandum.com",
-                  "description": "Customer journey mapping tool built using Vue.js, Vuetify, and Feathersjs",
-                  "external": true,
-                  "sourceRepo": "vuejs/awesome-vue",
-                  "depth": 3,
-                  "children": [],
-                  "stars": 0,
-                  "forks": 0,
-                  "language": null,
-                  "license": null,
-                  "topics": [],
-                  "updated": null,
-                  "pushed": null,
-                  "awesome": false,
-                  "path": [
-                    "Vue.js",
-                    "Projects Using Vue.js",
-                    "Apps/Websites",
-                    "Narrandum"
-                  ],
-                  "parentId": "root-front-end-development-vue-js-projects-using-vue-js-apps-websites"
-                },
-                {
                   "id": "root-front-end-development-vue-js-projects-using-vue-js-apps-websites-goonlinetools-com",
                   "title": "goonlinetools.com",
                   "kind": "link",
@@ -115471,33 +115444,6 @@
                   "parentId": "root-front-end-development-vue-js-projects-using-vue-js-apps-websites"
                 },
                 {
-                  "id": "root-front-end-development-vue-js-projects-using-vue-js-apps-websites-darwin-analytics",
-                  "title": "Darwin Analytics",
-                  "kind": "link",
-                  "repo": "",
-                  "url": "https://www.darwin.so",
-                  "description": "Tool for measuring and optimizing your site. Built with Vue3 and Vite.",
-                  "external": true,
-                  "sourceRepo": "vuejs/awesome-vue",
-                  "depth": 3,
-                  "children": [],
-                  "stars": 0,
-                  "forks": 0,
-                  "language": null,
-                  "license": null,
-                  "topics": [],
-                  "updated": null,
-                  "pushed": null,
-                  "awesome": false,
-                  "path": [
-                    "Vue.js",
-                    "Projects Using Vue.js",
-                    "Apps/Websites",
-                    "Darwin Analytics"
-                  ],
-                  "parentId": "root-front-end-development-vue-js-projects-using-vue-js-apps-websites"
-                },
-                {
                   "id": "root-front-end-development-vue-js-projects-using-vue-js-apps-websites-scrumfast",
                   "title": "Scrumfast",
                   "kind": "link",
@@ -115714,6 +115660,33 @@
                   "parentId": "root-front-end-development-vue-js-projects-using-vue-js-apps-websites"
                 },
                 {
+                  "id": "root-front-end-development-vue-js-projects-using-vue-js-apps-websites-a11ykit",
+                  "title": "A11yKit",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://a11ykit.site",
+                  "description": "15 free, client-side web accessibility and WCAG 2.2 testing tools with zero code uploads.",
+                  "external": true,
+                  "sourceRepo": "vuejs/awesome-vue",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Vue.js",
+                    "Projects Using Vue.js",
+                    "Apps/Websites",
+                    "A11yKit"
+                  ],
+                  "parentId": "root-front-end-development-vue-js-projects-using-vue-js-apps-websites"
+                },
+                {
                   "id": "root-front-end-development-vue-js-projects-using-vue-js-apps-websites-shiko",
                   "title": "Shiko",
                   "kind": "link",
@@ -115818,6 +115791,33 @@
                     "Projects Using Vue.js",
                     "Apps/Websites",
                     "Obolus"
+                  ],
+                  "parentId": "root-front-end-development-vue-js-projects-using-vue-js-apps-websites"
+                },
+                {
+                  "id": "root-front-end-development-vue-js-projects-using-vue-js-apps-websites-remove-audio-tools",
+                  "title": "Remove Audio Tools",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://remove-audio.com/tools",
+                  "description": "Over 30 free browser tools for video and audio (convert, compress, extract MP3, make GIFs, separate voice and music with AI) that process files on the device with FFmpeg.wasm and WebGPU. Built with Nuxt and Vue.",
+                  "external": true,
+                  "sourceRepo": "vuejs/awesome-vue",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Vue.js",
+                    "Projects Using Vue.js",
+                    "Apps/Websites",
+                    "Remove Audio Tools"
                   ],
                   "parentId": "root-front-end-development-vue-js-projects-using-vue-js-apps-websites"
                 }
@@ -116568,33 +116568,6 @@
                     "Projects Using Vue.js",
                     "Enterprise Usage",
                     "ZenMate"
-                  ],
-                  "parentId": "root-front-end-development-vue-js-projects-using-vue-js-enterprise-usage"
-                },
-                {
-                  "id": "root-front-end-development-vue-js-projects-using-vue-js-enterprise-usage-codeship",
-                  "title": "Codeship",
-                  "kind": "link",
-                  "repo": "",
-                  "url": "https://blog.codeship.com/consider-vuejs-next-web-project/",
-                  "description": "",
-                  "external": true,
-                  "sourceRepo": "vuejs/awesome-vue",
-                  "depth": 3,
-                  "children": [],
-                  "stars": 0,
-                  "forks": 0,
-                  "language": null,
-                  "license": null,
-                  "topics": [],
-                  "updated": null,
-                  "pushed": null,
-                  "awesome": false,
-                  "path": [
-                    "Vue.js",
-                    "Projects Using Vue.js",
-                    "Enterprise Usage",
-                    "Codeship"
                   ],
                   "parentId": "root-front-end-development-vue-js-projects-using-vue-js-enterprise-usage"
                 },
@@ -118253,6 +118226,34 @@
                         "Frameworks",
                         "Responsive",
                         "Nuxt UI"
+                      ],
+                      "parentId": "root-front-end-development-vue-js-components-and-libraries-frameworks-responsive"
+                    },
+                    {
+                      "id": "root-front-end-development-vue-js-components-and-libraries-frameworks-responsive-openvue",
+                      "title": "OpenVue",
+                      "kind": "repo",
+                      "repo": "openvi-foundation/openvue",
+                      "url": "https://github.com/openvi-foundation/openvue",
+                      "description": "MIT-licensed Vue 3 UI component library with a complete set of themable components, forked from PrimeVue 4.5.5.",
+                      "external": false,
+                      "sourceRepo": "vuejs/awesome-vue",
+                      "depth": 4,
+                      "children": [],
+                      "stars": 0,
+                      "forks": 0,
+                      "language": null,
+                      "license": null,
+                      "topics": [],
+                      "updated": null,
+                      "pushed": null,
+                      "awesome": false,
+                      "path": [
+                        "Vue.js",
+                        "Components & Libraries",
+                        "Frameworks",
+                        "Responsive",
+                        "OpenVue"
                       ],
                       "parentId": "root-front-end-development-vue-js-components-and-libraries-frameworks-responsive"
                     }
@@ -122648,6 +122649,34 @@
                         "UI Components",
                         "Charts",
                         "vue-speedometer"
+                      ],
+                      "parentId": "root-front-end-development-vue-js-components-and-libraries-ui-components-charts"
+                    },
+                    {
+                      "id": "root-front-end-development-vue-js-components-and-libraries-ui-components-charts-tradecanvas",
+                      "title": "TradeCanvas",
+                      "kind": "repo",
+                      "repo": "bonguynvan/tradecanvas",
+                      "url": "https://github.com/bonguynvan/tradecanvas",
+                      "description": "Vue 3 component for trading charts: candlesticks to Renko, 111 indicators, drawing tools and live exchange feeds.",
+                      "external": false,
+                      "sourceRepo": "vuejs/awesome-vue",
+                      "depth": 4,
+                      "children": [],
+                      "stars": 0,
+                      "forks": 0,
+                      "language": null,
+                      "license": null,
+                      "topics": [],
+                      "updated": null,
+                      "pushed": null,
+                      "awesome": false,
+                      "path": [
+                        "Vue.js",
+                        "Components & Libraries",
+                        "UI Components",
+                        "Charts",
+                        "TradeCanvas"
                       ],
                       "parentId": "root-front-end-development-vue-js-components-and-libraries-ui-components-charts"
                     }
@@ -127255,6 +127284,35 @@
                             "kokey"
                           ],
                           "parentId": "root-front-end-development-vue-js-components-and-libraries-ui-components-form-miscellaneous"
+                        },
+                        {
+                          "id": "root-front-end-development-vue-js-components-and-libraries-ui-components-form-miscellaneous-file-viewer",
+                          "title": "File Viewer",
+                          "kind": "repo",
+                          "repo": "flyfish-dev/file-viewer",
+                          "url": "https://github.com/flyfish-dev/file-viewer",
+                          "description": "Vue 3 file-preview component with lazy renderer presets covering 275 registered extensions, including experimental formats, across Office, PDF, CAD, 3D models, and archives.",
+                          "external": false,
+                          "sourceRepo": "vuejs/awesome-vue",
+                          "depth": 5,
+                          "children": [],
+                          "stars": 0,
+                          "forks": 0,
+                          "language": null,
+                          "license": null,
+                          "topics": [],
+                          "updated": null,
+                          "pushed": null,
+                          "awesome": false,
+                          "path": [
+                            "Vue.js",
+                            "Components & Libraries",
+                            "UI Components",
+                            "Form",
+                            "Miscellaneous",
+                            "File Viewer"
+                          ],
+                          "parentId": "root-front-end-development-vue-js-components-and-libraries-ui-components-form-miscellaneous"
                         }
                       ],
                       "stars": 0,
@@ -127436,6 +127494,34 @@
                         "UI Components",
                         "Canvas",
                         "vue3-signature"
+                      ],
+                      "parentId": "root-front-end-development-vue-js-components-and-libraries-ui-components-canvas"
+                    },
+                    {
+                      "id": "root-front-end-development-vue-js-components-and-libraries-ui-components-canvas-kritzel",
+                      "title": "kritzel",
+                      "kind": "repo",
+                      "repo": "kasual1/kritzel",
+                      "url": "https://github.com/kasual1/kritzel",
+                      "description": "Infinite canvas component library for Vue.",
+                      "external": false,
+                      "sourceRepo": "vuejs/awesome-vue",
+                      "depth": 4,
+                      "children": [],
+                      "stars": 0,
+                      "forks": 0,
+                      "language": null,
+                      "license": null,
+                      "topics": [],
+                      "updated": null,
+                      "pushed": null,
+                      "awesome": false,
+                      "path": [
+                        "Vue.js",
+                        "Components & Libraries",
+                        "UI Components",
+                        "Canvas",
+                        "kritzel"
                       ],
                       "parentId": "root-front-end-development-vue-js-components-and-libraries-ui-components-canvas"
                     }
@@ -128061,6 +128147,34 @@
                         "UI Utilities",
                         "Form",
                         "Formisch"
+                      ],
+                      "parentId": "root-front-end-development-vue-js-components-and-libraries-ui-utilities-form"
+                    },
+                    {
+                      "id": "root-front-end-development-vue-js-components-and-libraries-ui-utilities-form-formhaus",
+                      "title": "Formhaus",
+                      "kind": "repo",
+                      "repo": "formhaus-dev/formhaus",
+                      "url": "https://github.com/formhaus-dev/formhaus",
+                      "description": "Forms from one JSON definition for Vue and React.",
+                      "external": false,
+                      "sourceRepo": "vuejs/awesome-vue",
+                      "depth": 4,
+                      "children": [],
+                      "stars": 0,
+                      "forks": 0,
+                      "language": null,
+                      "license": null,
+                      "topics": [],
+                      "updated": null,
+                      "pushed": null,
+                      "awesome": false,
+                      "path": [
+                        "Vue.js",
+                        "Components & Libraries",
+                        "UI Utilities",
+                        "Form",
+                        "Formhaus"
                       ],
                       "parentId": "root-front-end-development-vue-js-components-and-libraries-ui-utilities-form"
                     },
@@ -130815,6 +130929,34 @@
                         "@i18n-micro/vue"
                       ],
                       "parentId": "root-front-end-development-vue-js-components-and-libraries-utilities-i18n"
+                    },
+                    {
+                      "id": "root-front-end-development-vue-js-components-and-libraries-utilities-i18n-lingui",
+                      "title": "Lingui",
+                      "kind": "link",
+                      "repo": "",
+                      "url": "https://lingui.dev/tutorials/vue",
+                      "description": "Internationalization for Vue 3. Write messages in plain language right in your templates, and Lingui takes care of the rest.",
+                      "external": true,
+                      "sourceRepo": "vuejs/awesome-vue",
+                      "depth": 4,
+                      "children": [],
+                      "stars": 0,
+                      "forks": 0,
+                      "language": null,
+                      "license": null,
+                      "topics": [],
+                      "updated": null,
+                      "pushed": null,
+                      "awesome": false,
+                      "path": [
+                        "Vue.js",
+                        "Components & Libraries",
+                        "Utilities",
+                        "i18n",
+                        "Lingui"
+                      ],
+                      "parentId": "root-front-end-development-vue-js-components-and-libraries-utilities-i18n"
                     }
                   ],
                   "stars": 0,
@@ -131082,6 +131224,34 @@
                         "Utilities",
                         "State Management",
                         "Stan"
+                      ],
+                      "parentId": "root-front-end-development-vue-js-components-and-libraries-utilities-state-management"
+                    },
+                    {
+                      "id": "root-front-end-development-vue-js-components-and-libraries-utilities-state-management-vue-qs",
+                      "title": "vue-qs",
+                      "kind": "repo",
+                      "repo": "iamsomraj/vue-qs",
+                      "url": "https://github.com/iamsomraj/vue-qs",
+                      "description": "Type-safe URL query state for Vue 3 and Nuxt, a port of nuqs. Writable refs synced with the search params, with typed parsers, batching and throttling.",
+                      "external": false,
+                      "sourceRepo": "vuejs/awesome-vue",
+                      "depth": 4,
+                      "children": [],
+                      "stars": 0,
+                      "forks": 0,
+                      "language": null,
+                      "license": null,
+                      "topics": [],
+                      "updated": null,
+                      "pushed": null,
+                      "awesome": false,
+                      "path": [
+                        "Vue.js",
+                        "Components & Libraries",
+                        "Utilities",
+                        "State Management",
+                        "vue-qs"
                       ],
                       "parentId": "root-front-end-development-vue-js-components-and-libraries-utilities-state-management"
                     },
@@ -132822,6 +132992,34 @@
                         "vue-flow-vis"
                       ],
                       "parentId": "root-front-end-development-vue-js-components-and-libraries-dev-tools-inspect"
+                    },
+                    {
+                      "id": "root-front-end-development-vue-js-components-and-libraries-dev-tools-inspect-vue-why-render",
+                      "title": "vue-why-render",
+                      "kind": "repo",
+                      "repo": "dadashi44/vue-why-render",
+                      "url": "https://github.com/dadashi44/vue-why-render",
+                      "description": "shows why Vue 3 components re-render: highlights renders on the page and names the cause (props, state, Pinia stores, route changes, computeds), with a panel and a Nuxt module.",
+                      "external": false,
+                      "sourceRepo": "vuejs/awesome-vue",
+                      "depth": 4,
+                      "children": [],
+                      "stars": 0,
+                      "forks": 0,
+                      "language": null,
+                      "license": null,
+                      "topics": [],
+                      "updated": null,
+                      "pushed": null,
+                      "awesome": false,
+                      "path": [
+                        "Vue.js",
+                        "Components & Libraries",
+                        "Dev Tools",
+                        "Inspect",
+                        "vue-why-render"
+                      ],
+                      "parentId": "root-front-end-development-vue-js-components-and-libraries-dev-tools-inspect"
                     }
                   ],
                   "stars": 0,
@@ -134117,13 +134315,13 @@
           "parentId": "root-front-end-development-vue-js"
         }
       ],
-      "stars": 73493,
-      "forks": 9487,
+      "stars": 73482,
+      "forks": 9496,
       "language": null,
       "license": "MIT",
       "topics": [],
-      "updated": "2026-10-31T22:57:58Z",
-      "pushed": "2026-10-19T10:49:59Z",
+      "updated": "2026-11-07T11:38:48Z",
+      "pushed": "2026-11-03T16:02:10Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -137644,8 +137842,8 @@
           "parentId": "root-front-end-development-charting"
         }
       ],
-      "stars": 2120,
-      "forks": 119,
+      "stars": 2121,
+      "forks": 120,
       "language": null,
       "license": "MIT",
       "topics": [
@@ -137655,7 +137853,7 @@
         "javascript",
         "open-source"
       ],
-      "updated": "2026-10-19T15:14:23Z",
+      "updated": "2026-11-02T06:09:43Z",
       "pushed": "2024-02-18T16:12:11Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -138181,8 +138379,8 @@
               "sourceRepo": "candelibas/awesome-ionic",
               "depth": 2,
               "children": [],
-              "stars": 641,
-              "forks": 61,
+              "stars": 640,
+              "forks": 66,
               "language": "HTML",
               "license": "CC0-1.0",
               "topics": [
@@ -138192,7 +138390,7 @@
                 "capacitor-plugin",
                 "ionic"
               ],
-              "updated": "2026-10-31T13:53:21Z",
+              "updated": "2026-11-02T18:12:45Z",
               "pushed": "2026-10-30T12:58:17Z",
               "awesome": true,
               "path": [
@@ -150862,15 +151060,15 @@
           "parentId": "root-front-end-development-chrome-devtools"
         }
       ],
-      "stars": 7187,
-      "forks": 453,
+      "stars": 7200,
+      "forks": 454,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
         "awesome",
         "awesome-list"
       ],
-      "updated": "2026-11-01T06:57:26Z",
+      "updated": "2026-11-08T08:18:27Z",
       "pushed": "2026-10-06T23:24:39Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -152179,7 +152377,7 @@
           "parentId": "root-front-end-development-draft-js"
         }
       ],
-      "stars": 2523,
+      "stars": 2524,
       "forks": 135,
       "language": null,
       "license": null,
@@ -152189,7 +152387,7 @@
         "draft-js",
         "list"
       ],
-      "updated": "2026-10-26T11:48:29Z",
+      "updated": "2026-11-02T04:24:43Z",
       "pushed": "2022-05-04T08:19:29Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -153065,13 +153263,13 @@
               "sourceRepo": "talater/awesome-service-workers",
               "depth": 2,
               "children": [],
-              "stars": 1582,
-              "forks": 95,
+              "stars": 1583,
+              "forks": 97,
               "language": null,
               "license": "CC0-1.0",
               "topics": [],
-              "updated": "2026-11-01T05:29:18Z",
-              "pushed": "2021-01-13T09:19:12Z",
+              "updated": "2026-11-07T23:52:28Z",
+              "pushed": "2026-11-06T14:37:09Z",
               "awesome": true,
               "path": [
                 "Service Workers",
@@ -153091,13 +153289,13 @@
               "sourceRepo": "talater/awesome-service-workers",
               "depth": 2,
               "children": [],
-              "stars": 1582,
-              "forks": 95,
+              "stars": 1583,
+              "forks": 97,
               "language": null,
               "license": "CC0-1.0",
               "topics": [],
-              "updated": "2026-11-01T05:29:18Z",
-              "pushed": "2021-01-13T09:19:12Z",
+              "updated": "2026-11-07T23:52:28Z",
+              "pushed": "2026-11-06T14:37:09Z",
               "awesome": true,
               "path": [
                 "Service Workers",
@@ -153117,13 +153315,13 @@
               "sourceRepo": "talater/awesome-service-workers",
               "depth": 2,
               "children": [],
-              "stars": 1582,
-              "forks": 95,
+              "stars": 1583,
+              "forks": 97,
               "language": null,
               "license": "CC0-1.0",
               "topics": [],
-              "updated": "2026-11-01T05:29:18Z",
-              "pushed": "2021-01-13T09:19:12Z",
+              "updated": "2026-11-07T23:52:28Z",
+              "pushed": "2026-11-06T14:37:09Z",
               "awesome": true,
               "path": [
                 "Service Workers",
@@ -153143,13 +153341,13 @@
               "sourceRepo": "talater/awesome-service-workers",
               "depth": 2,
               "children": [],
-              "stars": 1582,
-              "forks": 95,
+              "stars": 1583,
+              "forks": 97,
               "language": null,
               "license": "CC0-1.0",
               "topics": [],
-              "updated": "2026-11-01T05:29:18Z",
-              "pushed": "2021-01-13T09:19:12Z",
+              "updated": "2026-11-07T23:52:28Z",
+              "pushed": "2026-11-06T14:37:09Z",
               "awesome": true,
               "path": [
                 "Service Workers",
@@ -153169,13 +153367,13 @@
               "sourceRepo": "talater/awesome-service-workers",
               "depth": 2,
               "children": [],
-              "stars": 1582,
-              "forks": 95,
+              "stars": 1583,
+              "forks": 97,
               "language": null,
               "license": "CC0-1.0",
               "topics": [],
-              "updated": "2026-11-01T05:29:18Z",
-              "pushed": "2021-01-13T09:19:12Z",
+              "updated": "2026-11-07T23:52:28Z",
+              "pushed": "2026-11-06T14:37:09Z",
               "awesome": true,
               "path": [
                 "Service Workers",
@@ -153200,12 +153398,12 @@
           "parentId": "root-front-end-development-service-workers"
         }
       ],
-      "stars": 1665,
+      "stars": 1664,
       "forks": 67,
       "language": null,
       "license": "CC0-1.0",
       "topics": [],
-      "updated": "2026-11-01T05:29:08Z",
+      "updated": "2026-11-01T13:11:49Z",
       "pushed": "2019-06-07T18:59:21Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -153345,12 +153543,12 @@
               "sourceRepo": "talater/awesome-progressive-web-apps",
               "depth": 2,
               "children": [],
-              "stars": 1665,
+              "stars": 1664,
               "forks": 67,
               "language": null,
               "license": "CC0-1.0",
               "topics": [],
-              "updated": "2026-11-01T05:29:08Z",
+              "updated": "2026-11-01T13:11:49Z",
               "pushed": "2019-06-07T18:59:21Z",
               "awesome": true,
               "path": [
@@ -153809,159 +154007,6 @@
           "parentId": "root-front-end-development-progressive-web-apps"
         },
         {
-          "id": "root-front-end-development-progressive-web-apps-sample-progressive-web-apps",
-          "title": "Sample Progressive Web Apps",
-          "kind": "section",
-          "sourceRepo": "talater/awesome-progressive-web-apps",
-          "depth": 1,
-          "url": "https://github.com/talater/awesome-progressive-web-apps#sample-progressive-web-apps",
-          "children": [
-            {
-              "id": "root-front-end-development-progressive-web-apps-sample-progressive-web-apps-pwa-rocks",
-              "title": "PWA.rocks",
-              "kind": "link",
-              "repo": "",
-              "url": "https://pwa.rocks/",
-              "description": "A showcase of several progressive web apps, collected by the Opera Dev Relations team.",
-              "external": true,
-              "sourceRepo": "talater/awesome-progressive-web-apps",
-              "depth": 2,
-              "children": [],
-              "stars": 0,
-              "forks": 0,
-              "language": null,
-              "license": null,
-              "topics": [],
-              "updated": null,
-              "pushed": null,
-              "awesome": false,
-              "path": [
-                "Progressive Web Apps",
-                "Sample Progressive Web Apps",
-                "PWA.rocks"
-              ],
-              "parentId": "root-front-end-development-progressive-web-apps-sample-progressive-web-apps"
-            },
-            {
-              "id": "root-front-end-development-progressive-web-apps-sample-progressive-web-apps-svgomg",
-              "title": "SVGOMG",
-              "kind": "link",
-              "repo": "",
-              "url": "https://jakearchibald.github.io/svgomg/",
-              "description": "",
-              "external": true,
-              "sourceRepo": "talater/awesome-progressive-web-apps",
-              "depth": 2,
-              "children": [],
-              "stars": 0,
-              "forks": 0,
-              "language": null,
-              "license": null,
-              "topics": [],
-              "updated": null,
-              "pushed": null,
-              "awesome": false,
-              "path": [
-                "Progressive Web Apps",
-                "Sample Progressive Web Apps",
-                "SVGOMG"
-              ],
-              "parentId": "root-front-end-development-progressive-web-apps-sample-progressive-web-apps"
-            },
-            {
-              "id": "root-front-end-development-progressive-web-apps-sample-progressive-web-apps-guitar-tuner",
-              "title": "Guitar Tuner",
-              "kind": "link",
-              "repo": "",
-              "url": "https://aerotwist.com/blog/guitar-tuner/",
-              "description": "",
-              "external": true,
-              "sourceRepo": "talater/awesome-progressive-web-apps",
-              "depth": 2,
-              "children": [],
-              "stars": 0,
-              "forks": 0,
-              "language": null,
-              "license": null,
-              "topics": [],
-              "updated": null,
-              "pushed": null,
-              "awesome": false,
-              "path": [
-                "Progressive Web Apps",
-                "Sample Progressive Web Apps",
-                "Guitar Tuner"
-              ],
-              "parentId": "root-front-end-development-progressive-web-apps-sample-progressive-web-apps"
-            },
-            {
-              "id": "root-front-end-development-progressive-web-apps-sample-progressive-web-apps-voice-memos",
-              "title": "Voice Memos",
-              "kind": "link",
-              "repo": "",
-              "url": "https://voice-memos.appspot.com/",
-              "description": "",
-              "external": true,
-              "sourceRepo": "talater/awesome-progressive-web-apps",
-              "depth": 2,
-              "children": [],
-              "stars": 0,
-              "forks": 0,
-              "language": null,
-              "license": null,
-              "topics": [],
-              "updated": null,
-              "pushed": null,
-              "awesome": false,
-              "path": [
-                "Progressive Web Apps",
-                "Sample Progressive Web Apps",
-                "Voice Memos"
-              ],
-              "parentId": "root-front-end-development-progressive-web-apps-sample-progressive-web-apps"
-            },
-            {
-              "id": "root-front-end-development-progressive-web-apps-sample-progressive-web-apps-hacker-news",
-              "title": "Hacker News",
-              "kind": "link",
-              "repo": "",
-              "url": "https://react-hn.appspot.com/",
-              "description": "",
-              "external": true,
-              "sourceRepo": "talater/awesome-progressive-web-apps",
-              "depth": 2,
-              "children": [],
-              "stars": 0,
-              "forks": 0,
-              "language": null,
-              "license": null,
-              "topics": [],
-              "updated": null,
-              "pushed": null,
-              "awesome": false,
-              "path": [
-                "Progressive Web Apps",
-                "Sample Progressive Web Apps",
-                "Hacker News"
-              ],
-              "parentId": "root-front-end-development-progressive-web-apps-sample-progressive-web-apps"
-            }
-          ],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "Progressive Web Apps",
-            "Sample Progressive Web Apps"
-          ],
-          "parentId": "root-front-end-development-progressive-web-apps"
-        },
-        {
           "id": "root-front-end-development-progressive-web-apps-specific-technologies",
           "title": "Specific Technologies",
           "kind": "section",
@@ -153988,12 +154033,12 @@
                   "sourceRepo": "talater/awesome-progressive-web-apps",
                   "depth": 3,
                   "children": [],
-                  "stars": 1665,
+                  "stars": 1664,
                   "forks": 67,
                   "language": null,
                   "license": "CC0-1.0",
                   "topics": [],
-                  "updated": "2026-11-01T05:29:08Z",
+                  "updated": "2026-11-01T13:11:49Z",
                   "pushed": "2019-06-07T18:59:21Z",
                   "awesome": true,
                   "path": [
@@ -154872,13 +154917,13 @@
           "parentId": "root-front-end-development-progressive-web-apps"
         }
       ],
-      "stars": 1582,
-      "forks": 95,
+      "stars": 1583,
+      "forks": 97,
       "language": null,
       "license": "CC0-1.0",
       "topics": [],
-      "updated": "2026-11-01T05:29:18Z",
-      "pushed": "2021-01-13T09:19:12Z",
+      "updated": "2026-11-07T23:52:28Z",
+      "pushed": "2026-11-06T14:37:09Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -167744,12 +167789,12 @@
           "parentId": "root-front-end-development-ant-design"
         }
       ],
-      "stars": 3302,
+      "stars": 3303,
       "forks": 217,
       "language": null,
       "license": "NOASSERTION",
       "topics": [],
-      "updated": "2026-10-26T08:26:42Z",
+      "updated": "2026-11-06T06:53:26Z",
       "pushed": "2025-07-29T08:15:52Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -173436,7 +173481,7 @@
           "parentId": "root-front-end-development-webgl"
         }
       ],
-      "stars": 1546,
+      "stars": 1545,
       "forks": 118,
       "language": null,
       "license": "CC0-1.0",
@@ -173453,7 +173498,7 @@
         "webgl-spec-sheet",
         "webgl-tutorials"
       ],
-      "updated": "2026-10-27T00:44:55Z",
+      "updated": "2026-11-01T19:58:07Z",
       "pushed": "2026-10-26T01:39:48Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -175730,6 +175775,162 @@
                 "@zikojs/preact-console"
               ],
               "parentId": "root-front-end-development-preact-components"
+            },
+            {
+              "id": "root-front-end-development-preact-components-revogrid-kanban",
+              "title": "RevoGrid Kanban",
+              "kind": "repo",
+              "repo": "revolist/kanban",
+              "url": "https://github.com/revolist/kanban",
+              "description": "Workflow boards, swimlanes, and card editing for the custom element. Commercial with a 30-day trial.",
+              "external": false,
+              "sourceRepo": "preactjs/awesome-preact",
+              "depth": 3,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Preact",
+                "Components",
+                "RevoGrid Kanban"
+              ],
+              "parentId": "root-front-end-development-preact-components"
+            },
+            {
+              "id": "root-front-end-development-preact-components-revogrid-gantt",
+              "title": "RevoGrid Gantt",
+              "kind": "repo",
+              "repo": "revolist/gantt",
+              "url": "https://github.com/revolist/gantt",
+              "description": "Project tasks, dependencies, and Gantt timelines for the custom element. Commercial with a 30-day trial.",
+              "external": false,
+              "sourceRepo": "preactjs/awesome-preact",
+              "depth": 3,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Preact",
+                "Components",
+                "RevoGrid Gantt"
+              ],
+              "parentId": "root-front-end-development-preact-components"
+            },
+            {
+              "id": "root-front-end-development-preact-components-revogrid-pivot",
+              "title": "RevoGrid Pivot",
+              "kind": "repo",
+              "repo": "revolist/pivot",
+              "url": "https://github.com/revolist/pivot",
+              "description": "Pivot tables and analytical reporting for the custom element. Commercial with a 30-day trial.",
+              "external": false,
+              "sourceRepo": "preactjs/awesome-preact",
+              "depth": 3,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Preact",
+                "Components",
+                "RevoGrid Pivot"
+              ],
+              "parentId": "root-front-end-development-preact-components"
+            },
+            {
+              "id": "root-front-end-development-preact-components-revogrid-charts",
+              "title": "RevoGrid Charts",
+              "kind": "repo",
+              "repo": "revolist/charts",
+              "url": "https://github.com/revolist/charts",
+              "description": "Interactive charts with a DOM-container API and a custom-element adapter example. Commercial with a 30-day trial.",
+              "external": false,
+              "sourceRepo": "preactjs/awesome-preact",
+              "depth": 3,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Preact",
+                "Components",
+                "RevoGrid Charts"
+              ],
+              "parentId": "root-front-end-development-preact-components"
+            },
+            {
+              "id": "root-front-end-development-preact-components-revogrid-scheduler",
+              "title": "RevoGrid Scheduler",
+              "kind": "repo",
+              "repo": "revolist/scheduler",
+              "url": "https://github.com/revolist/scheduler",
+              "description": "Calendar and resource scheduling for the custom element. Commercial with a 30-day trial.",
+              "external": false,
+              "sourceRepo": "preactjs/awesome-preact",
+              "depth": 3,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Preact",
+                "Components",
+                "RevoGrid Scheduler"
+              ],
+              "parentId": "root-front-end-development-preact-components"
+            },
+            {
+              "id": "root-front-end-development-preact-components-revo-ui",
+              "title": "Revo UI",
+              "kind": "repo",
+              "repo": "revolist/revo-ui",
+              "url": "https://github.com/revolist/revo-ui",
+              "description": "MIT-licensed Preact UI components for reports and dashboards, including form controls, pickers, and dialogs.",
+              "external": false,
+              "sourceRepo": "preactjs/awesome-preact",
+              "depth": 3,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Preact",
+                "Components",
+                "Revo UI"
+              ],
+              "parentId": "root-front-end-development-preact-components"
             }
           ],
           "stars": 0,
@@ -177590,6 +177791,32 @@
                 "Authier"
               ],
               "parentId": "root-front-end-development-preact-example-apps"
+            },
+            {
+              "id": "root-front-end-development-preact-example-apps-couscous",
+              "title": "Couscous",
+              "kind": "link",
+              "repo": "",
+              "url": "https://couscous.ai/play",
+              "description": "Secret-word guessing game; the web game and its Telegram Mini App are one Preact client built with Vite.",
+              "external": true,
+              "sourceRepo": "preactjs/awesome-preact",
+              "depth": 3,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Preact",
+                "Example Apps",
+                "Couscous"
+              ],
+              "parentId": "root-front-end-development-preact-example-apps"
             }
           ],
           "stars": 0,
@@ -177756,8 +177983,8 @@
           "parentId": "root-front-end-development-preact"
         }
       ],
-      "stars": 1014,
-      "forks": 88,
+      "stars": 1013,
+      "forks": 90,
       "language": null,
       "license": null,
       "topics": [
@@ -177767,8 +177994,8 @@
         "preact",
         "resources"
       ],
-      "updated": "2026-10-28T05:54:23Z",
-      "pushed": "2026-10-08T21:02:10Z",
+      "updated": "2026-11-07T11:50:48Z",
+      "pushed": "2026-11-07T11:50:43Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -180537,6 +180764,32 @@
                 "Next.js",
                 "Boilerplates",
                 "GenPM Kits"
+              ],
+              "parentId": "root-front-end-development-next-js-boilerplates"
+            },
+            {
+              "id": "root-front-end-development-next-js-boilerplates-midnight-lite",
+              "title": "Midnight Lite",
+              "kind": "repo",
+              "repo": "vilqor/midnight-lite",
+              "url": "https://github.com/vilqor/midnight-lite",
+              "description": "Free dark landing page template for AI and SaaS products with Next.js 16, Tailwind CSS v4 and shadcn/ui. MIT licensed. Demo",
+              "external": false,
+              "sourceRepo": "unicodeveloper/awesome-nextjs",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Next.js",
+                "Boilerplates",
+                "Midnight Lite"
               ],
               "parentId": "root-front-end-development-next-js-boilerplates"
             }
@@ -183915,8 +184168,8 @@
           "parentId": "root-front-end-development-next-js"
         }
       ],
-      "stars": 11108,
-      "forks": 1260,
+      "stars": 11105,
+      "forks": 1284,
       "language": null,
       "license": null,
       "topics": [
@@ -183931,8 +184184,8 @@
         "tutorials",
         "universal"
       ],
-      "updated": "2026-11-01T06:51:02Z",
-      "pushed": "2026-10-15T13:43:28Z",
+      "updated": "2026-11-07T14:24:19Z",
+      "pushed": "2026-11-02T17:22:34Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -186751,8 +187004,8 @@
               "sourceRepo": "web-padawan/awesome-lit",
               "depth": 2,
               "children": [],
-              "stars": 1385,
-              "forks": 212,
+              "stars": 1387,
+              "forks": 215,
               "language": "TypeScript",
               "license": "MIT",
               "topics": [
@@ -186760,8 +187013,8 @@
                 "opensource",
                 "webcomponents"
               ],
-              "updated": "2026-11-01T04:31:55Z",
-              "pushed": "2026-10-30T19:10:03Z",
+              "updated": "2026-11-08T07:29:30Z",
+              "pushed": "2026-11-06T21:56:14Z",
               "awesome": true,
               "path": [
                 "lit",
@@ -189665,7 +189918,7 @@
         "awesome-list",
         "lit-html"
       ],
-      "updated": "2026-10-28T18:23:25Z",
+      "updated": "2026-11-07T18:40:28Z",
       "pushed": "2026-10-21T08:24:30Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -194861,7 +195114,7 @@
         }
       ],
       "stars": 1374,
-      "forks": 206,
+      "forks": 208,
       "language": null,
       "license": null,
       "topics": [
@@ -201363,7 +201616,7 @@
         "awesome-list",
         "storybook"
       ],
-      "updated": "2026-10-21T17:19:18Z",
+      "updated": "2026-11-08T07:50:22Z",
       "pushed": "2026-10-20T19:42:30Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -202655,8 +202908,8 @@
           "parentId": "root-front-end-development-blazor"
         }
       ],
-      "stars": 9390,
-      "forks": 1016,
+      "stars": 9388,
+      "forks": 1017,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -202681,7 +202934,7 @@
         "razor-components",
         "webassembly"
       ],
-      "updated": "2026-10-31T18:43:06Z",
+      "updated": "2026-11-07T15:22:45Z",
       "pushed": "2026-10-29T10:16:55Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -207999,8 +208252,8 @@
           "parentId": "root-front-end-development-tailwind-css"
         }
       ],
-      "stars": 15216,
-      "forks": 1036,
+      "stars": 15227,
+      "forks": 1037,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -208014,7 +208267,7 @@
         "tailwindcss",
         "websites"
       ],
-      "updated": "2026-11-01T06:45:44Z",
+      "updated": "2026-11-08T07:50:47Z",
       "pushed": "2026-10-27T06:37:59Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -209141,7 +209394,7 @@
         "seed",
         "wasm"
       ],
-      "updated": "2026-08-13T00:01:35Z",
+      "updated": "2026-11-03T19:42:52Z",
       "pushed": "2025-01-11T09:48:38Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -211106,7 +211359,7 @@
         }
       ],
       "stars": 131,
-      "forks": 16,
+      "forks": 18,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -214422,8 +214675,8 @@
           "parentId": "root-front-end-development-web-animation"
         }
       ],
-      "stars": 1599,
-      "forks": 90,
+      "stars": 1603,
+      "forks": 91,
       "language": "JavaScript",
       "license": "CC0-1.0",
       "topics": [
@@ -214435,7 +214688,7 @@
         "transitions",
         "web-animation"
       ],
-      "updated": "2026-11-01T00:41:00Z",
+      "updated": "2026-11-08T04:16:47Z",
       "pushed": "2026-09-20T16:58:09Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -220019,8 +220272,8 @@
               "sourceRepo": "jetli/awesome-yew",
               "depth": 2,
               "children": [],
-              "stars": 9664,
-              "forks": 628,
+              "stars": 9672,
+              "forks": 629,
               "language": null,
               "license": "CC0-1.0",
               "topics": [
@@ -220034,7 +220287,7 @@
                 "wasm",
                 "webassembly"
               ],
-              "updated": "2026-10-31T18:43:00Z",
+              "updated": "2026-11-06T21:33:11Z",
               "pushed": "2026-10-09T05:19:38Z",
               "awesome": true,
               "path": [
@@ -220055,16 +220308,16 @@
               "sourceRepo": "jetli/awesome-yew",
               "depth": 2,
               "children": [],
-              "stars": 60256,
-              "forks": 3756,
+              "stars": 60394,
+              "forks": 3783,
               "language": "Rust",
               "license": "CC0-1.0",
               "topics": [
                 "awesome",
                 "rust"
               ],
-              "updated": "2026-11-01T09:09:37Z",
-              "pushed": "2026-10-31T23:40:47Z",
+              "updated": "2026-11-08T06:28:17Z",
+              "pushed": "2026-11-06T08:12:19Z",
               "awesome": true,
               "path": [
                 "Yew",
@@ -220089,7 +220342,7 @@
           "parentId": "root-front-end-development-yew"
         }
       ],
-      "stars": 1615,
+      "stars": 1616,
       "forks": 68,
       "language": null,
       "license": "CC0-1.0",
@@ -220102,7 +220355,7 @@
         "yew",
         "yew-framework"
       ],
-      "updated": "2026-10-26T11:54:39Z",
+      "updated": "2026-11-02T17:09:58Z",
       "pushed": "2026-02-28T09:26:58Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -224535,8 +224788,8 @@
               "sourceRepo": "componently-com/awesome-building-blocks-for-web-apps",
               "depth": 2,
               "children": [],
-              "stars": 14559,
-              "forks": 1873,
+              "stars": 14565,
+              "forks": 1872,
               "language": null,
               "license": "CC0-1.0",
               "topics": [
@@ -224546,7 +224799,7 @@
                 "microservices",
                 "microservices-architecture"
               ],
-              "updated": "2026-10-30T17:43:24Z",
+              "updated": "2026-11-07T13:11:40Z",
               "pushed": "2026-08-20T15:52:41Z",
               "awesome": true,
               "path": [
@@ -224598,7 +224851,7 @@
           "parentId": "root-front-end-development-building-blocks-for-web-apps"
         }
       ],
-      "stars": 198,
+      "stars": 199,
       "forks": 14,
       "language": null,
       "license": "CC0-1.0",
@@ -224609,7 +224862,7 @@
         "resources",
         "web"
       ],
-      "updated": "2026-08-13T00:37:37Z",
+      "updated": "2026-11-02T11:18:06Z",
       "pushed": "2025-07-29T16:09:02Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -229935,6 +230188,33 @@
                     "wuchale"
                   ],
                   "parentId": "root-front-end-development-svelte-utilities-internationalization"
+                },
+                {
+                  "id": "root-front-end-development-svelte-utilities-internationalization-svelte-intlayer",
+                  "title": "svelte-intlayer",
+                  "kind": "repo",
+                  "repo": "aymericzip/intlayer",
+                  "url": "https://github.com/aymericzip/intlayer",
+                  "description": "Per-component i18n focused on bundle size. Declarative + compiler based i18n.",
+                  "external": false,
+                  "sourceRepo": "thecomputerm/awesome-svelte",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Svelte",
+                    "Utilities",
+                    "Internationalization",
+                    "svelte-intlayer"
+                  ],
+                  "parentId": "root-front-end-development-svelte-utilities-internationalization"
                 }
               ],
               "stars": 0,
@@ -231186,8 +231466,8 @@
           "parentId": "root-front-end-development-svelte"
         }
       ],
-      "stars": 2173,
-      "forks": 216,
+      "stars": 2178,
+      "forks": 225,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -231197,8 +231477,8 @@
         "svelte",
         "sveltejs"
       ],
-      "updated": "2026-10-31T13:55:49Z",
-      "pushed": "2026-09-07T19:38:43Z",
+      "updated": "2026-11-07T19:41:12Z",
+      "pushed": "2026-11-03T09:18:50Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -234694,8 +234974,8 @@
           "parentId": "root-front-end-development-design-systems"
         }
       ],
-      "stars": 907,
-      "forks": 79,
+      "stars": 908,
+      "forks": 81,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -234717,7 +234997,7 @@
         "reusable-components",
         "storybook"
       ],
-      "updated": "2026-10-28T19:06:59Z",
+      "updated": "2026-11-04T16:09:28Z",
       "pushed": "2026-09-14T07:10:24Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -241973,7 +242253,7 @@
           "parentId": "root-front-end-development-tiny-js"
         }
       ],
-      "stars": 778,
+      "stars": 777,
       "forks": 13,
       "language": "JavaScript",
       "license": "CC0-1.0",
@@ -241984,7 +242264,7 @@
         "tiny",
         "typescript"
       ],
-      "updated": "2026-11-01T07:53:43Z",
+      "updated": "2026-11-02T13:36:47Z",
       "pushed": "2024-09-24T10:21:03Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -242784,7 +243064,7 @@
                   "sourceRepo": "joewdavies/awesome-frontend-gis",
                   "depth": 3,
                   "children": [],
-                  "stars": 2553,
+                  "stars": 2555,
                   "forks": 219,
                   "language": null,
                   "license": "CC0-1.0",
@@ -242794,7 +243074,7 @@
                     "geojson",
                     "list"
                   ],
-                  "updated": "2026-10-30T10:37:43Z",
+                  "updated": "2026-11-06T05:30:21Z",
                   "pushed": "2026-10-28T15:14:38Z",
                   "awesome": true,
                   "path": [
@@ -243782,7 +244062,7 @@
                   "sourceRepo": "joewdavies/awesome-frontend-gis",
                   "depth": 3,
                   "children": [],
-                  "stars": 1198,
+                  "stars": 1202,
                   "forks": 192,
                   "language": "Python",
                   "license": "MIT",
@@ -243808,8 +244088,8 @@
                     "spectral-index",
                     "spectral-indices"
                   ],
-                  "updated": "2026-11-01T05:09:24Z",
-                  "pushed": "2026-11-01T05:09:20Z",
+                  "updated": "2026-11-08T05:14:57Z",
+                  "pushed": "2026-11-08T05:14:53Z",
                   "awesome": true,
                   "path": [
                     "Frontend GIS",
@@ -245437,8 +245717,8 @@
                   "sourceRepo": "joewdavies/awesome-frontend-gis",
                   "depth": 3,
                   "children": [],
-                  "stars": 79890,
-                  "forks": 11932,
+                  "stars": 79979,
+                  "forks": 11937,
                   "language": null,
                   "license": "MIT",
                   "topics": [
@@ -245447,8 +245727,8 @@
                     "datasets",
                     "opendata"
                   ],
-                  "updated": "2026-11-01T09:45:15Z",
-                  "pushed": "2026-10-28T16:46:19Z",
+                  "updated": "2026-11-08T06:25:05Z",
+                  "pushed": "2026-11-07T15:44:21Z",
                   "awesome": true,
                   "path": [
                     "Frontend GIS",
@@ -248059,8 +248339,8 @@
           "parentId": "root-front-end-development-frontend-gis"
         }
       ],
-      "stars": 881,
-      "forks": 75,
+      "stars": 884,
+      "forks": 76,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -248085,7 +248365,7 @@
         "visualization",
         "webgl"
       ],
-      "updated": "2026-10-28T03:02:15Z",
+      "updated": "2026-11-07T09:10:46Z",
       "pushed": "2026-09-29T10:33:17Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -252645,8 +252925,8 @@
           "parentId": "root-front-end-development-webgpu"
         }
       ],
-      "stars": 2014,
-      "forks": 145,
+      "stars": 2017,
+      "forks": 146,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -252659,7 +252939,7 @@
         "webgl",
         "webgpu"
       ],
-      "updated": "2026-10-30T13:58:19Z",
+      "updated": "2026-11-08T03:59:38Z",
       "pushed": "2026-09-10T09:00:23Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -253963,6 +254243,33 @@
                     "Projects",
                     "Tools",
                     "Cross-Origin Isolation Checker"
+                  ],
+                  "parentId": "root-front-end-development-webassembly-projects-tools"
+                },
+                {
+                  "id": "root-front-end-development-webassembly-projects-tools-sqlitelens-studio",
+                  "title": "SQLiteLens Studio",
+                  "kind": "repo",
+                  "repo": "aaronaltherr1-png/sqlite-lens",
+                  "url": "https://github.com/aaronaltherr1-png/sqlite-lens",
+                  "description": "Desktop-grade in-browser SQLite workbench & ERD studio running 100% locally via WebAssembly.",
+                  "external": false,
+                  "sourceRepo": "idematos/awesome-webassembly",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "WebAssembly",
+                    "Projects",
+                    "Tools",
+                    "SQLiteLens Studio"
                   ],
                   "parentId": "root-front-end-development-webassembly-projects-tools"
                 }

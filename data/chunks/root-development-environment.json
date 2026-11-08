@@ -557,12 +557,12 @@
           "parentId": "root-development-environment-dev-env"
         }
       ],
-      "stars": 3384,
-      "forks": 209,
+      "stars": 3395,
+      "forks": 210,
       "language": null,
       "license": null,
       "topics": [],
-      "updated": "2026-10-31T18:39:43Z",
+      "updated": "2026-11-08T01:34:14Z",
       "pushed": "2024-07-29T13:08:35Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -3030,8 +3030,8 @@
           "parentId": "root-development-environment-dotfiles"
         }
       ],
-      "stars": 10921,
-      "forks": 372,
+      "stars": 10928,
+      "forks": 374,
       "language": null,
       "license": null,
       "topics": [
@@ -3046,7 +3046,7 @@
         "tools",
         "zsh"
       ],
-      "updated": "2026-10-31T16:37:41Z",
+      "updated": "2026-11-08T06:15:10Z",
       "pushed": "2026-10-11T07:59:17Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -3381,7 +3381,7 @@
           "parentId": "root-development-environment-shell"
         }
       ],
-      "stars": 37876,
+      "stars": 37928,
       "forks": 2571,
       "language": null,
       "license": "CC0-1.0",
@@ -3395,7 +3395,7 @@
         "shell",
         "zsh"
       ],
-      "updated": "2026-11-01T07:40:28Z",
+      "updated": "2026-11-08T07:04:00Z",
       "pushed": "2025-08-28T14:40:51Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -19813,8 +19813,8 @@
               "sourceRepo": "agarrharr/awesome-cli-apps",
               "depth": 2,
               "children": [],
-              "stars": 2658,
-              "forks": 404,
+              "stars": 2666,
+              "forks": 430,
               "language": "Python",
               "license": null,
               "topics": [
@@ -19830,8 +19830,8 @@
                 "terminal-based",
                 "tui"
               ],
-              "updated": "2026-11-01T04:02:35Z",
-              "pushed": "2026-09-21T22:56:28Z",
+              "updated": "2026-11-07T21:47:45Z",
+              "pushed": "2026-11-07T21:47:38Z",
               "awesome": true,
               "path": [
                 "Command-Line Apps",
@@ -19981,8 +19981,8 @@
               "sourceRepo": "agarrharr/awesome-cli-apps",
               "depth": 2,
               "children": [],
-              "stars": 2211,
-              "forks": 129,
+              "stars": 2213,
+              "forks": 131,
               "language": null,
               "license": null,
               "topics": [
@@ -19999,7 +19999,7 @@
                 "lists",
                 "resources"
               ],
-              "updated": "2026-10-30T01:14:00Z",
+              "updated": "2026-11-07T10:59:46Z",
               "pushed": "2024-10-15T07:18:48Z",
               "awesome": true,
               "path": [
@@ -20051,8 +20051,8 @@
           "parentId": "root-development-environment-command-line-apps"
         }
       ],
-      "stars": 20584,
-      "forks": 1550,
+      "stars": 20610,
+      "forks": 1555,
       "language": "Shell",
       "license": null,
       "topics": [
@@ -20062,7 +20062,7 @@
         "cli-app",
         "list"
       ],
-      "updated": "2026-11-01T02:05:47Z",
+      "updated": "2026-11-08T07:16:07Z",
       "pushed": "2026-10-12T03:27:55Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -21276,29 +21276,6 @@
                 "ZSH Plugins",
                 "Frameworks",
                 "rat"
-              ],
-              "parentId": "root-development-environment-zsh-plugins-frameworks"
-            },
-            {
-              "id": "root-development-environment-zsh-plugins-frameworks-ryzshrc",
-              "title": "ryzshrc",
-              "kind": "section",
-              "sourceRepo": "unixorn/awesome-zsh-plugins",
-              "depth": 2,
-              "url": "https://github.com/unixorn/awesome-zsh-plugins#ryzshrc",
-              "children": [],
-              "stars": 0,
-              "forks": 0,
-              "language": null,
-              "license": null,
-              "topics": [],
-              "updated": null,
-              "pushed": null,
-              "awesome": false,
-              "path": [
-                "ZSH Plugins",
-                "Frameworks",
-                "ryzshrc"
               ],
               "parentId": "root-development-environment-zsh-plugins-frameworks"
             },
@@ -25042,7 +25019,7 @@
                   "sourceRepo": "unixorn/awesome-zsh-plugins",
                   "depth": 3,
                   "children": [],
-                  "stars": 27,
+                  "stars": 28,
                   "forks": 2,
                   "language": "JavaScript",
                   "license": "MIT",
@@ -25062,7 +25039,7 @@
                     "zsh-themes",
                     "zshrc"
                   ],
-                  "updated": "2026-10-26T02:03:49Z",
+                  "updated": "2026-11-04T22:25:26Z",
                   "pushed": "2026-10-26T17:47:51Z",
                   "awesome": true,
                   "path": [
@@ -25079,7 +25056,7 @@
                   "kind": "repo",
                   "repo": "tomershay100/master-oogway",
                   "url": "https://github.com/tomershay100/master-oogway",
-                  "description": "A complete zsh environment — dragon prompt theme, git aliases, fuzzy-finder functions, and 25 opt-in plugins — distributed as a standalone git repo",
+                  "description": "A complete ZSH environment — dragon prompt theme, git aliases, fuzzy-finder functions, and 25 opt-in plugins — distributed as a standalone git repo.",
                   "external": false,
                   "sourceRepo": "unixorn/awesome-zsh-plugins",
                   "depth": 3,
@@ -25573,12 +25550,12 @@
               "sourceRepo": "unixorn/awesome-zsh-plugins",
               "depth": 2,
               "children": [],
-              "stars": 2527,
+              "stars": 2528,
               "forks": 228,
               "language": "Shell",
               "license": "MIT",
               "topics": [],
-              "updated": "2026-10-26T21:30:36Z",
+              "updated": "2026-11-04T22:26:05Z",
               "pushed": "2024-01-16T06:56:48Z",
               "awesome": true,
               "path": [
@@ -31656,6 +31633,32 @@
               "parentId": "root-development-environment-zsh-plugins-plugins"
             },
             {
+              "id": "root-development-environment-zsh-plugins-plugins-claude-guard",
+              "title": "claude-guard",
+              "kind": "repo",
+              "repo": "jokerlin/claude-guard",
+              "url": "https://github.com/jokerlin/claude-guard",
+              "description": "checks your egress IP before Claude Code starts. If the IP that claude.ai sees is not on your allowlist, claude stops and asks before it connects.",
+              "external": false,
+              "sourceRepo": "unixorn/awesome-zsh-plugins",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "ZSH Plugins",
+                "Plugins",
+                "claude-guard"
+              ],
+              "parentId": "root-development-environment-zsh-plugins-plugins"
+            },
+            {
               "id": "root-development-environment-zsh-plugins-plugins-claude-sandbox",
               "title": "claude-sandbox",
               "kind": "repo",
@@ -32926,6 +32929,32 @@
                 "ZSH Plugins",
                 "Plugins",
                 "cwebp"
+              ],
+              "parentId": "root-development-environment-zsh-plugins-plugins"
+            },
+            {
+              "id": "root-development-environment-zsh-plugins-plugins-cue",
+              "title": "Cue",
+              "kind": "repo",
+              "repo": "8starlabs/cue",
+              "url": "https://github.com/8starlabs/cue",
+              "description": "Adds IDE-style command, option, and path suggestions to ZSH in a native macOS popup.",
+              "external": false,
+              "sourceRepo": "unixorn/awesome-zsh-plugins",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "ZSH Plugins",
+                "Plugins",
+                "Cue"
               ],
               "parentId": "root-development-environment-zsh-plugins-plugins"
             },
@@ -35500,6 +35529,32 @@
                 "ZSH Plugins",
                 "Plugins",
                 "fancy-ctrl-z"
+              ],
+              "parentId": "root-development-environment-zsh-plugins-plugins"
+            },
+            {
+              "id": "root-development-environment-zsh-plugins-plugins-fasd",
+              "title": "fasd",
+              "kind": "repo",
+              "repo": "whjvenyl/fasd",
+              "url": "https://github.com/whjvenyl/fasd",
+              "description": "A command-line productivity booster. Fasd offers quick access to files and directories for POSIX shells. It is inspired by tools like autojump, z and v. Fasd keeps track of files and directories you have accessed, so that you can quickly reference them in the command line.",
+              "external": false,
+              "sourceRepo": "unixorn/awesome-zsh-plugins",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "ZSH Plugins",
+                "Plugins",
+                "fasd"
               ],
               "parentId": "root-development-environment-zsh-plugins-plugins"
             },
@@ -42316,6 +42371,32 @@
               "parentId": "root-development-environment-zsh-plugins-plugins"
             },
             {
+              "id": "root-development-environment-zsh-plugins-plugins-listview",
+              "title": "listview",
+              "kind": "repo",
+              "repo": "hanssn/zsh-listview",
+              "url": "https://github.com/hanssn/zsh-listview",
+              "description": "Lightweight, zero-dependency ZSH plugin inspired by PowerShell's PSReadLine ListView. Displays real-time, non-intrusive unique history suggestions below your prompt as you type, navigatable using arrow keys.",
+              "external": false,
+              "sourceRepo": "unixorn/awesome-zsh-plugins",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "ZSH Plugins",
+                "Plugins",
+                "listview"
+              ],
+              "parentId": "root-development-environment-zsh-plugins-plugins"
+            },
+            {
               "id": "root-development-environment-zsh-plugins-plugins-llm-replace",
               "title": "llm-replace",
               "kind": "repo",
@@ -43283,7 +43364,7 @@
               "kind": "repo",
               "repo": "oowekyala/mlir-zsh-plugin",
               "url": "https://github.com/oowekyala/mlir-zsh-plugin",
-              "description": "Adds goodies for MLIR developers including tab completion of mlir-opt and colorizing its output.",
+              "description": "Helpful for MLIR developers. Includes accurate ZSH option completion for mlir-opt and other frontends using MlirMain (iree-opt, etc), syntax highlighting of mlir-opt output in your terminal (requires pygments).",
               "external": false,
               "sourceRepo": "unixorn/awesome-zsh-plugins",
               "depth": 2,
@@ -45016,6 +45097,32 @@
                 "ZSH Plugins",
                 "Plugins",
                 "omz-themes-standalone"
+              ],
+              "parentId": "root-development-environment-zsh-plugins-plugins"
+            },
+            {
+              "id": "root-development-environment-zsh-plugins-plugins-oops",
+              "title": "oops",
+              "kind": "repo",
+              "repo": "ysb3996-blip/oops",
+              "url": "https://github.com/ysb3996-blip/oops",
+              "description": "Copies the last command and its output to the clipboard as a Markdown code block, with API keys and other secrets masked. Needs Ruby 3.3 or later; no gem install.",
+              "external": false,
+              "sourceRepo": "unixorn/awesome-zsh-plugins",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "ZSH Plugins",
+                "Plugins",
+                "oops"
               ],
               "parentId": "root-development-environment-zsh-plugins-plugins"
             },
@@ -50870,6 +50977,32 @@
               "parentId": "root-development-environment-zsh-plugins-plugins"
             },
             {
+              "id": "root-development-environment-zsh-plugins-plugins-sprout",
+              "title": "sprout",
+              "kind": "repo",
+              "repo": "beenjii14/sprout",
+              "url": "https://github.com/beenjii14/sprout",
+              "description": "Turn a Jira ticket into a clean git branch.",
+              "external": false,
+              "sourceRepo": "unixorn/awesome-zsh-plugins",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "ZSH Plugins",
+                "Plugins",
+                "sprout"
+              ],
+              "parentId": "root-development-environment-zsh-plugins-plugins"
+            },
+            {
               "id": "root-development-environment-zsh-plugins-plugins-ssh-agent",
               "title": "ssh-agent",
               "kind": "repo",
@@ -54818,6 +54951,32 @@
                 "ZSH Plugins",
                 "Plugins",
                 "wakatime (wbingli)"
+              ],
+              "parentId": "root-development-environment-zsh-plugins-plugins"
+            },
+            {
+              "id": "root-development-environment-zsh-plugins-plugins-walh-shell",
+              "title": "walh-shell",
+              "kind": "repo",
+              "repo": "casonadams/walh-shell",
+              "url": "https://github.com/casonadams/walh-shell",
+              "description": "A fast, modern, and extensible Zsh (and Bash) plugin for instant terminal color theme switching that lets you instantly change your terminal’s color scheme with a single command.",
+              "external": false,
+              "sourceRepo": "unixorn/awesome-zsh-plugins",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "ZSH Plugins",
+                "Plugins",
+                "walh-shell"
               ],
               "parentId": "root-development-environment-zsh-plugins-plugins"
             },
@@ -74061,7 +74220,7 @@
               "kind": "repo",
               "repo": "hietan/hietan_zshtheme",
               "url": "https://github.com/hietan/hietan_zshtheme",
-              "description": "Includes decorators for current directory, date & time, git status and the exit value of the last command run. Requires a Nerd Font.",
+              "description": "Includes decorators for current directory, date & time, git status and the exit value of the last command run. Requires a Nerd Font. Includes configurable dark and light palettes for terminals with different backgrounds.",
               "external": false,
               "sourceRepo": "unixorn/awesome-zsh-plugins",
               "depth": 2,
@@ -88200,32 +88359,6 @@
               "parentId": "root-development-environment-zsh-plugins-themes"
             },
             {
-              "id": "root-development-environment-zsh-plugins-themes-tcr",
-              "title": "tcr",
-              "kind": "repo",
-              "repo": "tulioribeiro/zsh-tcr-theme",
-              "url": "https://github.com/tulioribeiro/zsh-tcr-theme",
-              "description": "Minimalist theme, shows decorators for current directory, git status information & nvm version.",
-              "external": false,
-              "sourceRepo": "unixorn/awesome-zsh-plugins",
-              "depth": 2,
-              "children": [],
-              "stars": 0,
-              "forks": 0,
-              "language": null,
-              "license": null,
-              "topics": [],
-              "updated": null,
-              "pushed": null,
-              "awesome": false,
-              "path": [
-                "ZSH Plugins",
-                "Themes",
-                "tcr"
-              ],
-              "parentId": "root-development-environment-zsh-plugins-themes"
-            },
-            {
               "id": "root-development-environment-zsh-plugins-themes-teajay",
               "title": "teajay",
               "kind": "repo",
@@ -92029,12 +92162,12 @@
               "sourceRepo": "unixorn/awesome-zsh-plugins",
               "depth": 2,
               "children": [],
-              "stars": 2527,
+              "stars": 2528,
               "forks": 228,
               "language": "Shell",
               "license": "MIT",
               "topics": [],
-              "updated": "2026-10-26T21:30:36Z",
+              "updated": "2026-11-04T22:26:05Z",
               "pushed": "2024-01-16T06:56:48Z",
               "awesome": true,
               "path": [
@@ -92996,6 +93129,33 @@
                   "parentId": "root-development-environment-zsh-plugins-other-resources-zsh-tools"
                 },
                 {
+                  "id": "root-development-environment-zsh-plugins-other-resources-zsh-tools-slowrc",
+                  "title": "slowrc",
+                  "kind": "repo",
+                  "repo": "arkakhorchidian/slowrc",
+                  "url": "https://github.com/arkakhorchidian/slowrc",
+                  "description": "Profiles your ZSH startup line by line, shows which lines of your .zshrc cost the most, and safely fixes the slow ones.",
+                  "external": false,
+                  "sourceRepo": "unixorn/awesome-zsh-plugins",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "ZSH Plugins",
+                    "Other Resources",
+                    "ZSH Tools",
+                    "slowrc"
+                  ],
+                  "parentId": "root-development-environment-zsh-plugins-other-resources-zsh-tools"
+                },
+                {
                   "id": "root-development-environment-zsh-plugins-other-resources-zsh-tools-smucd",
                   "title": "smucd",
                   "kind": "repo",
@@ -93019,6 +93179,33 @@
                     "Other Resources",
                     "ZSH Tools",
                     "smucd"
+                  ],
+                  "parentId": "root-development-environment-zsh-plugins-other-resources-zsh-tools"
+                },
+                {
+                  "id": "root-development-environment-zsh-plugins-other-resources-zsh-tools-speedrunner",
+                  "title": "speedrunner",
+                  "kind": "repo",
+                  "repo": "anthonygosme/speedrunner",
+                  "url": "https://github.com/anthonygosme/speedrunner",
+                  "description": "Speeds up the start of Python, Ruby, PHP and Node CLIs by forking them from a preloaded daemon. Its ZSH hook starts the daemon while you type the command name.",
+                  "external": false,
+                  "sourceRepo": "unixorn/awesome-zsh-plugins",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "ZSH Plugins",
+                    "Other Resources",
+                    "ZSH Tools",
+                    "speedrunner"
                   ],
                   "parentId": "root-development-environment-zsh-plugins-other-resources-zsh-tools"
                 },
@@ -93300,12 +93487,12 @@
                   "sourceRepo": "unixorn/awesome-zsh-plugins",
                   "depth": 3,
                   "children": [],
-                  "stars": 3384,
-                  "forks": 209,
+                  "stars": 3395,
+                  "forks": 210,
                   "language": null,
                   "license": null,
                   "topics": [],
-                  "updated": "2026-10-31T18:39:43Z",
+                  "updated": "2026-11-08T01:34:14Z",
                   "pushed": "2024-07-29T13:08:35Z",
                   "awesome": true,
                   "path": [
@@ -93529,8 +93716,8 @@
           "parentId": "root-development-environment-zsh-plugins"
         }
       ],
-      "stars": 18101,
-      "forks": 623,
+      "stars": 18126,
+      "forks": 626,
       "language": "Shell",
       "license": "BSD-3-Clause",
       "topics": [
@@ -93548,8 +93735,8 @@
         "zsh-prompt",
         "zsh-theme"
       ],
-      "updated": "2026-11-01T09:12:47Z",
-      "pushed": "2026-11-01T03:35:20Z",
+      "updated": "2026-11-08T07:56:26Z",
+      "pushed": "2026-11-08T07:11:33Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -95075,7 +95262,7 @@
               "parentId": "root-development-environment-github-browser-extensions"
             }
           ],
-          "stars": 3317,
+          "stars": 3323,
           "forks": 205,
           "language": "JavaScript",
           "license": null,
@@ -95088,7 +95275,7 @@
             "github-extension",
             "list"
           ],
-          "updated": "2026-10-30T12:22:59Z",
+          "updated": "2026-11-05T23:39:27Z",
           "pushed": "2024-08-18T20:11:31Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -96834,7 +97021,7 @@
             "awesome-list",
             "pinned-gist"
           ],
-          "updated": "2026-10-26T11:50:54Z",
+          "updated": "2026-11-06T09:10:09Z",
           "pushed": "2025-08-05T04:12:43Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -97749,7 +97936,7 @@
               "sourceRepo": "phillipadsmith/awesome-github",
               "depth": 2,
               "children": [],
-              "stars": 3317,
+              "stars": 3323,
               "forks": 205,
               "language": "JavaScript",
               "license": null,
@@ -97762,7 +97949,7 @@
                 "github-extension",
                 "list"
               ],
-              "updated": "2026-10-30T12:22:59Z",
+              "updated": "2026-11-05T23:39:27Z",
               "pushed": "2024-08-18T20:11:31Z",
               "awesome": true,
               "path": [
@@ -98695,12 +98882,12 @@
           "parentId": "root-development-environment-github"
         }
       ],
-      "stars": 970,
+      "stars": 971,
       "forks": 120,
       "language": null,
       "license": "CC0-1.0",
       "topics": [],
-      "updated": "2026-10-08T07:27:04Z",
+      "updated": "2026-11-04T18:00:02Z",
       "pushed": "2024-03-04T15:57:12Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -103779,8 +103966,8 @@
           "parentId": "root-development-environment-git-add-ons"
         }
       ],
-      "stars": 2211,
-      "forks": 129,
+      "stars": 2213,
+      "forks": 131,
       "language": null,
       "license": null,
       "topics": [
@@ -103797,7 +103984,7 @@
         "lists",
         "resources"
       ],
-      "updated": "2026-10-30T01:14:00Z",
+      "updated": "2026-11-07T10:59:46Z",
       "pushed": "2024-10-15T07:18:48Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -103845,7 +104032,7 @@
                   "depth": 3,
                   "children": [],
                   "stars": 1198,
-                  "forks": 64,
+                  "forks": 65,
                   "language": "Shell",
                   "license": "NOASSERTION",
                   "topics": [
@@ -103904,7 +104091,7 @@
                   "depth": 3,
                   "children": [],
                   "stars": 1198,
-                  "forks": 64,
+                  "forks": 65,
                   "language": "Shell",
                   "license": "NOASSERTION",
                   "topics": [
@@ -103939,7 +104126,7 @@
                   "depth": 3,
                   "children": [],
                   "stars": 1198,
-                  "forks": 64,
+                  "forks": 65,
                   "language": "Shell",
                   "license": "NOASSERTION",
                   "topics": [
@@ -103998,7 +104185,7 @@
                   "depth": 3,
                   "children": [],
                   "stars": 1198,
-                  "forks": 64,
+                  "forks": 65,
                   "language": "Shell",
                   "license": "NOASSERTION",
                   "topics": [
@@ -104057,7 +104244,7 @@
                   "depth": 3,
                   "children": [],
                   "stars": 1198,
-                  "forks": 64,
+                  "forks": 65,
                   "language": "Shell",
                   "license": "NOASSERTION",
                   "topics": [
@@ -104092,7 +104279,7 @@
                   "depth": 3,
                   "children": [],
                   "stars": 1198,
-                  "forks": 64,
+                  "forks": 65,
                   "language": "Shell",
                   "license": "NOASSERTION",
                   "topics": [
@@ -104127,7 +104314,7 @@
                   "depth": 3,
                   "children": [],
                   "stars": 1198,
-                  "forks": 64,
+                  "forks": 65,
                   "language": "Shell",
                   "license": "NOASSERTION",
                   "topics": [
@@ -104162,7 +104349,7 @@
                   "depth": 3,
                   "children": [],
                   "stars": 1198,
-                  "forks": 64,
+                  "forks": 65,
                   "language": "Shell",
                   "license": "NOASSERTION",
                   "topics": [
@@ -104197,7 +104384,7 @@
                   "depth": 3,
                   "children": [],
                   "stars": 1198,
-                  "forks": 64,
+                  "forks": 65,
                   "language": "Shell",
                   "license": "NOASSERTION",
                   "topics": [
@@ -104256,7 +104443,7 @@
                   "depth": 3,
                   "children": [],
                   "stars": 1198,
-                  "forks": 64,
+                  "forks": 65,
                   "language": "Shell",
                   "license": "NOASSERTION",
                   "topics": [
@@ -104291,7 +104478,7 @@
                   "depth": 3,
                   "children": [],
                   "stars": 1198,
-                  "forks": 64,
+                  "forks": 65,
                   "language": "Shell",
                   "license": "NOASSERTION",
                   "topics": [
@@ -104350,7 +104537,7 @@
                   "depth": 3,
                   "children": [],
                   "stars": 1198,
-                  "forks": 64,
+                  "forks": 65,
                   "language": "Shell",
                   "license": "NOASSERTION",
                   "topics": [
@@ -104409,7 +104596,7 @@
                   "depth": 3,
                   "children": [],
                   "stars": 1198,
-                  "forks": 64,
+                  "forks": 65,
                   "language": "Shell",
                   "license": "NOASSERTION",
                   "topics": [
@@ -104468,7 +104655,7 @@
                   "depth": 3,
                   "children": [],
                   "stars": 1198,
-                  "forks": 64,
+                  "forks": 65,
                   "language": "Shell",
                   "license": "NOASSERTION",
                   "topics": [
@@ -104527,7 +104714,7 @@
                   "depth": 3,
                   "children": [],
                   "stars": 1198,
-                  "forks": 64,
+                  "forks": 65,
                   "language": "Shell",
                   "license": "NOASSERTION",
                   "topics": [
@@ -105168,7 +105355,7 @@
         }
       ],
       "stars": 1198,
-      "forks": 64,
+      "forks": 65,
       "language": "Shell",
       "license": "NOASSERTION",
       "topics": [
@@ -105637,8 +105824,8 @@
           "parentId": "root-development-environment-ssh"
         }
       ],
-      "stars": 2865,
-      "forks": 191,
+      "stars": 2872,
+      "forks": 192,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -105654,7 +105841,7 @@
         "ssh-keys",
         "ssh-keyscan"
       ],
-      "updated": "2026-11-01T03:02:49Z",
+      "updated": "2026-11-08T08:09:13Z",
       "pushed": "2023-08-10T10:15:24Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -105787,7 +105974,7 @@
           "parentId": "root-development-environment-hyper"
         }
       ],
-      "stars": 11017,
+      "stars": 11023,
       "forks": 371,
       "language": null,
       "license": "CC0-1.0",
@@ -105799,7 +105986,7 @@
         "terminal",
         "zeit"
       ],
-      "updated": "2026-11-01T03:02:22Z",
+      "updated": "2026-11-08T01:48:18Z",
       "pushed": "2022-09-20T08:52:39Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -117784,8 +117971,8 @@
           "parentId": "root-development-environment-github-actions"
         }
       ],
-      "stars": 28386,
-      "forks": 1833,
+      "stars": 28412,
+      "forks": 1845,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -117798,7 +117985,7 @@
         "github",
         "github-actions"
       ],
-      "updated": "2026-11-01T00:40:03Z",
+      "updated": "2026-11-08T07:23:27Z",
       "pushed": "2024-09-01T20:32:39Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -119508,7 +119695,7 @@
           "parentId": "root-development-environment-wezterm"
         }
       ],
-      "stars": 781,
+      "stars": 784,
       "forks": 34,
       "language": null,
       "license": "CC0-1.0",
@@ -119520,7 +119707,7 @@
         "wezterm-lua",
         "wezterm-plugin"
       ],
-      "updated": "2026-10-31T20:03:18Z",
+      "updated": "2026-11-06T12:06:29Z",
       "pushed": "2026-10-12T19:30:58Z",
       "awesome": true,
       "readmeStatus": "expanded",

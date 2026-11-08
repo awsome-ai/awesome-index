@@ -1043,8 +1043,8 @@
       "sourceRepo": "sindresorhus/awesome",
       "depth": 1,
       "children": [],
-      "stars": 79890,
-      "forks": 11932,
+      "stars": 79979,
+      "forks": 11937,
       "language": null,
       "license": "MIT",
       "topics": [
@@ -1053,8 +1053,8 @@
         "datasets",
         "opendata"
       ],
-      "updated": "2026-11-01T09:45:15Z",
-      "pushed": "2026-10-28T16:46:19Z",
+      "updated": "2026-11-08T06:25:05Z",
+      "pushed": "2026-11-07T15:44:21Z",
       "awesome": true,
       "readmeStatus": "empty",
       "path": [
@@ -1563,7 +1563,7 @@
       "language": null,
       "license": null,
       "topics": [],
-      "updated": "2026-10-08T03:20:56Z",
+      "updated": "2026-11-05T02:23:18Z",
       "pushed": "2024-05-07T19:21:33Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -10783,15 +10783,15 @@
           "parentId": "root-big-data-data-engineering"
         }
       ],
-      "stars": 9227,
-      "forks": 1665,
+      "stars": 9242,
+      "forks": 1673,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
         "awesome",
         "awesome-list"
       ],
-      "updated": "2026-11-01T07:40:35Z",
+      "updated": "2026-11-08T06:33:10Z",
       "pushed": "2026-09-07T13:29:54Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -11952,6 +11952,32 @@
                 "Streaming",
                 "Engines and Platforms",
                 "Redpanda ![C++][language-cpp]"
+              ],
+              "parentId": "root-big-data-streaming-engines-and-platforms"
+            },
+            {
+              "id": "root-big-data-streaming-engines-and-platforms-rekuiper-rust-language-rust",
+              "title": "rekuiper ![Rust][language-rust]",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "Single-binary streaming SQL engine for filtering, aggregating, and routing MQTT and industrial telemetry on edge gateways.",
+              "external": false,
+              "sourceRepo": "manuzhang/awesome-streaming",
+              "depth": 3,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Streaming",
+                "Engines and Platforms",
+                "rekuiper ![Rust][language-rust]"
               ],
               "parentId": "root-big-data-streaming-engines-and-platforms"
             },
@@ -13640,6 +13666,32 @@
               "parentId": "root-big-data-streaming-data-integration-and-pipelines"
             },
             {
+              "id": "root-big-data-streaming-data-integration-and-pipelines-mq-bridge-rust-language-rust",
+              "title": "mq-bridge ![Rust][language-rust]",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "Embeddable library and CLI for moving data between brokers, databases incl. CDC, object storage and HTTP, usable from Rust, Python and Node.js.",
+              "external": false,
+              "sourceRepo": "manuzhang/awesome-streaming",
+              "depth": 3,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Streaming",
+                "Data Integration and Pipelines",
+                "mq-bridge ![Rust][language-rust]"
+              ],
+              "parentId": "root-big-data-streaming-data-integration-and-pipelines"
+            },
+            {
               "id": "root-big-data-streaming-data-integration-and-pipelines-olake-go-language-go",
               "title": "OLake ![Go][language-go]",
               "kind": "topic",
@@ -14500,8 +14552,8 @@
           "parentId": "root-big-data-streaming"
         }
       ],
-      "stars": 3026,
-      "forks": 329,
+      "stars": 3028,
+      "forks": 331,
       "language": "JavaScript",
       "license": null,
       "topics": [
@@ -14510,8 +14562,8 @@
         "list",
         "stream-processing"
       ],
-      "updated": "2026-10-26T11:45:29Z",
-      "pushed": "2026-10-31T21:08:04Z",
+      "updated": "2026-11-06T15:45:46Z",
+      "pushed": "2026-11-07T21:33:00Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -15361,8 +15413,8 @@
           "parentId": "root-big-data-apache-spark"
         }
       ],
-      "stars": 1903,
-      "forks": 345,
+      "stars": 1905,
+      "forks": 347,
       "language": "Shell",
       "license": "CC0-1.0",
       "topics": [
@@ -15371,7 +15423,7 @@
         "pyspark",
         "sparkr"
       ],
-      "updated": "2026-10-26T11:52:24Z",
+      "updated": "2026-11-04T14:35:19Z",
       "pushed": "2026-02-27T08:06:58Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -35418,8 +35470,8 @@
               "sourceRepo": "briatte/awesome-network-analysis",
               "depth": 2,
               "children": [],
-              "stars": 4806,
-              "forks": 723,
+              "stars": 4805,
+              "forks": 724,
               "language": "Python",
               "license": "CC0-1.0",
               "topics": [
@@ -35444,7 +35496,7 @@
                 "structural-attention",
                 "weisfeiler-lehman"
               ],
-              "updated": "2026-10-24T18:03:43Z",
+              "updated": "2026-11-04T08:03:06Z",
               "pushed": "2023-03-18T12:10:08Z",
               "awesome": true,
               "path": [
@@ -38685,8 +38737,8 @@
           "parentId": "root-big-data-network-analysis"
         }
       ],
-      "stars": 4141,
-      "forks": 644,
+      "stars": 4146,
+      "forks": 645,
       "language": "R",
       "license": null,
       "topics": [
@@ -38706,7 +38758,7 @@
         "social-network-analysis",
         "social-networks"
       ],
-      "updated": "2026-11-01T09:48:13Z",
+      "updated": "2026-11-06T00:30:15Z",
       "pushed": "2026-08-20T13:22:11Z",
       "awesome": true,
       "readmeStatus": "expanded",

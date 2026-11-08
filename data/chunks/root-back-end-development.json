@@ -5738,7 +5738,7 @@
           "parentId": "root-back-end-development-flask"
         }
       ],
-      "stars": 1807,
+      "stars": 1811,
       "forks": 175,
       "language": null,
       "license": "CC0-1.0",
@@ -5748,7 +5748,7 @@
         "flask",
         "flask-resources"
       ],
-      "updated": "2026-11-01T04:51:02Z",
+      "updated": "2026-11-06T17:22:47Z",
       "pushed": "2026-05-13T13:35:25Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -6863,6 +6863,33 @@
                     "Building Images",
                     "Base Images",
                     "melange"
+                  ],
+                  "parentId": "root-back-end-development-docker-building-images-base-images"
+                },
+                {
+                  "id": "root-back-end-development-docker-building-images-base-images-nginx-lua",
+                  "title": "nginx-lua",
+                  "kind": "repo",
+                  "repo": "fabiocicerchia/nginx-lua",
+                  "url": "https://github.com/fabiocicerchia/nginx-lua",
+                  "description": "Latest Nginx with LuaJIT on six base distros (Alma, Alpine, Amazon, Debian, Fedora, Ubuntu).",
+                  "external": false,
+                  "sourceRepo": "veggiemonk/awesome-docker",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Docker",
+                    "Building Images",
+                    "Base Images",
+                    "nginx-lua"
                   ],
                   "parentId": "root-back-end-development-docker-building-images-base-images"
                 },
@@ -10907,6 +10934,32 @@
               "parentId": "root-back-end-development-docker-observability"
             },
             {
+              "id": "root-back-end-development-docker-observability-groundcover",
+              "title": "groundcover",
+              "kind": "link",
+              "repo": "",
+              "url": "https://www.groundcover.com/",
+              "description": ":yen: Monitor Docker containers via an eBPF host sensor — logs, metrics, traces, and APM, deployed inside the user's own cloud (BYOC).",
+              "external": true,
+              "sourceRepo": "veggiemonk/awesome-docker",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Docker",
+                "Observability",
+                "groundcover"
+              ],
+              "parentId": "root-back-end-development-docker-observability"
+            },
+            {
               "id": "root-back-end-development-docker-observability-infracanvas",
               "title": "InfraCanvas",
               "kind": "repo",
@@ -10955,6 +11008,32 @@
                 "Docker",
                 "Observability",
                 "Maintenant"
+              ],
+              "parentId": "root-back-end-development-docker-observability"
+            },
+            {
+              "id": "root-back-end-development-docker-observability-metriclens",
+              "title": "metriclens",
+              "kind": "repo",
+              "repo": "tyshkovskii/metriclens",
+              "url": "https://github.com/tyshkovskii/metriclens",
+              "description": "Auto-discovers Prometheus metrics endpoints across Docker Compose services and visualizes them in a local web UI.",
+              "external": false,
+              "sourceRepo": "veggiemonk/awesome-docker",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Docker",
+                "Observability",
+                "metriclens"
               ],
               "parentId": "root-back-end-development-docker-observability"
             },
@@ -15136,6 +15215,32 @@
               "parentId": "root-back-end-development-docker-where-to-start"
             },
             {
+              "id": "root-back-end-development-docker-where-to-start-docker-terminal-simulator-guided-docker-lessons-in-a-simulated-terminal-in-the-browser-free-and-open-source-no-signup",
+              "title": "Docker Terminal Simulator: Guided Docker lessons in a simulated terminal in the browser. Free and open source, no signup.",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "veggiemonk/awesome-docker",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Docker",
+                "Where to Start",
+                "Docker Terminal Simulator: Guided Docker lessons in a simulated terminal in the browser. Free and open source, no signup."
+              ],
+              "parentId": "root-back-end-development-docker-where-to-start"
+            },
+            {
               "id": "root-back-end-development-docker-where-to-start-docker-training",
               "title": "Docker Training",
               "kind": "link",
@@ -15314,6 +15419,32 @@
                 "Docker",
                 "Where to Start",
                 "Practical Guide about Docker Commands in Spanish This Spanish guide contains the use of basic docker commands with real life examples."
+              ],
+              "parentId": "root-back-end-development-docker-where-to-start"
+            },
+            {
+              "id": "root-back-end-development-docker-where-to-start-prepare-sh-docker-course",
+              "title": "prepare.sh Docker Course",
+              "kind": "link",
+              "repo": "",
+              "url": "https://prepare.sh/course/docker-course",
+              "description": ":yen: Learn Docker in nine hands-on chapters that each run in a live Linux VM in the browser, from a first container to multi-stage builds, registries, volumes, networking, and image CVE scanning.",
+              "external": true,
+              "sourceRepo": "veggiemonk/awesome-docker",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Docker",
+                "Where to Start",
+                "prepare.sh Docker Course"
               ],
               "parentId": "root-back-end-development-docker-where-to-start"
             },
@@ -15995,8 +16126,8 @@
               "sourceRepo": "veggiemonk/awesome-docker",
               "depth": 2,
               "children": [],
-              "stars": 46618,
-              "forks": 8347,
+              "stars": 46659,
+              "forks": 8346,
               "language": "HTML",
               "license": "CC0-1.0",
               "topics": [
@@ -16004,7 +16135,7 @@
                 "awesome-list",
                 "docker-compose"
               ],
-              "updated": "2026-11-01T05:02:15Z",
+              "updated": "2026-11-08T06:25:39Z",
               "pushed": "2026-10-26T02:54:33Z",
               "awesome": true,
               "path": [
@@ -16025,7 +16156,7 @@
               "sourceRepo": "veggiemonk/awesome-docker",
               "depth": 2,
               "children": [],
-              "stars": 16135,
+              "stars": 16139,
               "forks": 2516,
               "language": "Shell",
               "license": "NOASSERTION",
@@ -16049,7 +16180,7 @@
                 "resource",
                 "schedule"
               ],
-              "updated": "2026-11-01T04:56:16Z",
+              "updated": "2026-11-05T10:12:37Z",
               "pushed": "2026-10-31T06:53:23Z",
               "awesome": true,
               "path": [
@@ -16746,6 +16877,32 @@
                 "Docker",
                 "Security Articles",
                 "Lynis is an open source security auditing tool including Docker auditing"
+              ],
+              "parentId": "root-back-end-development-docker-security-articles"
+            },
+            {
+              "id": "root-back-end-development-docker-security-articles-privileged-containers-exercise",
+              "title": "Privileged Containers Exercise",
+              "kind": "link",
+              "repo": "",
+              "url": "https://ransomleak.com/exercises/privileged-containers/",
+              "description": "Escape a privileged Docker container to the host in the browser, then fix it with a non-root user, dropped capabilities, and a read-only rootfs.",
+              "external": true,
+              "sourceRepo": "veggiemonk/awesome-docker",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Docker",
+                "Security Articles",
+                "Privileged Containers Exercise"
               ],
               "parentId": "root-back-end-development-docker-security-articles"
             },
@@ -17690,8 +17847,8 @@
           "parentId": "root-back-end-development-docker"
         }
       ],
-      "stars": 37149,
-      "forks": 3406,
+      "stars": 37193,
+      "forks": 3412,
       "language": null,
       "license": "Apache-2.0",
       "topics": [
@@ -17714,8 +17871,8 @@
         "moby",
         "tools"
       ],
-      "updated": "2026-11-01T03:14:12Z",
-      "pushed": "2026-10-14T20:59:56Z",
+      "updated": "2026-11-08T06:26:08Z",
+      "pushed": "2026-11-04T19:38:56Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -18735,12 +18892,12 @@
           "parentId": "root-back-end-development-pyramid"
         }
       ],
-      "stars": 572,
+      "stars": 571,
       "forks": 52,
       "language": null,
       "license": null,
       "topics": [],
-      "updated": "2026-10-02T19:55:25Z",
+      "updated": "2026-11-06T17:32:41Z",
       "pushed": "2021-07-08T12:28:10Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -25682,7 +25839,7 @@
               "parentId": "root-back-end-development-symfony-education"
             }
           ],
-          "stars": 317,
+          "stars": 316,
           "forks": 32,
           "language": null,
           "license": null,
@@ -25694,7 +25851,7 @@
             "symfony-education",
             "top-sources"
           ],
-          "updated": "2026-10-28T17:33:26Z",
+          "updated": "2026-11-01T13:13:14Z",
           "pushed": "2020-10-08T14:16:54Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -26189,12 +26346,12 @@
           "parentId": "root-back-end-development-symfony"
         }
       ],
-      "stars": 1565,
+      "stars": 1564,
       "forks": 227,
       "language": null,
       "license": null,
       "topics": [],
-      "updated": "2026-10-30T10:38:17Z",
+      "updated": "2026-11-01T13:16:03Z",
       "pushed": "2023-02-22T09:22:45Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -26677,8 +26834,8 @@
                   "sourceRepo": "fukuball/awesome-laravel-education",
                   "depth": 3,
                   "children": [],
-                  "stars": 13130,
-                  "forks": 2344,
+                  "stars": 13134,
+                  "forks": 2346,
                   "language": null,
                   "license": null,
                   "topics": [
@@ -26686,7 +26843,7 @@
                     "laravel",
                     "php"
                   ],
-                  "updated": "2026-10-31T13:56:25Z",
+                  "updated": "2026-11-07T08:29:57Z",
                   "pushed": "2024-07-03T15:59:36Z",
                   "awesome": true,
                   "path": [
@@ -26708,8 +26865,8 @@
                   "sourceRepo": "fukuball/awesome-laravel-education",
                   "depth": 3,
                   "children": [],
-                  "stars": 32779,
-                  "forks": 5130,
+                  "stars": 32788,
+                  "forks": 5122,
                   "language": null,
                   "license": "WTFPL",
                   "topics": [
@@ -26721,7 +26878,7 @@
                     "php-installation",
                     "php-library"
                   ],
-                  "updated": "2026-10-31T13:58:51Z",
+                  "updated": "2026-11-08T06:26:23Z",
                   "pushed": "2026-10-30T20:46:41Z",
                   "awesome": true,
                   "path": [
@@ -33624,8 +33781,8 @@
           "parentId": "root-back-end-development-laravel"
         }
       ],
-      "stars": 13130,
-      "forks": 2344,
+      "stars": 13134,
+      "forks": 2346,
       "language": null,
       "license": null,
       "topics": [
@@ -33633,7 +33790,7 @@
         "laravel",
         "php"
       ],
-      "updated": "2026-10-31T13:56:25Z",
+      "updated": "2026-11-07T08:29:57Z",
       "pushed": "2024-07-03T15:59:36Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -34359,12 +34516,12 @@
               "parentId": "root-back-end-development-rails-gems"
             }
           ],
-          "stars": 2806,
+          "stars": 2805,
           "forks": 282,
           "language": "Ruby",
           "license": null,
           "topics": [],
-          "updated": "2026-10-26T00:51:12Z",
+          "updated": "2026-11-05T11:56:13Z",
           "pushed": "2024-03-12T22:04:35Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -45631,6 +45788,33 @@
                     "Keploy"
                   ],
                   "parentId": "root-back-end-development-rails-other-rails-tools-devtools"
+                },
+                {
+                  "id": "root-back-end-development-rails-other-rails-tools-devtools-testmu-ai-hyperexecute",
+                  "title": "TestMu AI HyperExecute",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://www.testmuai.com/support/docs/capybara-on-hyperexecute-grid/",
+                  "description": "Run Capybara browser tests on TestMu AI's test orchestration cloud.",
+                  "external": true,
+                  "sourceRepo": "gramantin/awesome-rails",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Rails",
+                    "Other Rails Tools",
+                    "DevTools",
+                    "TestMu AI HyperExecute"
+                  ],
+                  "parentId": "root-back-end-development-rails-other-rails-tools-devtools"
                 }
               ],
               "stars": 0,
@@ -45665,7 +45849,7 @@
         }
       ],
       "stars": 3938,
-      "forks": 449,
+      "forks": 450,
       "language": null,
       "license": "MIT",
       "topics": [
@@ -45674,8 +45858,8 @@
         "opensource-apps",
         "rails"
       ],
-      "updated": "2026-10-31T06:27:53Z",
-      "pushed": "2026-10-31T06:27:41Z",
+      "updated": "2026-11-06T23:12:44Z",
+      "pushed": "2026-11-03T09:19:23Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -47029,7 +47213,7 @@
           "parentId": "root-back-end-development-kubernetes"
         }
       ],
-      "stars": 16135,
+      "stars": 16139,
       "forks": 2516,
       "language": "Shell",
       "license": "NOASSERTION",
@@ -47053,7 +47237,7 @@
         "resource",
         "schedule"
       ],
-      "updated": "2026-11-01T04:56:16Z",
+      "updated": "2026-11-05T10:12:37Z",
       "pushed": "2026-10-31T06:53:23Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -53827,8 +54011,8 @@
               "sourceRepo": "shuaibiyy/awesome-terraform",
               "depth": 2,
               "children": [],
-              "stars": 148,
-              "forks": 8,
+              "stars": 149,
+              "forks": 9,
               "language": null,
               "license": "CC0-1.0",
               "topics": [
@@ -53842,8 +54026,8 @@
                 "terraform",
                 "terraform-compliance"
               ],
-              "updated": "2026-10-04T03:07:34Z",
-              "pushed": "2026-07-29T14:43:58Z",
+              "updated": "2026-11-04T14:53:47Z",
+              "pushed": "2026-11-04T14:53:41Z",
               "awesome": true,
               "path": [
                 "Terraform",
@@ -69626,8 +69810,8 @@
               "sourceRepo": "ucg8j/awesome-dash",
               "depth": 2,
               "children": [],
-              "stars": 48777,
-              "forks": 3870,
+              "stars": 48826,
+              "forks": 3874,
               "language": null,
               "license": "CC0-1.0",
               "topics": [
@@ -69637,7 +69821,7 @@
                 "react-component",
                 "react-components"
               ],
-              "updated": "2026-11-01T09:36:54Z",
+              "updated": "2026-11-08T06:25:22Z",
               "pushed": "2026-01-26T16:36:45Z",
               "awesome": true,
               "path": [
@@ -69658,8 +69842,8 @@
               "sourceRepo": "ucg8j/awesome-dash",
               "depth": 2,
               "children": [],
-              "stars": 75121,
-              "forks": 7695,
+              "stars": 75212,
+              "forks": 7697,
               "language": null,
               "license": null,
               "topics": [
@@ -69674,7 +69858,7 @@
                 "tutorial",
                 "typescript"
               ],
-              "updated": "2026-11-01T07:40:29Z",
+              "updated": "2026-11-08T07:36:30Z",
               "pushed": "2026-09-04T01:13:20Z",
               "awesome": true,
               "path": [
@@ -71031,7 +71215,7 @@
           "parentId": "root-back-end-development-dash"
         }
       ],
-      "stars": 2271,
+      "stars": 2273,
       "forks": 260,
       "language": "Python",
       "license": "CC0-1.0",
@@ -71041,7 +71225,7 @@
         "plotly",
         "python"
       ],
-      "updated": "2026-10-26T23:17:58Z",
+      "updated": "2026-11-07T02:11:45Z",
       "pushed": "2024-12-30T09:48:42Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -76531,8 +76715,8 @@
                   "topics": [
                     "fastapi"
                   ],
-                  "updated": "2026-10-31T00:29:13Z",
-                  "pushed": "2026-10-29T00:50:49Z",
+                  "updated": "2026-11-08T06:21:21Z",
+                  "pushed": "2026-11-07T00:46:07Z",
                   "awesome": true,
                   "path": [
                     "FastAPI",
@@ -77328,8 +77512,8 @@
           "parentId": "root-back-end-development-fastapi"
         }
       ],
-      "stars": 11763,
-      "forks": 919,
+      "stars": 11769,
+      "forks": 922,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -77338,7 +77522,7 @@
         "fastapi",
         "starlette"
       ],
-      "updated": "2026-11-01T07:40:59Z",
+      "updated": "2026-11-08T00:26:52Z",
       "pushed": "2026-08-24T17:18:28Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -81417,8 +81601,8 @@
               "sourceRepo": "kdeldycke/awesome-iam",
               "depth": 2,
               "children": [],
-              "stars": 134,
-              "forks": 33,
+              "stars": 133,
+              "forks": 32,
               "language": "HTML",
               "license": "CC0-1.0",
               "topics": [
@@ -81438,7 +81622,7 @@
                 "openidconnect",
                 "security"
               ],
-              "updated": "2026-10-30T16:29:22Z",
+              "updated": "2026-11-05T07:00:52Z",
               "pushed": "2026-10-28T23:35:11Z",
               "awesome": true,
               "path": [
@@ -82519,8 +82703,8 @@
               "sourceRepo": "kdeldycke/awesome-iam",
               "depth": 2,
               "children": [],
-              "stars": 1367,
-              "forks": 108,
+              "stars": 1373,
+              "forks": 111,
               "language": null,
               "license": "CC0-1.0",
               "topics": [
@@ -82545,7 +82729,7 @@
                 "usage-based-billing",
                 "vat"
               ],
-              "updated": "2026-11-01T03:50:30Z",
+              "updated": "2026-11-05T21:20:10Z",
               "pushed": "2026-10-26T10:18:56Z",
               "awesome": true,
               "path": [
@@ -83078,8 +83262,8 @@
                   "sourceRepo": "kdeldycke/awesome-iam",
                   "depth": 3,
                   "children": [],
-                  "stars": 10807,
-                  "forks": 1859,
+                  "stars": 10833,
+                  "forks": 1872,
                   "language": null,
                   "license": "Apache-2.0",
                   "topics": [
@@ -83088,7 +83272,7 @@
                     "hacktoberfest",
                     "security"
                   ],
-                  "updated": "2026-10-31T21:10:13Z",
+                  "updated": "2026-11-08T07:15:56Z",
                   "pushed": "2026-10-30T13:48:16Z",
                   "awesome": true,
                   "path": [
@@ -83432,7 +83616,7 @@
                   "depth": 3,
                   "children": [],
                   "stars": 1440,
-                  "forks": 134,
+                  "forks": 136,
                   "language": "JavaScript",
                   "license": "MIT",
                   "topics": [
@@ -83449,7 +83633,7 @@
                     "crack-captcha",
                     "image-captcha"
                   ],
-                  "updated": "2026-10-28T06:09:56Z",
+                  "updated": "2026-11-05T19:44:33Z",
                   "pushed": "2026-10-20T16:39:03Z",
                   "awesome": true,
                   "path": [
@@ -85185,7 +85369,7 @@
           "parentId": "root-back-end-development-iam"
         }
       ],
-      "stars": 2314,
+      "stars": 2324,
       "forks": 195,
       "language": null,
       "license": "CC0-1.0",
@@ -85211,7 +85395,7 @@
         "webauthn",
         "zero-trust"
       ],
-      "updated": "2026-10-31T12:24:18Z",
+      "updated": "2026-11-08T00:00:21Z",
       "pushed": "2026-10-31T09:06:14Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -90425,7 +90609,7 @@
           "parentId": "root-back-end-development-fiber"
         }
       ],
-      "stars": 857,
+      "stars": 856,
       "forks": 62,
       "language": null,
       "license": "MIT",
@@ -90437,8 +90621,8 @@
         "middleware",
         "recipes"
       ],
-      "updated": "2026-10-29T12:43:25Z",
-      "pushed": "2026-10-29T12:43:21Z",
+      "updated": "2026-11-07T19:54:33Z",
+      "pushed": "2026-11-07T19:54:29Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -91458,7 +91642,7 @@
               "sourceRepo": "devopshivehq/awesome-kustomize",
               "depth": 2,
               "children": [],
-              "stars": 16135,
+              "stars": 16139,
               "forks": 2516,
               "language": "Shell",
               "license": "NOASSERTION",
@@ -91482,7 +91666,7 @@
                 "resource",
                 "schedule"
               ],
-              "updated": "2026-11-01T04:56:16Z",
+              "updated": "2026-11-05T10:12:37Z",
               "pushed": "2026-10-31T06:53:23Z",
               "awesome": true,
               "path": [
@@ -91504,7 +91688,7 @@
               "depth": 2,
               "children": [],
               "stars": 1010,
-              "forks": 73,
+              "forks": 75,
               "language": null,
               "license": "CC0-1.0",
               "topics": [
@@ -93091,6 +93275,33 @@
                   "parentId": "root-back-end-development-opentofu-tools-ci"
                 },
                 {
+                  "id": "root-back-end-development-opentofu-tools-ci-tofu-garnish",
+                  "title": "tofu-garnish",
+                  "kind": "repo",
+                  "repo": "lowlydba/tofu-garnish",
+                  "url": "https://github.com/lowlydba/tofu-garnish",
+                  "description": "GitHub Action to publish OpenTofu outputs as a static GitHub Pages site.",
+                  "external": false,
+                  "sourceRepo": "virtualroot/awesome-opentofu",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "OpenTofu",
+                    "Tools",
+                    "CI",
+                    "tofu-garnish"
+                  ],
+                  "parentId": "root-back-end-development-opentofu-tools-ci"
+                },
+                {
                   "id": "root-back-end-development-opentofu-tools-ci-tofui",
                   "title": "tofUI",
                   "kind": "repo",
@@ -93430,6 +93641,33 @@
               "url": "https://github.com/virtualroot/awesome-opentofu#platforms",
               "children": [
                 {
+                  "id": "root-back-end-development-opentofu-tools-platforms-buddy",
+                  "title": "Buddy",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://buddy.works",
+                  "description": "Hosted CI/CD platform with native OpenTofu and Terraform plan, apply, and drift-detection actions, approval gates, and locked state storage.",
+                  "external": true,
+                  "sourceRepo": "virtualroot/awesome-opentofu",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "OpenTofu",
+                    "Tools",
+                    "Platforms",
+                    "Buddy"
+                  ],
+                  "parentId": "root-back-end-development-opentofu-tools-platforms"
+                },
+                {
                   "id": "root-back-end-development-opentofu-tools-platforms-digger",
                   "title": "digger",
                   "kind": "repo",
@@ -93453,6 +93691,33 @@
                     "Tools",
                     "Platforms",
                     "digger"
+                  ],
+                  "parentId": "root-back-end-development-opentofu-tools-platforms"
+                },
+                {
+                  "id": "root-back-end-development-opentofu-tools-platforms-kumoss",
+                  "title": "Kumoss",
+                  "kind": "repo",
+                  "repo": "inditextech/kumoss",
+                  "url": "https://github.com/inditextech/kumoss",
+                  "description": "Open-source, self-hosted AI assistant that plugs into your existing Git, LLM and identity stack, turning plain-language day-2 requests into plan-validated OpenTofu pull requests with drift reconciled.",
+                  "external": false,
+                  "sourceRepo": "virtualroot/awesome-opentofu",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "OpenTofu",
+                    "Tools",
+                    "Platforms",
+                    "Kumoss"
                   ],
                   "parentId": "root-back-end-development-opentofu-tools-platforms"
                 },
@@ -94880,8 +95145,8 @@
           "parentId": "root-back-end-development-opentofu"
         }
       ],
-      "stars": 212,
-      "forks": 29,
+      "stars": 215,
+      "forks": 33,
       "language": "SCSS",
       "license": "CC0-1.0",
       "topics": [
@@ -94894,8 +95159,8 @@
         "opentofu",
         "tofu"
       ],
-      "updated": "2026-10-28T13:56:06Z",
-      "pushed": "2026-10-28T11:31:33Z",
+      "updated": "2026-11-07T20:04:32Z",
+      "pushed": "2026-11-07T20:04:27Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
