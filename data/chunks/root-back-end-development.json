@@ -5738,8 +5738,8 @@
           "parentId": "root-back-end-development-flask"
         }
       ],
-      "stars": 1811,
-      "forks": 175,
+      "stars": 1815,
+      "forks": 177,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -5748,7 +5748,7 @@
         "flask",
         "flask-resources"
       ],
-      "updated": "2026-11-06T17:22:47Z",
+      "updated": "2026-11-14T20:03:28Z",
       "pushed": "2026-05-13T13:35:25Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -16126,8 +16126,8 @@
               "sourceRepo": "veggiemonk/awesome-docker",
               "depth": 2,
               "children": [],
-              "stars": 46659,
-              "forks": 8346,
+              "stars": 46704,
+              "forks": 8343,
               "language": "HTML",
               "license": "CC0-1.0",
               "topics": [
@@ -16135,8 +16135,8 @@
                 "awesome-list",
                 "docker-compose"
               ],
-              "updated": "2026-11-08T06:25:39Z",
-              "pushed": "2026-10-26T02:54:33Z",
+              "updated": "2026-11-15T05:50:25Z",
+              "pushed": "2026-11-14T00:46:37Z",
               "awesome": true,
               "path": [
                 "Docker",
@@ -16156,8 +16156,8 @@
               "sourceRepo": "veggiemonk/awesome-docker",
               "depth": 2,
               "children": [],
-              "stars": 16139,
-              "forks": 2516,
+              "stars": 16140,
+              "forks": 2519,
               "language": "Shell",
               "license": "NOASSERTION",
               "topics": [
@@ -16180,7 +16180,7 @@
                 "resource",
                 "schedule"
               ],
-              "updated": "2026-11-05T10:12:37Z",
+              "updated": "2026-11-14T10:09:24Z",
               "pushed": "2026-10-31T06:53:23Z",
               "awesome": true,
               "path": [
@@ -17847,8 +17847,8 @@
           "parentId": "root-back-end-development-docker"
         }
       ],
-      "stars": 37193,
-      "forks": 3412,
+      "stars": 37235,
+      "forks": 3420,
       "language": null,
       "license": "Apache-2.0",
       "topics": [
@@ -17871,8 +17871,8 @@
         "moby",
         "tools"
       ],
-      "updated": "2026-11-08T06:26:08Z",
-      "pushed": "2026-11-04T19:38:56Z",
+      "updated": "2026-11-15T06:20:53Z",
+      "pushed": "2026-11-12T09:05:02Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -18892,12 +18892,12 @@
           "parentId": "root-back-end-development-pyramid"
         }
       ],
-      "stars": 571,
+      "stars": 570,
       "forks": 52,
       "language": null,
       "license": null,
       "topics": [],
-      "updated": "2026-11-06T17:32:41Z",
+      "updated": "2026-11-15T05:43:04Z",
       "pushed": "2021-07-08T12:28:10Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -21819,6 +21819,33 @@
                     "Plugins",
                     "Miscellaneous",
                     "Inertia plugin"
+                  ],
+                  "parentId": "root-back-end-development-cakephp-plugins-miscellaneous"
+                },
+                {
+                  "id": "root-back-end-development-cakephp-plugins-miscellaneous-interact-plugin",
+                  "title": "Interact plugin",
+                  "kind": "repo",
+                  "repo": "josbeir/cakephp-interact",
+                  "url": "https://github.com/josbeir/cakephp-interact",
+                  "description": "Interactive pages using native CakePHP templates and Alpine.js.",
+                  "external": false,
+                  "sourceRepo": "friendsofcake/awesome-cakephp",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "CakePHP",
+                    "Plugins",
+                    "Miscellaneous",
+                    "Interact plugin"
                   ],
                   "parentId": "root-back-end-development-cakephp-plugins-miscellaneous"
                 },
@@ -25294,7 +25321,7 @@
           "parentId": "root-back-end-development-cakephp"
         }
       ],
-      "stars": 934,
+      "stars": 935,
       "forks": 223,
       "language": null,
       "license": "WTFPL",
@@ -25302,8 +25329,8 @@
         "awesome",
         "awesome-list"
       ],
-      "updated": "2026-10-26T12:02:46Z",
-      "pushed": "2026-10-23T17:00:27Z",
+      "updated": "2026-11-11T09:36:06Z",
+      "pushed": "2026-11-11T09:36:00Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -25851,7 +25878,7 @@
             "symfony-education",
             "top-sources"
           ],
-          "updated": "2026-11-01T13:13:14Z",
+          "updated": "2026-11-12T20:38:31Z",
           "pushed": "2020-10-08T14:16:54Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -26351,7 +26378,7 @@
       "language": null,
       "license": null,
       "topics": [],
-      "updated": "2026-11-01T13:16:03Z",
+      "updated": "2026-11-12T11:41:27Z",
       "pushed": "2023-02-22T09:22:45Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -26834,8 +26861,8 @@
                   "sourceRepo": "fukuball/awesome-laravel-education",
                   "depth": 3,
                   "children": [],
-                  "stars": 13134,
-                  "forks": 2346,
+                  "stars": 13141,
+                  "forks": 2349,
                   "language": null,
                   "license": null,
                   "topics": [
@@ -26843,7 +26870,7 @@
                     "laravel",
                     "php"
                   ],
-                  "updated": "2026-11-07T08:29:57Z",
+                  "updated": "2026-11-14T17:27:43Z",
                   "pushed": "2024-07-03T15:59:36Z",
                   "awesome": true,
                   "path": [
@@ -26865,8 +26892,8 @@
                   "sourceRepo": "fukuball/awesome-laravel-education",
                   "depth": 3,
                   "children": [],
-                  "stars": 32788,
-                  "forks": 5122,
+                  "stars": 32801,
+                  "forks": 5117,
                   "language": null,
                   "license": "WTFPL",
                   "topics": [
@@ -26878,7 +26905,7 @@
                     "php-installation",
                     "php-library"
                   ],
-                  "updated": "2026-11-08T06:26:23Z",
+                  "updated": "2026-11-15T05:40:04Z",
                   "pushed": "2026-10-30T20:46:41Z",
                   "awesome": true,
                   "path": [
@@ -32904,7 +32931,7 @@
               "parentId": "root-back-end-development-laravel-education"
             }
           ],
-          "stars": 398,
+          "stars": 399,
           "forks": 60,
           "language": "PHP",
           "license": "MIT",
@@ -32913,7 +32940,7 @@
             "laravel",
             "laravel-documentation"
           ],
-          "updated": "2026-10-23T07:36:20Z",
+          "updated": "2026-11-10T13:26:42Z",
           "pushed": "2022-09-03T03:48:45Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -33781,8 +33808,8 @@
           "parentId": "root-back-end-development-laravel"
         }
       ],
-      "stars": 13134,
-      "forks": 2346,
+      "stars": 13141,
+      "forks": 2349,
       "language": null,
       "license": null,
       "topics": [
@@ -33790,7 +33817,7 @@
         "laravel",
         "php"
       ],
-      "updated": "2026-11-07T08:29:57Z",
+      "updated": "2026-11-14T17:27:43Z",
       "pushed": "2024-07-03T15:59:36Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -34516,12 +34543,12 @@
               "parentId": "root-back-end-development-rails-gems"
             }
           ],
-          "stars": 2805,
+          "stars": 2804,
           "forks": 282,
           "language": "Ruby",
           "license": null,
           "topics": [],
-          "updated": "2026-11-05T11:56:13Z",
+          "updated": "2026-11-09T21:49:39Z",
           "pushed": "2024-03-12T22:04:35Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -45849,7 +45876,7 @@
         }
       ],
       "stars": 3938,
-      "forks": 450,
+      "forks": 451,
       "language": null,
       "license": "MIT",
       "topics": [
@@ -45858,7 +45885,7 @@
         "opensource-apps",
         "rails"
       ],
-      "updated": "2026-11-06T23:12:44Z",
+      "updated": "2026-11-15T02:29:02Z",
       "pushed": "2026-11-03T09:19:23Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -46542,7 +46569,7 @@
         "phalcon-validators",
         "php"
       ],
-      "updated": "2026-10-26T12:09:55Z",
+      "updated": "2026-11-10T13:15:14Z",
       "pushed": "2026-10-23T03:25:35Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -47213,8 +47240,8 @@
           "parentId": "root-back-end-development-kubernetes"
         }
       ],
-      "stars": 16139,
-      "forks": 2516,
+      "stars": 16140,
+      "forks": 2519,
       "language": "Shell",
       "license": "NOASSERTION",
       "topics": [
@@ -47237,7 +47264,7 @@
         "resource",
         "schedule"
       ],
-      "updated": "2026-11-05T10:12:37Z",
+      "updated": "2026-11-14T10:09:24Z",
       "pushed": "2026-10-31T06:53:23Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -47503,12 +47530,12 @@
           "parentId": "root-back-end-development-lumen"
         }
       ],
-      "stars": 329,
+      "stars": 331,
       "forks": 61,
       "language": null,
       "license": null,
       "topics": [],
-      "updated": "2026-06-01T21:42:21Z",
+      "updated": "2026-11-11T00:56:13Z",
       "pushed": "2021-04-20T12:32:41Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -54012,7 +54039,7 @@
               "depth": 2,
               "children": [],
               "stars": 149,
-              "forks": 9,
+              "forks": 10,
               "language": null,
               "license": "CC0-1.0",
               "topics": [
@@ -59342,33 +59369,6 @@
                   "parentId": "root-back-end-development-terraform-providers-vendor-supported-providers"
                 },
                 {
-                  "id": "root-back-end-development-terraform-providers-vendor-supported-providers-terraform-provider-qovery",
-                  "title": "terraform-provider-qovery",
-                  "kind": "repo",
-                  "repo": "qovery/terraform-provider-qovery",
-                  "url": "https://github.com/qovery/terraform-provider-qovery",
-                  "description": "Provider for Qovery — manage Kubernetes deployments, environments, applications, databases, Helm charts, and Terraform services on AWS, GCP, Azure, and Scaleway.",
-                  "external": false,
-                  "sourceRepo": "shuaibiyy/awesome-terraform",
-                  "depth": 3,
-                  "children": [],
-                  "stars": 0,
-                  "forks": 0,
-                  "language": null,
-                  "license": null,
-                  "topics": [],
-                  "updated": null,
-                  "pushed": null,
-                  "awesome": false,
-                  "path": [
-                    "Terraform",
-                    "Providers",
-                    "Vendor supported providers",
-                    "terraform-provider-qovery"
-                  ],
-                  "parentId": "root-back-end-development-terraform-providers-vendor-supported-providers"
-                },
-                {
                   "id": "root-back-end-development-terraform-providers-vendor-supported-providers-terraform-provider-pingdom",
                   "title": "terraform-provider-pingdom",
                   "kind": "repo",
@@ -59392,6 +59392,33 @@
                     "Providers",
                     "Vendor supported providers",
                     "terraform-provider-pingdom"
+                  ],
+                  "parentId": "root-back-end-development-terraform-providers-vendor-supported-providers"
+                },
+                {
+                  "id": "root-back-end-development-terraform-providers-vendor-supported-providers-terraform-provider-qovery",
+                  "title": "terraform-provider-qovery",
+                  "kind": "repo",
+                  "repo": "qovery/terraform-provider-qovery",
+                  "url": "https://github.com/qovery/terraform-provider-qovery",
+                  "description": "Provider for Qovery: manage Kubernetes clusters, environments, applications, databases, Helm charts and Terraform services on AWS, GCP, Azure and Scaleway. Also published in the OpenTofu registry.",
+                  "external": false,
+                  "sourceRepo": "shuaibiyy/awesome-terraform",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Terraform",
+                    "Providers",
+                    "Vendor supported providers",
+                    "terraform-provider-qovery"
                   ],
                   "parentId": "root-back-end-development-terraform-providers-vendor-supported-providers"
                 },
@@ -69810,8 +69837,8 @@
               "sourceRepo": "ucg8j/awesome-dash",
               "depth": 2,
               "children": [],
-              "stars": 48826,
-              "forks": 3874,
+              "stars": 48878,
+              "forks": 3875,
               "language": null,
               "license": "CC0-1.0",
               "topics": [
@@ -69821,7 +69848,7 @@
                 "react-component",
                 "react-components"
               ],
-              "updated": "2026-11-08T06:25:22Z",
+              "updated": "2026-11-15T07:28:11Z",
               "pushed": "2026-01-26T16:36:45Z",
               "awesome": true,
               "path": [
@@ -69842,8 +69869,8 @@
               "sourceRepo": "ucg8j/awesome-dash",
               "depth": 2,
               "children": [],
-              "stars": 75212,
-              "forks": 7697,
+              "stars": 75286,
+              "forks": 7696,
               "language": null,
               "license": null,
               "topics": [
@@ -69858,7 +69885,7 @@
                 "tutorial",
                 "typescript"
               ],
-              "updated": "2026-11-08T07:36:30Z",
+              "updated": "2026-11-15T05:56:27Z",
               "pushed": "2026-09-04T01:13:20Z",
               "awesome": true,
               "path": [
@@ -71215,7 +71242,7 @@
           "parentId": "root-back-end-development-dash"
         }
       ],
-      "stars": 2273,
+      "stars": 2274,
       "forks": 260,
       "language": "Python",
       "license": "CC0-1.0",
@@ -71225,7 +71252,7 @@
         "plotly",
         "python"
       ],
-      "updated": "2026-11-07T02:11:45Z",
+      "updated": "2026-11-12T22:40:59Z",
       "pushed": "2024-12-30T09:48:42Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -76709,14 +76736,14 @@
                   "depth": 3,
                   "children": [],
                   "stars": 1622,
-                  "forks": 141,
+                  "forks": 140,
                   "language": "TypeScript",
                   "license": null,
                   "topics": [
                     "fastapi"
                   ],
                   "updated": "2026-11-08T06:21:21Z",
-                  "pushed": "2026-11-07T00:46:07Z",
+                  "pushed": "2026-11-13T00:46:06Z",
                   "awesome": true,
                   "path": [
                     "FastAPI",
@@ -77512,8 +77539,8 @@
           "parentId": "root-back-end-development-fastapi"
         }
       ],
-      "stars": 11769,
-      "forks": 922,
+      "stars": 11778,
+      "forks": 920,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -77522,7 +77549,7 @@
         "fastapi",
         "starlette"
       ],
-      "updated": "2026-11-08T00:26:52Z",
+      "updated": "2026-11-14T18:58:19Z",
       "pushed": "2026-08-24T17:18:28Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -81601,8 +81628,8 @@
               "sourceRepo": "kdeldycke/awesome-iam",
               "depth": 2,
               "children": [],
-              "stars": 133,
-              "forks": 32,
+              "stars": 135,
+              "forks": 33,
               "language": "HTML",
               "license": "CC0-1.0",
               "topics": [
@@ -81622,7 +81649,7 @@
                 "openidconnect",
                 "security"
               ],
-              "updated": "2026-11-05T07:00:52Z",
+              "updated": "2026-11-12T11:52:05Z",
               "pushed": "2026-10-28T23:35:11Z",
               "awesome": true,
               "path": [
@@ -82703,7 +82730,7 @@
               "sourceRepo": "kdeldycke/awesome-iam",
               "depth": 2,
               "children": [],
-              "stars": 1373,
+              "stars": 1379,
               "forks": 111,
               "language": null,
               "license": "CC0-1.0",
@@ -82729,8 +82756,8 @@
                 "usage-based-billing",
                 "vat"
               ],
-              "updated": "2026-11-05T21:20:10Z",
-              "pushed": "2026-10-26T10:18:56Z",
+              "updated": "2026-11-14T07:13:45Z",
+              "pushed": "2026-11-14T14:13:11Z",
               "awesome": true,
               "path": [
                 "IAM",
@@ -83262,8 +83289,8 @@
                   "sourceRepo": "kdeldycke/awesome-iam",
                   "depth": 3,
                   "children": [],
-                  "stars": 10833,
-                  "forks": 1872,
+                  "stars": 10864,
+                  "forks": 1877,
                   "language": null,
                   "license": "Apache-2.0",
                   "topics": [
@@ -83272,7 +83299,7 @@
                     "hacktoberfest",
                     "security"
                   ],
-                  "updated": "2026-11-08T07:15:56Z",
+                  "updated": "2026-11-15T05:50:18Z",
                   "pushed": "2026-10-30T13:48:16Z",
                   "awesome": true,
                   "path": [
@@ -83615,7 +83642,7 @@
                   "sourceRepo": "kdeldycke/awesome-iam",
                   "depth": 3,
                   "children": [],
-                  "stars": 1440,
+                  "stars": 1444,
                   "forks": 136,
                   "language": "JavaScript",
                   "license": "MIT",
@@ -83633,7 +83660,7 @@
                     "crack-captcha",
                     "image-captcha"
                   ],
-                  "updated": "2026-11-05T19:44:33Z",
+                  "updated": "2026-11-13T01:46:37Z",
                   "pushed": "2026-10-20T16:39:03Z",
                   "awesome": true,
                   "path": [
@@ -85369,8 +85396,8 @@
           "parentId": "root-back-end-development-iam"
         }
       ],
-      "stars": 2324,
-      "forks": 195,
+      "stars": 2327,
+      "forks": 197,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -85395,8 +85422,8 @@
         "webauthn",
         "zero-trust"
       ],
-      "updated": "2026-11-08T00:00:21Z",
-      "pushed": "2026-10-31T09:06:14Z",
+      "updated": "2026-11-09T20:18:11Z",
+      "pushed": "2026-11-09T13:09:46Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -90609,7 +90636,7 @@
           "parentId": "root-back-end-development-fiber"
         }
       ],
-      "stars": 856,
+      "stars": 857,
       "forks": 62,
       "language": null,
       "license": "MIT",
@@ -90621,8 +90648,8 @@
         "middleware",
         "recipes"
       ],
-      "updated": "2026-11-07T19:54:33Z",
-      "pushed": "2026-11-07T19:54:29Z",
+      "updated": "2026-11-12T14:57:28Z",
+      "pushed": "2026-11-12T14:57:22Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -91642,8 +91669,8 @@
               "sourceRepo": "devopshivehq/awesome-kustomize",
               "depth": 2,
               "children": [],
-              "stars": 16139,
-              "forks": 2516,
+              "stars": 16140,
+              "forks": 2519,
               "language": "Shell",
               "license": "NOASSERTION",
               "topics": [
@@ -91666,7 +91693,7 @@
                 "resource",
                 "schedule"
               ],
-              "updated": "2026-11-05T10:12:37Z",
+              "updated": "2026-11-14T10:09:24Z",
               "pushed": "2026-10-31T06:53:23Z",
               "awesome": true,
               "path": [
@@ -91756,7 +91783,7 @@
           "parentId": "root-back-end-development-kustomize"
         }
       ],
-      "stars": 123,
+      "stars": 124,
       "forks": 7,
       "language": null,
       "license": "CC-BY-4.0",
@@ -91769,7 +91796,7 @@
         "kustomize",
         "kustomize-plugin"
       ],
-      "updated": "2026-09-17T08:55:02Z",
+      "updated": "2026-11-12T11:43:31Z",
       "pushed": "2026-04-07T17:10:50Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -95145,7 +95172,7 @@
           "parentId": "root-back-end-development-opentofu"
         }
       ],
-      "stars": 215,
+      "stars": 217,
       "forks": 33,
       "language": "SCSS",
       "license": "CC0-1.0",
@@ -95159,7 +95186,7 @@
         "opentofu",
         "tofu"
       ],
-      "updated": "2026-11-07T20:04:32Z",
+      "updated": "2026-11-12T11:43:20Z",
       "pushed": "2026-11-07T20:04:27Z",
       "awesome": true,
       "readmeStatus": "expanded",

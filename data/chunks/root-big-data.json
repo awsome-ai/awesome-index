@@ -1043,8 +1043,8 @@
       "sourceRepo": "sindresorhus/awesome",
       "depth": 1,
       "children": [],
-      "stars": 79979,
-      "forks": 11937,
+      "stars": 80123,
+      "forks": 11953,
       "language": null,
       "license": "MIT",
       "topics": [
@@ -1053,8 +1053,8 @@
         "datasets",
         "opendata"
       ],
-      "updated": "2026-11-08T06:25:05Z",
-      "pushed": "2026-11-07T15:44:21Z",
+      "updated": "2026-11-15T08:23:26Z",
+      "pushed": "2026-11-14T15:52:54Z",
       "awesome": true,
       "readmeStatus": "empty",
       "path": [
@@ -1563,7 +1563,7 @@
       "language": null,
       "license": null,
       "topics": [],
-      "updated": "2026-11-05T02:23:18Z",
+      "updated": "2026-11-13T03:08:41Z",
       "pushed": "2024-05-07T19:21:33Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -1935,7 +1935,7 @@
                   "title": "Riak",
                   "kind": "link",
                   "repo": "",
-                  "url": "https://docs.basho.com/riak/kv/",
+                  "url": "https://docs.riak.com/riak/kv/latest/",
                   "description": "A distributed database designed to deliver maximum data availability by distributing data across multiple servers.",
                   "external": true,
                   "sourceRepo": "igorbarinov/awesome-data-engineering",
@@ -2698,7 +2698,7 @@
                   "title": "OrientDB",
                   "kind": "link",
                   "repo": "",
-                  "url": "https://orientdb.com",
+                  "url": "https://orientdb.dev/",
                   "description": "2nd Generation Distributed Graph Database with the flexibility of Documents in one product with an Open Source commercial friendly license.",
                   "external": true,
                   "sourceRepo": "igorbarinov/awesome-data-engineering",
@@ -2750,11 +2750,11 @@
                 {
                   "id": "root-big-data-data-engineering-databases-graph-titan",
                   "title": "Titan",
-                  "kind": "link",
-                  "repo": "",
-                  "url": "https://titan.thinkaurelius.com",
+                  "kind": "repo",
+                  "repo": "thinkaurelius/titan",
+                  "url": "https://github.com/thinkaurelius/titan",
                   "description": "A scalable graph database optimized for storing and querying graphs containing hundreds of billions of vertices and edges distributed across a multi-machine cluster.",
-                  "external": true,
+                  "external": false,
                   "sourceRepo": "igorbarinov/awesome-data-engineering",
                   "depth": 3,
                   "children": [],
@@ -3610,6 +3610,33 @@
                     "Manticore Search"
                   ],
                   "parentId": "root-big-data-data-engineering-databases-other"
+                },
+                {
+                  "id": "root-big-data-data-engineering-databases-other-pixeltable",
+                  "title": "Pixeltable",
+                  "kind": "repo",
+                  "repo": "pixeltable/pixeltable",
+                  "url": "https://github.com/pixeltable/pixeltable",
+                  "description": "Declarative multimodal AI data engine providing versioned tables, computed columns, incremental transformation, and vector search.",
+                  "external": false,
+                  "sourceRepo": "igorbarinov/awesome-data-engineering",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Data Engineering",
+                    "Databases",
+                    "Other",
+                    "Pixeltable"
+                  ],
+                  "parentId": "root-big-data-data-engineering-databases-other"
                 }
               ],
               "stars": 0,
@@ -4280,6 +4307,32 @@
                 "Data Engineering",
                 "Data Ingestion",
                 "dlt"
+              ],
+              "parentId": "root-big-data-data-engineering-data-ingestion"
+            },
+            {
+              "id": "root-big-data-data-engineering-data-ingestion-adbcbridge",
+              "title": "adbcBridge",
+              "kind": "repo",
+              "repo": "singhpratech/adbcbridge",
+              "url": "https://github.com/singhpratech/adbcbridge",
+              "description": "Driver for ADBC, Apache Arrow's database connectivity API, that sits on top of any ODBC driver, so databases with no native Arrow driver return columnar Arrow record batches and take bulk ingest.",
+              "external": false,
+              "sourceRepo": "igorbarinov/awesome-data-engineering",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Data Engineering",
+                "Data Ingestion",
+                "adbcBridge"
               ],
               "parentId": "root-big-data-data-engineering-data-ingestion"
             },
@@ -5194,6 +5247,110 @@
                 "Scriptella ETL"
               ],
               "parentId": "root-big-data-data-engineering-data-ingestion"
+            },
+            {
+              "id": "root-big-data-data-engineering-data-ingestion-renart",
+              "title": "Renart",
+              "kind": "repo",
+              "repo": "renart-data/renart",
+              "url": "https://github.com/renart-data/renart",
+              "description": "Local-first IDE for authoring and running SQL and Python data pipelines stored in Git.",
+              "external": false,
+              "sourceRepo": "igorbarinov/awesome-data-engineering",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Data Engineering",
+                "Data Ingestion",
+                "Renart"
+              ],
+              "parentId": "root-big-data-data-engineering-data-ingestion"
+            },
+            {
+              "id": "root-big-data-data-engineering-data-ingestion-olake",
+              "title": "OLake",
+              "kind": "repo",
+              "repo": "datazip-inc/olake",
+              "url": "https://github.com/datazip-inc/olake",
+              "description": "Open-source replication of Postgres, MySQL, MongoDB, Oracle, SQL Server, DB2, Kafka and S3 into Apache Iceberg, with CDC and table maintenance. Written in Go.",
+              "external": false,
+              "sourceRepo": "igorbarinov/awesome-data-engineering",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Data Engineering",
+                "Data Ingestion",
+                "OLake"
+              ],
+              "parentId": "root-big-data-data-engineering-data-ingestion"
+            },
+            {
+              "id": "root-big-data-data-engineering-data-ingestion-firecrawl",
+              "title": "Firecrawl",
+              "kind": "repo",
+              "repo": "firecrawl/firecrawl",
+              "url": "https://github.com/firecrawl/firecrawl",
+              "description": "Open-source web data API that scrapes, crawls, maps, and searches the web and returns Markdown or structured JSON for data pipelines and LLM ingestion.",
+              "external": false,
+              "sourceRepo": "igorbarinov/awesome-data-engineering",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Data Engineering",
+                "Data Ingestion",
+                "Firecrawl"
+              ],
+              "parentId": "root-big-data-data-engineering-data-ingestion"
+            },
+            {
+              "id": "root-big-data-data-engineering-data-ingestion-mq-bridge",
+              "title": "mq-bridge",
+              "kind": "repo",
+              "repo": "marcomq/mq-bridge",
+              "url": "https://github.com/marcomq/mq-bridge",
+              "description": "Embeddable Rust engine and CLI that moves data between Kafka, NATS, RabbitMQ, MQTT, SQL databases, Postgres/MongoDB CDC and Parquet on S3/GCS/Azure, with bindings for Python and Node.js.",
+              "external": false,
+              "sourceRepo": "igorbarinov/awesome-data-engineering",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Data Engineering",
+                "Data Ingestion",
+                "mq-bridge"
+              ],
+              "parentId": "root-big-data-data-engineering-data-ingestion"
             }
           ],
           "stars": 0,
@@ -5825,7 +5982,7 @@
               "title": "SequenceFile",
               "kind": "link",
               "repo": "",
-              "url": "https://wiki.apache.org/hadoop/SequenceFile",
+              "url": "https://cwiki.apache.org/confluence/display/HADOOP2/SequenceFile",
               "description": "A flat file consisting of binary key/value pairs. It is extensively used in MapReduce as input/output formats.",
               "external": true,
               "sourceRepo": "igorbarinov/awesome-data-engineering",
@@ -6212,7 +6369,7 @@
               "title": "Spring Cloud Dataflow",
               "kind": "link",
               "repo": "",
-              "url": "https://cloud.spring.io/spring-cloud-dataflow/",
+              "url": "https://dataflow.spring.io/",
               "description": "Streaming and tasks execution between Spring Boot apps.",
               "external": true,
               "sourceRepo": "igorbarinov/awesome-data-engineering",
@@ -6412,6 +6569,58 @@
                 "Data Engineering",
                 "Stream Processing",
                 "Pathway"
+              ],
+              "parentId": "root-big-data-data-engineering-stream-processing"
+            },
+            {
+              "id": "root-big-data-data-engineering-stream-processing-timeplus-proton",
+              "title": "Timeplus Proton",
+              "kind": "repo",
+              "repo": "timeplus-io/proton",
+              "url": "https://github.com/timeplus-io/proton",
+              "description": "Streaming SQL engine in a single C++ binary, powered by ClickHouse; a lightweight alternative to Flink and ksqlDB for streaming ETL, windowed aggregations, joins and materialized views over Kafka.",
+              "external": false,
+              "sourceRepo": "igorbarinov/awesome-data-engineering",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Data Engineering",
+                "Stream Processing",
+                "Timeplus Proton"
+              ],
+              "parentId": "root-big-data-data-engineering-stream-processing"
+            },
+            {
+              "id": "root-big-data-data-engineering-stream-processing-cardinalityestimation",
+              "title": "CardinalityEstimation",
+              "kind": "repo",
+              "repo": "saguiitay/cardinalityestimation",
+              "url": "https://github.com/saguiitay/cardinalityestimation",
+              "description": "C# library using HyperLogLog for approximate distinct counting in data streams, with mergeable estimators and serialization.",
+              "external": false,
+              "sourceRepo": "igorbarinov/awesome-data-engineering",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Data Engineering",
+                "Stream Processing",
+                "CardinalityEstimation"
               ],
               "parentId": "root-big-data-data-engineering-stream-processing"
             }
@@ -7375,11 +7584,11 @@
             {
               "id": "root-big-data-data-engineering-charts-and-dashboards-smoothiecharts",
               "title": "SmoothieCharts",
-              "kind": "link",
-              "repo": "",
-              "url": "https://smoothiecharts.org",
+              "kind": "repo",
+              "repo": "joewalnes/smoothie",
+              "url": "https://github.com/joewalnes/smoothie",
               "description": "A JavaScript Charting Library for Streaming Data.",
-              "external": true,
+              "external": false,
               "sourceRepo": "igorbarinov/awesome-data-engineering",
               "depth": 2,
               "children": [],
@@ -7581,6 +7790,32 @@
               "parentId": "root-big-data-data-engineering-charts-and-dashboards"
             },
             {
+              "id": "root-big-data-data-engineering-charts-and-dashboards-streamlit",
+              "title": "Streamlit",
+              "kind": "link",
+              "repo": "",
+              "url": "https://streamlit.io/",
+              "description": "An open-source Python framework for building interactive data apps and dashboards with minimal code. Connects to any data source and supports real-time updates, caching, and one-click deployment.",
+              "external": true,
+              "sourceRepo": "igorbarinov/awesome-data-engineering",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Data Engineering",
+                "Charts and Dashboards",
+                "Streamlit"
+              ],
+              "parentId": "root-big-data-data-engineering-charts-and-dashboards"
+            },
+            {
               "id": "root-big-data-data-engineering-charts-and-dashboards-seaborn",
               "title": "Seaborn",
               "kind": "link",
@@ -7733,6 +7968,32 @@
                 "Data Engineering",
                 "Charts and Dashboards",
                 "FlexViz"
+              ],
+              "parentId": "root-big-data-data-engineering-charts-and-dashboards"
+            },
+            {
+              "id": "root-big-data-data-engineering-charts-and-dashboards-geosql",
+              "title": "GeoSQL",
+              "kind": "repo",
+              "repo": "dekart-xyz/geosql",
+              "url": "https://github.com/dekart-xyz/geosql",
+              "description": "Claude/Codex skill for cost-safe geospatial SQL on BigQuery and Snowflake.",
+              "external": false,
+              "sourceRepo": "igorbarinov/awesome-data-engineering",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Data Engineering",
+                "Charts and Dashboards",
+                "GeoSQL"
               ],
               "parentId": "root-big-data-data-engineering-charts-and-dashboards"
             }
@@ -7946,7 +8207,7 @@
               "title": "Cascading",
               "kind": "link",
               "repo": "",
-              "url": "https://www.cascading.org/",
+              "url": "https://cascading.wensel.net/",
               "description": "Java based application development platform.",
               "external": true,
               "sourceRepo": "igorbarinov/awesome-data-engineering",
@@ -8152,11 +8413,11 @@
             {
               "id": "root-big-data-data-engineering-workflow-dataform",
               "title": "Dataform",
-              "kind": "link",
-              "repo": "",
-              "url": "https://dataform.co/",
+              "kind": "repo",
+              "repo": "dataform-co/dataform",
+              "url": "https://github.com/dataform-co/dataform",
               "description": "An open-source framework and web based IDE to manage datasets and their dependencies. SQLX extends your existing SQL warehouse dialect to add features that support dependency management, testing, documentation and more.",
-              "external": true,
+              "external": false,
               "sourceRepo": "igorbarinov/awesome-data-engineering",
               "depth": 2,
               "children": [],
@@ -8484,6 +8745,32 @@
                 "Data Engineering",
                 "Workflow",
                 "SQLMesh"
+              ],
+              "parentId": "root-big-data-data-engineering-workflow"
+            },
+            {
+              "id": "root-big-data-data-engineering-workflow-ciaren",
+              "title": "Ciaren",
+              "kind": "repo",
+              "repo": "ciaren-labs/ciaren",
+              "url": "https://github.com/ciaren-labs/ciaren",
+              "description": "A local-first visual ETL and ML workflow builder with per-step previews, cron scheduling, and export to pandas or Polars code.",
+              "external": false,
+              "sourceRepo": "igorbarinov/awesome-data-engineering",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Data Engineering",
+                "Workflow",
+                "Ciaren"
               ],
               "parentId": "root-big-data-data-engineering-workflow"
             }
@@ -8839,32 +9126,6 @@
                 "Data Engineering",
                 "Docker",
                 "Flocker"
-              ],
-              "parentId": "root-big-data-data-engineering-docker"
-            },
-            {
-              "id": "root-big-data-data-engineering-docker-rancher",
-              "title": "Rancher",
-              "kind": "link",
-              "repo": "",
-              "url": "https://rancher.com/rancher-os/",
-              "description": "RancherOS is a 20mb Linux distro that runs the entire OS as Docker containers.",
-              "external": true,
-              "sourceRepo": "igorbarinov/awesome-data-engineering",
-              "depth": 2,
-              "children": [],
-              "stars": 0,
-              "forks": 0,
-              "language": null,
-              "license": null,
-              "topics": [],
-              "updated": null,
-              "pushed": null,
-              "awesome": false,
-              "path": [
-                "Data Engineering",
-                "Docker",
-                "Rancher"
               ],
               "parentId": "root-big-data-data-engineering-docker"
             },
@@ -9483,12 +9744,12 @@
                   "parentId": "root-big-data-data-engineering-datasets-data-dumps"
                 },
                 {
-                  "id": "root-big-data-data-engineering-datasets-data-dumps-latam-synth",
-                  "title": "LatAm Synth",
+                  "id": "root-big-data-data-engineering-datasets-data-dumps-openchainbench",
+                  "title": "OpenChainBench",
                   "kind": "link",
                   "repo": "",
-                  "url": "https://apify.com/jmendozapuche/latam-synth",
-                  "description": "Synthetic financial savings behavior generator for Latin America: users, savings goals, and transactions calibrated on 506K real records (2015–2024). Reproducible by seed, 100% synthetic.",
+                  "url": "https://openchainbench.com",
+                  "description": "Live dataset of crypto infrastructure benchmarks (RPC latency, oracle deviation, bridge fees, L1 finality, perp DEX metrics). Open methodology, CC BY 4.0, Zenodo DOI 10.5281/zenodo.20800312. Source.",
                   "external": true,
                   "sourceRepo": "igorbarinov/awesome-data-engineering",
                   "depth": 3,
@@ -9505,7 +9766,7 @@
                     "Data Engineering",
                     "Datasets",
                     "Data Dumps",
-                    "LatAm Synth"
+                    "OpenChainBench"
                   ],
                   "parentId": "root-big-data-data-engineering-datasets-data-dumps"
                 }
@@ -9764,6 +10025,60 @@
                     "Desbordante"
                   ],
                   "parentId": "root-big-data-data-engineering-profiling-data-profiler"
+                },
+                {
+                  "id": "root-big-data-data-engineering-profiling-data-profiler-dataprof",
+                  "title": "dataprof",
+                  "kind": "repo",
+                  "repo": "andreabozzo/dataprof",
+                  "url": "https://github.com/andreabozzo/dataprof",
+                  "description": "Data profiling and quality gates for CSV, JSON, Parquet, DataFrames and Arrow tables, with a Rust core and a Python API.",
+                  "external": false,
+                  "sourceRepo": "igorbarinov/awesome-data-engineering",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Data Engineering",
+                    "Profiling",
+                    "Data Profiler",
+                    "dataprof"
+                  ],
+                  "parentId": "root-big-data-data-engineering-profiling-data-profiler"
+                },
+                {
+                  "id": "root-big-data-data-engineering-profiling-data-profiler-dex",
+                  "title": "Dex",
+                  "kind": "repo",
+                  "repo": "exmergo/dex",
+                  "url": "https://github.com/exmergo/dex",
+                  "description": "Agent-native warehouse profiling, join verification, and schema-drift detection with dbt transformation workflows.",
+                  "external": false,
+                  "sourceRepo": "igorbarinov/awesome-data-engineering",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Data Engineering",
+                    "Profiling",
+                    "Data Profiler",
+                    "Dex"
+                  ],
+                  "parentId": "root-big-data-data-engineering-profiling-data-profiler"
                 }
               ],
               "stars": 0,
@@ -9932,13 +10247,13 @@
               "parentId": "root-big-data-data-engineering-testing"
             },
             {
-              "id": "root-big-data-data-engineering-testing-datakitchen",
-              "title": "DataKitchen",
-              "kind": "link",
-              "repo": "",
-              "url": "https://datakitchen.io/",
-              "description": "Open Source Data Observability for end-to-end Data Journey Observability, data profiling, anomaly detection, and auto-created data quality validation tests.",
-              "external": true,
+              "id": "root-big-data-data-engineering-testing-dataops-testgen",
+              "title": "DataOps TestGen",
+              "kind": "repo",
+              "repo": "datakitchen/dataops-testgen",
+              "url": "https://github.com/datakitchen/dataops-testgen",
+              "description": "Open-source data quality tool that profiles tables, generates validation tests from the profiling results, and monitors freshness, volume, and schema from a web UI.",
+              "external": false,
               "sourceRepo": "igorbarinov/awesome-data-engineering",
               "depth": 2,
               "children": [],
@@ -9953,7 +10268,7 @@
               "path": [
                 "Data Engineering",
                 "Testing",
-                "DataKitchen"
+                "DataOps TestGen"
               ],
               "parentId": "root-big-data-data-engineering-testing"
             },
@@ -10242,6 +10557,32 @@
                 "dbmask"
               ],
               "parentId": "root-big-data-data-engineering-testing"
+            },
+            {
+              "id": "root-big-data-data-engineering-testing-data-contract-cli",
+              "title": "Data Contract CLI",
+              "kind": "link",
+              "repo": "",
+              "url": "https://cli.datacontract.com",
+              "description": "Tests data in Snowflake, Databricks, BigQuery, Kafka and other sources against data contracts in the Open Data Contract Standard (ODCS), and converts contracts to and from SQL DDL, dbt, Avro and JSON Schema.",
+              "external": true,
+              "sourceRepo": "igorbarinov/awesome-data-engineering",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Data Engineering",
+                "Testing",
+                "Data Contract CLI"
+              ],
+              "parentId": "root-big-data-data-engineering-testing"
             }
           ],
           "stars": 0,
@@ -10384,7 +10725,7 @@
                   "title": "Data Council",
                   "kind": "link",
                   "repo": "",
-                  "url": "https://www.datacouncil.ai/about",
+                  "url": "https://www.datacouncil.ai/",
                   "description": "The first technical conference that bridges the gap between data scientists, data engineers and data analysts.",
                   "external": true,
                   "sourceRepo": "igorbarinov/awesome-data-engineering",
@@ -10783,16 +11124,16 @@
           "parentId": "root-big-data-data-engineering"
         }
       ],
-      "stars": 9242,
-      "forks": 1673,
+      "stars": 9262,
+      "forks": 1678,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
         "awesome",
         "awesome-list"
       ],
-      "updated": "2026-11-08T06:33:10Z",
-      "pushed": "2026-09-07T13:29:54Z",
+      "updated": "2026-11-14T21:58:19Z",
+      "pushed": "2026-11-10T12:08:49Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -12599,6 +12940,32 @@
                 "Streaming",
                 "Libraries, SDKs, and Programming Models",
                 "Apache StormCrawler ![Java][language-java]"
+              ],
+              "parentId": "root-big-data-streaming-libraries-sdks-and-programming-models"
+            },
+            {
+              "id": "root-big-data-streaming-libraries-sdks-and-programming-models-bus-go-language-go",
+              "title": "bus ![Go][language-go]",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "Event bus framework for Apache Kafka with protobuf-typed producers and consumer groups, retries, batch handlers, and automatic offset commits.",
+              "external": false,
+              "sourceRepo": "manuzhang/awesome-streaming",
+              "depth": 3,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Streaming",
+                "Libraries, SDKs, and Programming Models",
+                "bus ![Go][language-go]"
               ],
               "parentId": "root-big-data-streaming-libraries-sdks-and-programming-models"
             },
@@ -14552,8 +14919,8 @@
           "parentId": "root-big-data-streaming"
         }
       ],
-      "stars": 3028,
-      "forks": 331,
+      "stars": 3033,
+      "forks": 332,
       "language": "JavaScript",
       "license": null,
       "topics": [
@@ -14562,8 +14929,8 @@
         "list",
         "stream-processing"
       ],
-      "updated": "2026-11-06T15:45:46Z",
-      "pushed": "2026-11-07T21:33:00Z",
+      "updated": "2026-11-13T12:35:22Z",
+      "pushed": "2026-11-14T22:03:39Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -15413,7 +15780,7 @@
           "parentId": "root-big-data-apache-spark"
         }
       ],
-      "stars": 1905,
+      "stars": 1904,
       "forks": 347,
       "language": "Shell",
       "license": "CC0-1.0",
@@ -15423,7 +15790,7 @@
         "pyspark",
         "sparkr"
       ],
-      "updated": "2026-11-04T14:35:19Z",
+      "updated": "2026-11-13T06:20:28Z",
       "pushed": "2026-02-27T08:06:58Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -18113,7 +18480,7 @@
           "parentId": "root-big-data-splunk"
         }
       ],
-      "stars": 162,
+      "stars": 163,
       "forks": 18,
       "language": null,
       "license": "CC0-1.0",
@@ -18123,7 +18490,7 @@
         "splunk",
         "splunk-resources"
       ],
-      "updated": "2026-10-15T04:17:00Z",
+      "updated": "2026-11-12T18:42:49Z",
       "pushed": "2020-09-11T03:50:06Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -35471,7 +35838,7 @@
               "depth": 2,
               "children": [],
               "stars": 4805,
-              "forks": 724,
+              "forks": 725,
               "language": "Python",
               "license": "CC0-1.0",
               "topics": [
@@ -35543,7 +35910,7 @@
                 "social-network",
                 "unsupervised-learning"
               ],
-              "updated": "2026-10-19T19:20:35Z",
+              "updated": "2026-11-13T16:15:02Z",
               "pushed": "2025-12-20T17:06:00Z",
               "awesome": true,
               "path": [
@@ -38737,7 +39104,7 @@
           "parentId": "root-big-data-network-analysis"
         }
       ],
-      "stars": 4146,
+      "stars": 4150,
       "forks": 645,
       "language": "R",
       "license": null,
@@ -38758,7 +39125,7 @@
         "social-network-analysis",
         "social-networks"
       ],
-      "updated": "2026-11-06T00:30:15Z",
+      "updated": "2026-11-15T05:50:19Z",
       "pushed": "2026-08-20T13:22:11Z",
       "awesome": true,
       "readmeStatus": "expanded",

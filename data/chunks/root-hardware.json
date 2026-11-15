@@ -238,14 +238,14 @@
           "parentId": "root-hardware-robotics"
         }
       ],
-      "stars": 7286,
-      "forks": 1103,
+      "stars": 7309,
+      "forks": 1111,
       "language": null,
       "license": "NOASSERTION",
       "topics": [
         "robotics"
       ],
-      "updated": "2026-11-07T23:59:08Z",
+      "updated": "2026-11-15T05:39:53Z",
       "pushed": "2024-09-22T20:24:10Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -3648,6 +3648,33 @@
                   "parentId": "root-hardware-internet-of-things-software-libraries-and-tools"
                 },
                 {
+                  "id": "root-hardware-internet-of-things-software-libraries-and-tools-usb-rea",
+                  "title": "usb-rea",
+                  "kind": "repo",
+                  "repo": "emirmrkaljevic/usb-rea",
+                  "url": "https://github.com/emirmrkaljevic/usb-rea",
+                  "description": "Reverse Engineer any USB gadget: capture, diff, infer, and generate open drivers with evidence.",
+                  "external": false,
+                  "sourceRepo": "hqarroum/awesome-iot",
+                  "depth": 4,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Internet of Things",
+                    "Software",
+                    "Libraries and Tools",
+                    "usb-rea"
+                  ],
+                  "parentId": "root-hardware-internet-of-things-software-libraries-and-tools"
+                },
+                {
                   "id": "root-hardware-internet-of-things-software-libraries-and-tools-questdb",
                   "title": "QuestDB",
                   "kind": "repo",
@@ -4073,6 +4100,33 @@
                     "Software",
                     "Miscellaneous",
                     "authBroker"
+                  ],
+                  "parentId": "root-hardware-internet-of-things-software-miscellaneous"
+                },
+                {
+                  "id": "root-hardware-internet-of-things-software-miscellaneous-mattercatalog",
+                  "title": "MatterCatalog",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://mattercatalog.com/",
+                  "description": "Free catalog of Matter smart home devices sold in the US: each model checked against the CSA certification ledger, with its network (Thread or Wi-Fi), the platforms it works with and a free JSON API.",
+                  "external": true,
+                  "sourceRepo": "hqarroum/awesome-iot",
+                  "depth": 4,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Internet of Things",
+                    "Software",
+                    "Miscellaneous",
+                    "MatterCatalog"
                   ],
                   "parentId": "root-hardware-internet-of-things-software-miscellaneous"
                 },
@@ -4839,7 +4893,7 @@
                   "depth": 3,
                   "children": [],
                   "stars": 2,
-                  "forks": 1,
+                  "forks": 2,
                   "language": "HTML",
                   "license": "MIT",
                   "topics": [
@@ -5933,8 +5987,8 @@
           "parentId": "root-hardware-internet-of-things"
         }
       ],
-      "stars": 4550,
-      "forks": 540,
+      "stars": 4563,
+      "forks": 542,
       "language": null,
       "license": "MIT",
       "topics": [
@@ -5946,8 +6000,8 @@
         "internet-of-things",
         "iot"
       ],
-      "updated": "2026-11-08T03:25:15Z",
-      "pushed": "2026-10-31T22:25:36Z",
+      "updated": "2026-11-14T16:55:30Z",
+      "pushed": "2026-11-14T16:17:16Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -8143,7 +8197,7 @@
                   "sourceRepo": "kitspace/awesome-electronics",
                   "depth": 3,
                   "children": [],
-                  "stars": 223,
+                  "stars": 228,
                   "forks": 13,
                   "language": "Python",
                   "license": "CC-BY-4.0",
@@ -8157,8 +8211,8 @@
                     "kicad-schematics",
                     "made-with-kicad"
                   ],
-                  "updated": "2026-11-06T22:02:49Z",
-                  "pushed": "2026-10-23T18:43:31Z",
+                  "updated": "2026-11-10T03:23:17Z",
+                  "pushed": "2026-11-13T09:52:49Z",
                   "awesome": true,
                   "path": [
                     "Electronics",
@@ -10523,12 +10577,12 @@
               "sourceRepo": "kitspace/awesome-electronics",
               "depth": 2,
               "children": [],
-              "stars": 401,
+              "stars": 400,
               "forks": 36,
               "language": null,
               "license": "GPL-3.0",
               "topics": [],
-              "updated": "2026-10-31T13:46:56Z",
+              "updated": "2026-11-12T22:15:30Z",
               "pushed": "2017-05-25T21:45:38Z",
               "awesome": true,
               "path": [
@@ -10575,12 +10629,12 @@
               "sourceRepo": "kitspace/awesome-electronics",
               "depth": 2,
               "children": [],
-              "stars": 1038,
+              "stars": 1039,
               "forks": 121,
               "language": null,
               "license": null,
               "topics": [],
-              "updated": "2026-11-05T20:54:20Z",
+              "updated": "2026-11-15T08:29:02Z",
               "pushed": "2024-01-04T03:35:24Z",
               "awesome": true,
               "path": [
@@ -10627,7 +10681,7 @@
               "sourceRepo": "kitspace/awesome-electronics",
               "depth": 2,
               "children": [],
-              "stars": 363,
+              "stars": 366,
               "forks": 22,
               "language": null,
               "license": null,
@@ -10638,7 +10692,7 @@
                 "icestorm",
                 "lattice-fpga"
               ],
-              "updated": "2026-09-29T10:01:38Z",
+              "updated": "2026-11-14T07:35:51Z",
               "pushed": "2026-09-27T19:14:13Z",
               "awesome": true,
               "path": [
@@ -10691,8 +10745,8 @@
               "sourceRepo": "kitspace/awesome-electronics",
               "depth": 2,
               "children": [],
-              "stars": 1117,
-              "forks": 59,
+              "stars": 1126,
+              "forks": 61,
               "language": null,
               "license": "CC0-1.0",
               "topics": [
@@ -10702,7 +10756,7 @@
                 "open-hardware",
                 "open-source-hardware"
               ],
-              "updated": "2026-11-08T03:25:05Z",
+              "updated": "2026-11-14T21:55:57Z",
               "pushed": "2026-10-14T09:23:03Z",
               "awesome": true,
               "path": [
@@ -10723,8 +10777,8 @@
               "sourceRepo": "kitspace/awesome-electronics",
               "depth": 2,
               "children": [],
-              "stars": 386,
-              "forks": 69,
+              "stars": 390,
+              "forks": 71,
               "language": null,
               "license": null,
               "topics": [
@@ -10732,7 +10786,7 @@
                 "open-source",
                 "power-electronics"
               ],
-              "updated": "2026-11-06T04:12:05Z",
+              "updated": "2026-11-14T22:27:35Z",
               "pushed": "2026-10-07T11:44:47Z",
               "awesome": true,
               "path": [
@@ -10885,8 +10939,8 @@
           "parentId": "root-hardware-electronics"
         }
       ],
-      "stars": 8339,
-      "forks": 552,
+      "stars": 8359,
+      "forks": 555,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -10899,7 +10953,7 @@
         "kicad",
         "pcb"
       ],
-      "updated": "2026-11-08T08:11:36Z",
+      "updated": "2026-11-14T12:27:36Z",
       "pushed": "2026-10-12T13:41:09Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -11294,7 +11348,7 @@
           "parentId": "root-hardware-bluetooth-beacons"
         }
       ],
-      "stars": 960,
+      "stars": 961,
       "forks": 109,
       "language": null,
       "license": null,
@@ -11306,7 +11360,7 @@
         "eddystone-url",
         "ibeacon"
       ],
-      "updated": "2026-11-03T11:25:28Z",
+      "updated": "2026-11-11T13:35:27Z",
       "pushed": "2019-05-03T11:40:22Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -19707,7 +19761,7 @@
               "sourceRepo": "beardicus/awesome-plotters",
               "depth": 2,
               "children": [],
-              "stars": 1854,
+              "stars": 1858,
               "forks": 108,
               "language": null,
               "license": null,
@@ -19721,7 +19775,7 @@
                 "vjing",
                 "vvvv"
               ],
-              "updated": "2026-11-02T04:29:12Z",
+              "updated": "2026-11-14T08:46:14Z",
               "pushed": "2024-06-04T08:35:54Z",
               "awesome": true,
               "path": [
@@ -19742,8 +19796,8 @@
               "sourceRepo": "beardicus/awesome-plotters",
               "depth": 2,
               "children": [],
-              "stars": 15564,
-              "forks": 1005,
+              "stars": 15601,
+              "forks": 1011,
               "language": "HTML",
               "license": null,
               "topics": [
@@ -19765,7 +19819,7 @@
                 "shaders",
                 "webgl"
               ],
-              "updated": "2026-11-08T02:00:25Z",
+              "updated": "2026-11-14T20:57:59Z",
               "pushed": "2026-07-21T15:01:30Z",
               "awesome": true,
               "path": [
@@ -19817,8 +19871,8 @@
           "parentId": "root-hardware-plotters"
         }
       ],
-      "stars": 1485,
-      "forks": 100,
+      "stars": 1489,
+      "forks": 101,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -19836,7 +19890,7 @@
         "roland-plotters",
         "vector-graphics"
       ],
-      "updated": "2026-11-07T10:39:36Z",
+      "updated": "2026-11-13T01:45:33Z",
       "pushed": "2025-12-03T21:39:31Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -29279,8 +29333,8 @@
           "parentId": "root-hardware-lidar"
         }
       ],
-      "stars": 1368,
-      "forks": 139,
+      "stars": 1373,
+      "forks": 138,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -29299,7 +29353,7 @@
         "szegyetem",
         "szenergy"
       ],
-      "updated": "2026-11-06T16:55:40Z",
+      "updated": "2026-11-13T05:55:22Z",
       "pushed": "2026-11-06T16:55:35Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -29702,8 +29756,8 @@
           "parentId": "root-hardware-open-hardware"
         }
       ],
-      "stars": 1117,
-      "forks": 59,
+      "stars": 1126,
+      "forks": 61,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -29713,7 +29767,7 @@
         "open-hardware",
         "open-source-hardware"
       ],
-      "updated": "2026-11-08T03:25:05Z",
+      "updated": "2026-11-14T21:55:57Z",
       "pushed": "2026-10-14T09:23:03Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -31731,8 +31785,8 @@
           "parentId": "root-hardware-ads-b"
         }
       ],
-      "stars": 402,
-      "forks": 44,
+      "stars": 404,
+      "forks": 45,
       "language": "HTML",
       "license": "CC0-1.0",
       "topics": [
@@ -31743,7 +31797,7 @@
         "resources",
         "tools"
       ],
-      "updated": "2026-11-05T21:50:34Z",
+      "updated": "2026-11-12T07:32:33Z",
       "pushed": "2026-11-01T09:01:03Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -32558,8 +32612,8 @@
           "parentId": "root-hardware-flying-fpv"
         }
       ],
-      "stars": 726,
-      "forks": 70,
+      "stars": 730,
+      "forks": 69,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -32575,7 +32629,7 @@
         "uav",
         "vtol"
       ],
-      "updated": "2026-11-05T05:43:36Z",
+      "updated": "2026-11-14T17:52:48Z",
       "pushed": "2026-03-06T11:49:48Z",
       "awesome": true,
       "readmeStatus": "expanded",

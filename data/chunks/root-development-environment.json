@@ -557,12 +557,12 @@
           "parentId": "root-development-environment-dev-env"
         }
       ],
-      "stars": 3395,
-      "forks": 210,
+      "stars": 3403,
+      "forks": 211,
       "language": null,
       "license": null,
       "topics": [],
-      "updated": "2026-11-08T01:34:14Z",
+      "updated": "2026-11-14T16:41:42Z",
       "pushed": "2024-07-29T13:08:35Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -3030,8 +3030,8 @@
           "parentId": "root-development-environment-dotfiles"
         }
       ],
-      "stars": 10928,
-      "forks": 374,
+      "stars": 10940,
+      "forks": 375,
       "language": null,
       "license": null,
       "topics": [
@@ -3046,7 +3046,7 @@
         "tools",
         "zsh"
       ],
-      "updated": "2026-11-08T06:15:10Z",
+      "updated": "2026-11-14T23:57:33Z",
       "pushed": "2026-10-11T07:59:17Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -3381,8 +3381,8 @@
           "parentId": "root-development-environment-shell"
         }
       ],
-      "stars": 37928,
-      "forks": 2571,
+      "stars": 37958,
+      "forks": 2570,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -3395,7 +3395,7 @@
         "shell",
         "zsh"
       ],
-      "updated": "2026-11-08T07:04:00Z",
+      "updated": "2026-11-15T05:28:41Z",
       "pushed": "2025-08-28T14:40:51Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -19813,8 +19813,8 @@
               "sourceRepo": "agarrharr/awesome-cli-apps",
               "depth": 2,
               "children": [],
-              "stars": 2666,
-              "forks": 430,
+              "stars": 2681,
+              "forks": 456,
               "language": "Python",
               "license": null,
               "topics": [
@@ -19830,8 +19830,8 @@
                 "terminal-based",
                 "tui"
               ],
-              "updated": "2026-11-07T21:47:45Z",
-              "pushed": "2026-11-07T21:47:38Z",
+              "updated": "2026-11-14T17:48:11Z",
+              "pushed": "2026-11-10T14:16:42Z",
               "awesome": true,
               "path": [
                 "Command-Line Apps",
@@ -19981,8 +19981,8 @@
               "sourceRepo": "agarrharr/awesome-cli-apps",
               "depth": 2,
               "children": [],
-              "stars": 2213,
-              "forks": 131,
+              "stars": 2216,
+              "forks": 132,
               "language": null,
               "license": null,
               "topics": [
@@ -19999,7 +19999,7 @@
                 "lists",
                 "resources"
               ],
-              "updated": "2026-11-07T10:59:46Z",
+              "updated": "2026-11-13T01:28:20Z",
               "pushed": "2024-10-15T07:18:48Z",
               "awesome": true,
               "path": [
@@ -20051,8 +20051,8 @@
           "parentId": "root-development-environment-command-line-apps"
         }
       ],
-      "stars": 20610,
-      "forks": 1555,
+      "stars": 20625,
+      "forks": 1560,
       "language": "Shell",
       "license": null,
       "topics": [
@@ -20062,7 +20062,7 @@
         "cli-app",
         "list"
       ],
-      "updated": "2026-11-08T07:16:07Z",
+      "updated": "2026-11-15T05:50:17Z",
       "pushed": "2026-10-12T03:27:55Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -25020,7 +25020,7 @@
                   "depth": 3,
                   "children": [],
                   "stars": 28,
-                  "forks": 2,
+                  "forks": 1,
                   "language": "JavaScript",
                   "license": "MIT",
                   "topics": [
@@ -25550,12 +25550,12 @@
               "sourceRepo": "unixorn/awesome-zsh-plugins",
               "depth": 2,
               "children": [],
-              "stars": 2528,
-              "forks": 228,
+              "stars": 2526,
+              "forks": 227,
               "language": "Shell",
               "license": "MIT",
               "topics": [],
-              "updated": "2026-11-04T22:26:05Z",
+              "updated": "2026-11-12T22:33:16Z",
               "pushed": "2024-01-16T06:56:48Z",
               "awesome": true,
               "path": [
@@ -39143,6 +39143,32 @@
                 "ZSH Plugins",
                 "Plugins",
                 "guesswork"
+              ],
+              "parentId": "root-development-environment-zsh-plugins-plugins"
+            },
+            {
+              "id": "root-development-environment-zsh-plugins-plugins-gui-detach",
+              "title": "gui-detach",
+              "kind": "repo",
+              "repo": "4h2u/auto.detach",
+              "url": "https://github.com/4h2u/auto.detach",
+              "description": "Returns the prompt in interactive ZSH when a GUI app is launched on Linux, and leaves CLI tools in the foreground.",
+              "external": false,
+              "sourceRepo": "unixorn/awesome-zsh-plugins",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "ZSH Plugins",
+                "Plugins",
+                "gui-detach"
               ],
               "parentId": "root-development-environment-zsh-plugins-plugins"
             },
@@ -55497,6 +55523,32 @@
                 "ZSH Plugins",
                 "Plugins",
                 "worktree"
+              ],
+              "parentId": "root-development-environment-zsh-plugins-plugins"
+            },
+            {
+              "id": "root-development-environment-zsh-plugins-plugins-worktrunk-herdr",
+              "title": "worktrunk-herdr",
+              "kind": "repo",
+              "repo": "championswimmer/zsh-worktrunk-herdr",
+              "url": "https://github.com/championswimmer/zsh-worktrunk-herdr",
+              "description": "glues Worktrunk (wt), AI coding agents (Claude Code, Codex, Pi) and herdr together.",
+              "external": false,
+              "sourceRepo": "unixorn/awesome-zsh-plugins",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "ZSH Plugins",
+                "Plugins",
+                "worktrunk-herdr"
               ],
               "parentId": "root-development-environment-zsh-plugins-plugins"
             },
@@ -92162,12 +92214,12 @@
               "sourceRepo": "unixorn/awesome-zsh-plugins",
               "depth": 2,
               "children": [],
-              "stars": 2528,
-              "forks": 228,
+              "stars": 2526,
+              "forks": 227,
               "language": "Shell",
               "license": "MIT",
               "topics": [],
-              "updated": "2026-11-04T22:26:05Z",
+              "updated": "2026-11-12T22:33:16Z",
               "pushed": "2024-01-16T06:56:48Z",
               "awesome": true,
               "path": [
@@ -93487,12 +93539,12 @@
                   "sourceRepo": "unixorn/awesome-zsh-plugins",
                   "depth": 3,
                   "children": [],
-                  "stars": 3395,
-                  "forks": 210,
+                  "stars": 3403,
+                  "forks": 211,
                   "language": null,
                   "license": null,
                   "topics": [],
-                  "updated": "2026-11-08T01:34:14Z",
+                  "updated": "2026-11-14T16:41:42Z",
                   "pushed": "2024-07-29T13:08:35Z",
                   "awesome": true,
                   "path": [
@@ -93716,8 +93768,8 @@
           "parentId": "root-development-environment-zsh-plugins"
         }
       ],
-      "stars": 18126,
-      "forks": 626,
+      "stars": 18135,
+      "forks": 625,
       "language": "Shell",
       "license": "BSD-3-Clause",
       "topics": [
@@ -93735,8 +93787,8 @@
         "zsh-prompt",
         "zsh-theme"
       ],
-      "updated": "2026-11-08T07:56:26Z",
-      "pushed": "2026-11-08T07:11:33Z",
+      "updated": "2026-11-15T07:45:14Z",
+      "pushed": "2026-11-10T14:47:52Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -95262,7 +95314,7 @@
               "parentId": "root-development-environment-github-browser-extensions"
             }
           ],
-          "stars": 3323,
+          "stars": 3330,
           "forks": 205,
           "language": "JavaScript",
           "license": null,
@@ -95275,7 +95327,7 @@
             "github-extension",
             "list"
           ],
-          "updated": "2026-11-05T23:39:27Z",
+          "updated": "2026-11-15T05:50:15Z",
           "pushed": "2024-08-18T20:11:31Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -97012,7 +97064,7 @@
               "parentId": "root-development-environment-github-pinned-gists"
             }
           ],
-          "stars": 2121,
+          "stars": 2123,
           "forks": 97,
           "language": null,
           "license": null,
@@ -97021,7 +97073,7 @@
             "awesome-list",
             "pinned-gist"
           ],
-          "updated": "2026-11-06T09:10:09Z",
+          "updated": "2026-11-13T01:29:48Z",
           "pushed": "2025-08-05T04:12:43Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -97936,7 +97988,7 @@
               "sourceRepo": "phillipadsmith/awesome-github",
               "depth": 2,
               "children": [],
-              "stars": 3323,
+              "stars": 3330,
               "forks": 205,
               "language": "JavaScript",
               "license": null,
@@ -97949,7 +98001,7 @@
                 "github-extension",
                 "list"
               ],
-              "updated": "2026-11-05T23:39:27Z",
+              "updated": "2026-11-15T05:50:15Z",
               "pushed": "2024-08-18T20:11:31Z",
               "awesome": true,
               "path": [
@@ -98882,12 +98934,12 @@
           "parentId": "root-development-environment-github"
         }
       ],
-      "stars": 971,
+      "stars": 974,
       "forks": 120,
       "language": null,
       "license": "CC0-1.0",
       "topics": [],
-      "updated": "2026-11-04T18:00:02Z",
+      "updated": "2026-11-12T07:27:37Z",
       "pushed": "2024-03-04T15:57:12Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -103966,8 +104018,8 @@
           "parentId": "root-development-environment-git-add-ons"
         }
       ],
-      "stars": 2213,
-      "forks": 131,
+      "stars": 2216,
+      "forks": 132,
       "language": null,
       "license": null,
       "topics": [
@@ -103984,7 +104036,7 @@
         "lists",
         "resources"
       ],
-      "updated": "2026-11-07T10:59:46Z",
+      "updated": "2026-11-13T01:28:20Z",
       "pushed": "2024-10-15T07:18:48Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -104031,8 +104083,8 @@
                   "sourceRepo": "compscilauren/awesome-git-hooks",
                   "depth": 3,
                   "children": [],
-                  "stars": 1198,
-                  "forks": 65,
+                  "stars": 1195,
+                  "forks": 66,
                   "language": "Shell",
                   "license": "NOASSERTION",
                   "topics": [
@@ -104044,7 +104096,7 @@
                     "hooks",
                     "script"
                   ],
-                  "updated": "2026-10-30T04:25:57Z",
+                  "updated": "2026-11-12T22:44:16Z",
                   "pushed": "2026-03-25T23:23:08Z",
                   "awesome": true,
                   "path": [
@@ -104090,8 +104142,8 @@
                   "sourceRepo": "compscilauren/awesome-git-hooks",
                   "depth": 3,
                   "children": [],
-                  "stars": 1198,
-                  "forks": 65,
+                  "stars": 1195,
+                  "forks": 66,
                   "language": "Shell",
                   "license": "NOASSERTION",
                   "topics": [
@@ -104103,7 +104155,7 @@
                     "hooks",
                     "script"
                   ],
-                  "updated": "2026-10-30T04:25:57Z",
+                  "updated": "2026-11-12T22:44:16Z",
                   "pushed": "2026-03-25T23:23:08Z",
                   "awesome": true,
                   "path": [
@@ -104125,8 +104177,8 @@
                   "sourceRepo": "compscilauren/awesome-git-hooks",
                   "depth": 3,
                   "children": [],
-                  "stars": 1198,
-                  "forks": 65,
+                  "stars": 1195,
+                  "forks": 66,
                   "language": "Shell",
                   "license": "NOASSERTION",
                   "topics": [
@@ -104138,7 +104190,7 @@
                     "hooks",
                     "script"
                   ],
-                  "updated": "2026-10-30T04:25:57Z",
+                  "updated": "2026-11-12T22:44:16Z",
                   "pushed": "2026-03-25T23:23:08Z",
                   "awesome": true,
                   "path": [
@@ -104184,8 +104236,8 @@
                   "sourceRepo": "compscilauren/awesome-git-hooks",
                   "depth": 3,
                   "children": [],
-                  "stars": 1198,
-                  "forks": 65,
+                  "stars": 1195,
+                  "forks": 66,
                   "language": "Shell",
                   "license": "NOASSERTION",
                   "topics": [
@@ -104197,7 +104249,7 @@
                     "hooks",
                     "script"
                   ],
-                  "updated": "2026-10-30T04:25:57Z",
+                  "updated": "2026-11-12T22:44:16Z",
                   "pushed": "2026-03-25T23:23:08Z",
                   "awesome": true,
                   "path": [
@@ -104243,8 +104295,8 @@
                   "sourceRepo": "compscilauren/awesome-git-hooks",
                   "depth": 3,
                   "children": [],
-                  "stars": 1198,
-                  "forks": 65,
+                  "stars": 1195,
+                  "forks": 66,
                   "language": "Shell",
                   "license": "NOASSERTION",
                   "topics": [
@@ -104256,7 +104308,7 @@
                     "hooks",
                     "script"
                   ],
-                  "updated": "2026-10-30T04:25:57Z",
+                  "updated": "2026-11-12T22:44:16Z",
                   "pushed": "2026-03-25T23:23:08Z",
                   "awesome": true,
                   "path": [
@@ -104278,8 +104330,8 @@
                   "sourceRepo": "compscilauren/awesome-git-hooks",
                   "depth": 3,
                   "children": [],
-                  "stars": 1198,
-                  "forks": 65,
+                  "stars": 1195,
+                  "forks": 66,
                   "language": "Shell",
                   "license": "NOASSERTION",
                   "topics": [
@@ -104291,7 +104343,7 @@
                     "hooks",
                     "script"
                   ],
-                  "updated": "2026-10-30T04:25:57Z",
+                  "updated": "2026-11-12T22:44:16Z",
                   "pushed": "2026-03-25T23:23:08Z",
                   "awesome": true,
                   "path": [
@@ -104313,8 +104365,8 @@
                   "sourceRepo": "compscilauren/awesome-git-hooks",
                   "depth": 3,
                   "children": [],
-                  "stars": 1198,
-                  "forks": 65,
+                  "stars": 1195,
+                  "forks": 66,
                   "language": "Shell",
                   "license": "NOASSERTION",
                   "topics": [
@@ -104326,7 +104378,7 @@
                     "hooks",
                     "script"
                   ],
-                  "updated": "2026-10-30T04:25:57Z",
+                  "updated": "2026-11-12T22:44:16Z",
                   "pushed": "2026-03-25T23:23:08Z",
                   "awesome": true,
                   "path": [
@@ -104348,8 +104400,8 @@
                   "sourceRepo": "compscilauren/awesome-git-hooks",
                   "depth": 3,
                   "children": [],
-                  "stars": 1198,
-                  "forks": 65,
+                  "stars": 1195,
+                  "forks": 66,
                   "language": "Shell",
                   "license": "NOASSERTION",
                   "topics": [
@@ -104361,7 +104413,7 @@
                     "hooks",
                     "script"
                   ],
-                  "updated": "2026-10-30T04:25:57Z",
+                  "updated": "2026-11-12T22:44:16Z",
                   "pushed": "2026-03-25T23:23:08Z",
                   "awesome": true,
                   "path": [
@@ -104383,8 +104435,8 @@
                   "sourceRepo": "compscilauren/awesome-git-hooks",
                   "depth": 3,
                   "children": [],
-                  "stars": 1198,
-                  "forks": 65,
+                  "stars": 1195,
+                  "forks": 66,
                   "language": "Shell",
                   "license": "NOASSERTION",
                   "topics": [
@@ -104396,7 +104448,7 @@
                     "hooks",
                     "script"
                   ],
-                  "updated": "2026-10-30T04:25:57Z",
+                  "updated": "2026-11-12T22:44:16Z",
                   "pushed": "2026-03-25T23:23:08Z",
                   "awesome": true,
                   "path": [
@@ -104442,8 +104494,8 @@
                   "sourceRepo": "compscilauren/awesome-git-hooks",
                   "depth": 3,
                   "children": [],
-                  "stars": 1198,
-                  "forks": 65,
+                  "stars": 1195,
+                  "forks": 66,
                   "language": "Shell",
                   "license": "NOASSERTION",
                   "topics": [
@@ -104455,7 +104507,7 @@
                     "hooks",
                     "script"
                   ],
-                  "updated": "2026-10-30T04:25:57Z",
+                  "updated": "2026-11-12T22:44:16Z",
                   "pushed": "2026-03-25T23:23:08Z",
                   "awesome": true,
                   "path": [
@@ -104477,8 +104529,8 @@
                   "sourceRepo": "compscilauren/awesome-git-hooks",
                   "depth": 3,
                   "children": [],
-                  "stars": 1198,
-                  "forks": 65,
+                  "stars": 1195,
+                  "forks": 66,
                   "language": "Shell",
                   "license": "NOASSERTION",
                   "topics": [
@@ -104490,7 +104542,7 @@
                     "hooks",
                     "script"
                   ],
-                  "updated": "2026-10-30T04:25:57Z",
+                  "updated": "2026-11-12T22:44:16Z",
                   "pushed": "2026-03-25T23:23:08Z",
                   "awesome": true,
                   "path": [
@@ -104536,8 +104588,8 @@
                   "sourceRepo": "compscilauren/awesome-git-hooks",
                   "depth": 3,
                   "children": [],
-                  "stars": 1198,
-                  "forks": 65,
+                  "stars": 1195,
+                  "forks": 66,
                   "language": "Shell",
                   "license": "NOASSERTION",
                   "topics": [
@@ -104549,7 +104601,7 @@
                     "hooks",
                     "script"
                   ],
-                  "updated": "2026-10-30T04:25:57Z",
+                  "updated": "2026-11-12T22:44:16Z",
                   "pushed": "2026-03-25T23:23:08Z",
                   "awesome": true,
                   "path": [
@@ -104595,8 +104647,8 @@
                   "sourceRepo": "compscilauren/awesome-git-hooks",
                   "depth": 3,
                   "children": [],
-                  "stars": 1198,
-                  "forks": 65,
+                  "stars": 1195,
+                  "forks": 66,
                   "language": "Shell",
                   "license": "NOASSERTION",
                   "topics": [
@@ -104608,7 +104660,7 @@
                     "hooks",
                     "script"
                   ],
-                  "updated": "2026-10-30T04:25:57Z",
+                  "updated": "2026-11-12T22:44:16Z",
                   "pushed": "2026-03-25T23:23:08Z",
                   "awesome": true,
                   "path": [
@@ -104654,8 +104706,8 @@
                   "sourceRepo": "compscilauren/awesome-git-hooks",
                   "depth": 3,
                   "children": [],
-                  "stars": 1198,
-                  "forks": 65,
+                  "stars": 1195,
+                  "forks": 66,
                   "language": "Shell",
                   "license": "NOASSERTION",
                   "topics": [
@@ -104667,7 +104719,7 @@
                     "hooks",
                     "script"
                   ],
-                  "updated": "2026-10-30T04:25:57Z",
+                  "updated": "2026-11-12T22:44:16Z",
                   "pushed": "2026-03-25T23:23:08Z",
                   "awesome": true,
                   "path": [
@@ -104713,8 +104765,8 @@
                   "sourceRepo": "compscilauren/awesome-git-hooks",
                   "depth": 3,
                   "children": [],
-                  "stars": 1198,
-                  "forks": 65,
+                  "stars": 1195,
+                  "forks": 66,
                   "language": "Shell",
                   "license": "NOASSERTION",
                   "topics": [
@@ -104726,7 +104778,7 @@
                     "hooks",
                     "script"
                   ],
-                  "updated": "2026-10-30T04:25:57Z",
+                  "updated": "2026-11-12T22:44:16Z",
                   "pushed": "2026-03-25T23:23:08Z",
                   "awesome": true,
                   "path": [
@@ -105354,8 +105406,8 @@
           "parentId": "root-development-environment-git-hooks"
         }
       ],
-      "stars": 1198,
-      "forks": 65,
+      "stars": 1195,
+      "forks": 66,
       "language": "Shell",
       "license": "NOASSERTION",
       "topics": [
@@ -105367,7 +105419,7 @@
         "hooks",
         "script"
       ],
-      "updated": "2026-10-30T04:25:57Z",
+      "updated": "2026-11-12T22:44:16Z",
       "pushed": "2026-03-25T23:23:08Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -105824,8 +105876,8 @@
           "parentId": "root-development-environment-ssh"
         }
       ],
-      "stars": 2872,
-      "forks": 192,
+      "stars": 2875,
+      "forks": 194,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -105841,7 +105893,7 @@
         "ssh-keys",
         "ssh-keyscan"
       ],
-      "updated": "2026-11-08T08:09:13Z",
+      "updated": "2026-11-13T01:21:53Z",
       "pushed": "2023-08-10T10:15:24Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -105974,8 +106026,8 @@
           "parentId": "root-development-environment-hyper"
         }
       ],
-      "stars": 11023,
-      "forks": 371,
+      "stars": 11025,
+      "forks": 370,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -105986,7 +106038,7 @@
         "terminal",
         "zeit"
       ],
-      "updated": "2026-11-08T01:48:18Z",
+      "updated": "2026-11-14T10:14:46Z",
       "pushed": "2022-09-20T08:52:39Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -113487,8 +113539,8 @@
                     "squash",
                     "workflow"
                   ],
-                  "updated": "2026-10-25T13:26:50Z",
-                  "pushed": "2026-11-01T07:37:02Z",
+                  "updated": "2026-11-11T14:03:56Z",
+                  "pushed": "2026-11-11T13:03:54Z",
                   "awesome": true,
                   "path": [
                     "GitHub Actions",
@@ -117971,8 +118023,8 @@
           "parentId": "root-development-environment-github-actions"
         }
       ],
-      "stars": 28412,
-      "forks": 1845,
+      "stars": 28437,
+      "forks": 1850,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -117985,7 +118037,7 @@
         "github",
         "github-actions"
       ],
-      "updated": "2026-11-08T07:23:27Z",
+      "updated": "2026-11-15T04:13:27Z",
       "pushed": "2024-09-01T20:32:39Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -119695,7 +119747,7 @@
           "parentId": "root-development-environment-wezterm"
         }
       ],
-      "stars": 784,
+      "stars": 788,
       "forks": 34,
       "language": null,
       "license": "CC0-1.0",
@@ -119707,7 +119759,7 @@
         "wezterm-lua",
         "wezterm-plugin"
       ],
-      "updated": "2026-11-06T12:06:29Z",
+      "updated": "2026-11-15T01:19:02Z",
       "pushed": "2026-10-12T19:30:58Z",
       "awesome": true,
       "readmeStatus": "expanded",

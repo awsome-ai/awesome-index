@@ -412,6 +412,32 @@
                 "Imngzx/resonance.nvim"
               ],
               "parentId": "root-editors-neovim-plugin-manager"
+            },
+            {
+              "id": "root-editors-neovim-plugin-manager-jtprogru-pack-ui-nvim",
+              "title": "jtprogru/pack-ui.nvim",
+              "kind": "repo",
+              "repo": "jtprogru/pack-ui.nvim",
+              "url": "https://github.com/jtprogru/pack-ui.nvim",
+              "description": "A simple UI on top of vim.pack for managing plugins.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "Plugin Manager",
+                "jtprogru/pack-ui.nvim"
+              ],
+              "parentId": "root-editors-neovim-plugin-manager"
             }
           ],
           "stars": 0,
@@ -4885,6 +4911,32 @@
                 "mrwatts88/ghost.nvim"
               ],
               "parentId": "root-editors-neovim-ai"
+            },
+            {
+              "id": "root-editors-neovim-ai-kova1max-float-claude-nvim",
+              "title": "kova1max/float-claude.nvim",
+              "kind": "repo",
+              "repo": "kova1max/float-claude.nvim",
+              "url": "https://github.com/kova1max/float-claude.nvim",
+              "description": "Ask Claude Code about the current file or selection from a popup, using the claude CLI subscription instead of an API key.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "AI",
+                "kova1max/float-claude.nvim"
+              ],
+              "parentId": "root-editors-neovim-ai"
             }
           ],
           "stars": 0,
@@ -5998,6 +6050,32 @@
                 "Neovim",
                 "Programming Languages Support",
                 "alessandropietrobelli/dotnet-counters.nvim"
+              ],
+              "parentId": "root-editors-neovim-programming-languages-support"
+            },
+            {
+              "id": "root-editors-neovim-programming-languages-support-anirbanchakraborty-dev-swara",
+              "title": "anirbanchakraborty-dev/swara",
+              "kind": "repo",
+              "repo": "anirbanchakraborty-dev/swara",
+              "url": "https://github.com/anirbanchakraborty-dev/swara",
+              "description": "LilyPond support with its own Tree-sitter grammar and LSP server.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "Programming Languages Support",
+                "anirbanchakraborty-dev/swara"
               ],
               "parentId": "root-editors-neovim-programming-languages-support"
             },
@@ -12251,6 +12329,32 @@
                 "Rimkomatic/vimtagger.nvim"
               ],
               "parentId": "root-editors-neovim-project"
+            },
+            {
+              "id": "root-editors-neovim-project-tiagovla-projet-nvim",
+              "title": "tiagovla/projet.nvim",
+              "kind": "repo",
+              "repo": "tiagovla/projet.nvim",
+              "url": "https://github.com/tiagovla/projet.nvim",
+              "description": "A minimalist tool for managing your projects, with just enough French to feel fancy.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "Project",
+                "tiagovla/projet.nvim"
+              ],
+              "parentId": "root-editors-neovim-project"
             }
           ],
           "stars": 0,
@@ -12766,6 +12870,32 @@
                 "Neovim",
                 "Buffers",
                 "iago-lito/bufmarks.nvim"
+              ],
+              "parentId": "root-editors-neovim-buffers"
+            },
+            {
+              "id": "root-editors-neovim-buffers-tiagovla-scope-nvim",
+              "title": "tiagovla/scope.nvim",
+              "kind": "repo",
+              "repo": "tiagovla/scope.nvim",
+              "url": "https://github.com/tiagovla/scope.nvim",
+              "description": "Scope buffers to individual tabs while keeping native buffer navigation commands.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "Buffers",
+                "tiagovla/scope.nvim"
               ],
               "parentId": "root-editors-neovim-buffers"
             }
@@ -15546,11 +15676,11 @@
               "parentId": "root-editors-neovim-colorscheme"
             },
             {
-              "id": "root-editors-neovim-colorscheme-thesimonho-kanagawa-paper-nvim",
-              "title": "thesimonho/kanagawa-paper.nvim",
+              "id": "root-editors-neovim-colorscheme-thesimonho-kanagawa-paper",
+              "title": "thesimonho/kanagawa-paper",
               "kind": "repo",
-              "repo": "thesimonho/kanagawa-paper.nvim",
-              "url": "https://github.com/thesimonho/kanagawa-paper.nvim",
+              "repo": "thesimonho/kanagawa-paper",
+              "url": "https://github.com/thesimonho/kanagawa-paper",
               "description": "[TS][LSP][L/D][Lua] Remixed light and dark Kanagawa colourschemes with muted colors.",
               "external": false,
               "sourceRepo": "rockerboo/awesome-neovim",
@@ -15567,7 +15697,7 @@
               "path": [
                 "Neovim",
                 "Colorscheme",
-                "thesimonho/kanagawa-paper.nvim"
+                "thesimonho/kanagawa-paper"
               ],
               "parentId": "root-editors-neovim-colorscheme"
             },
@@ -17622,6 +17752,32 @@
                 "Neovim",
                 "Colorscheme",
                 "kryptamine/gruber-darker-renaissance"
+              ],
+              "parentId": "root-editors-neovim-colorscheme"
+            },
+            {
+              "id": "root-editors-neovim-colorscheme-tiagovla-tokyodark-nvim",
+              "title": "tiagovla/tokyodark.nvim",
+              "kind": "repo",
+              "repo": "tiagovla/tokyodark.nvim",
+              "url": "https://github.com/tiagovla/tokyodark.nvim",
+              "description": "[TS][LSP][Lua] A clean and customizable dark colorscheme.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "Colorscheme",
+                "tiagovla/tokyodark.nvim"
               ],
               "parentId": "root-editors-neovim-colorscheme"
             },
@@ -21740,6 +21896,32 @@
                 "MattHandzel/taskwarrior.nvim"
               ],
               "parentId": "root-editors-neovim-note-taking"
+            },
+            {
+              "id": "root-editors-neovim-note-taking-xheisenbugx-org-nvim",
+              "title": "xheisenbugx/org.nvim",
+              "kind": "repo",
+              "repo": "xheisenbugx/org.nvim",
+              "url": "https://github.com/xheisenbugx/org.nvim",
+              "description": "Fully-featured reimplementation of Emacs' org-mode.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "Note Taking",
+                "xheisenbugx/org.nvim"
+              ],
+              "parentId": "root-editors-neovim-note-taking"
             }
           ],
           "stars": 0,
@@ -23399,6 +23581,32 @@
                 "Neovim",
                 "Utility",
                 "alexcloudstar/cheatsheet.nvim"
+              ],
+              "parentId": "root-editors-neovim-utility"
+            },
+            {
+              "id": "root-editors-neovim-utility-leblocks-treetags-nvim",
+              "title": "leblocks/treetags.nvim",
+              "kind": "repo",
+              "repo": "leblocks/treetags.nvim",
+              "url": "https://github.com/leblocks/treetags.nvim",
+              "description": "Fast, Tree-sitter-based code tags and symbol navigation.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "Utility",
+                "leblocks/treetags.nvim"
               ],
               "parentId": "root-editors-neovim-utility"
             },
@@ -38212,11 +38420,11 @@
                   "parentId": "root-editors-neovim-workflow-stats-tracking"
                 },
                 {
-                  "id": "root-editors-neovim-workflow-stats-tracking-drkjeff16-triforce-nvim",
-                  "title": "DrKJeff16/triforce.nvim",
+                  "id": "root-editors-neovim-workflow-stats-tracking-gisketch-triforce-nvim",
+                  "title": "gisketch/triforce.nvim",
                   "kind": "repo",
-                  "repo": "drkjeff16/triforce.nvim",
-                  "url": "https://github.com/drkjeff16/triforce.nvim",
+                  "repo": "gisketch/triforce.nvim",
+                  "url": "https://github.com/gisketch/triforce.nvim",
                   "description": "Gamified stat tracker with XP, levels, achievements, and activity heatmaps for your coding sessions with lualine integration.",
                   "external": false,
                   "sourceRepo": "rockerboo/awesome-neovim",
@@ -38234,7 +38442,7 @@
                     "Neovim",
                     "Workflow",
                     "Stats Tracking",
-                    "DrKJeff16/triforce.nvim"
+                    "gisketch/triforce.nvim"
                   ],
                   "parentId": "root-editors-neovim-workflow-stats-tracking"
                 },
@@ -40181,7 +40389,7 @@
                   "sourceRepo": "rockerboo/awesome-neovim",
                   "depth": 3,
                   "children": [],
-                  "stars": 64,
+                  "stars": 65,
                   "forks": 11,
                   "language": "Nix",
                   "license": "BSD-3-Clause",
@@ -40189,8 +40397,8 @@
                     "neovim-plugins",
                     "nix-flake"
                   ],
-                  "updated": "2026-11-07T21:03:38Z",
-                  "pushed": "2026-11-07T21:03:34Z",
+                  "updated": "2026-11-13T01:21:44Z",
+                  "pushed": "2026-11-14T21:35:55Z",
                   "awesome": true,
                   "path": [
                     "Neovim",
@@ -40894,7 +41102,7 @@
               "depth": 2,
               "children": [],
               "stars": 2133,
-              "forks": 146,
+              "forks": 147,
               "language": null,
               "license": "MIT",
               "topics": [
@@ -41135,8 +41343,8 @@
           "parentId": "root-editors-neovim"
         }
       ],
-      "stars": 21555,
-      "forks": 1085,
+      "stars": 21579,
+      "forks": 1089,
       "language": "Shell",
       "license": "CC0-1.0",
       "topics": [
@@ -41146,8 +41354,8 @@
         "neovim-plugins",
         "nvim-lua"
       ],
-      "updated": "2026-11-08T07:57:01Z",
-      "pushed": "2026-11-08T05:25:40Z",
+      "updated": "2026-11-15T08:53:32Z",
+      "pushed": "2026-11-15T01:23:34Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -41166,15 +41374,15 @@
       "sourceRepo": "sindresorhus/awesome",
       "depth": 1,
       "children": [],
-      "stars": 9411,
-      "forks": 599,
+      "stars": 9419,
+      "forks": 601,
       "language": null,
       "license": "Unlicense",
       "topics": [
         "awesome-list",
         "emacs"
       ],
-      "updated": "2026-11-06T22:56:47Z",
+      "updated": "2026-11-14T07:41:00Z",
       "pushed": "2026-09-02T15:57:43Z",
       "awesome": true,
       "readmeStatus": "empty",
@@ -47645,7 +47853,7 @@
           "parentId": "root-editors-visual-studio-code"
         }
       ],
-      "stars": 29202,
+      "stars": 29231,
       "forks": 1454,
       "language": "JavaScript",
       "license": "CC0-1.0",
@@ -47662,7 +47870,7 @@
         "vscode-extension",
         "vscode-theme"
       ],
-      "updated": "2026-11-08T07:36:18Z",
+      "updated": "2026-11-15T05:02:38Z",
       "pushed": "2026-06-21T09:36:55Z",
       "awesome": true,
       "readmeStatus": "expanded",

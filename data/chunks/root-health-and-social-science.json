@@ -703,7 +703,7 @@
           "parentId": "root-health-and-social-science-biomedical-information-extraction"
         }
       ],
-      "stars": 469,
+      "stars": 473,
       "forks": 44,
       "language": null,
       "license": "CC0-1.0",
@@ -720,7 +720,7 @@
         "nlp",
         "text-mining"
       ],
-      "updated": "2026-11-04T21:01:20Z",
+      "updated": "2026-11-12T21:18:02Z",
       "pushed": "2026-05-26T15:54:20Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -3423,7 +3423,7 @@
           "parentId": "root-health-and-social-science-computational-neuroscience"
         }
       ],
-      "stars": 1006,
+      "stars": 1009,
       "forks": 89,
       "language": null,
       "license": "CC0-1.0",
@@ -3439,7 +3439,7 @@
         "mathematical-neuroscience",
         "neuroscience"
       ],
-      "updated": "2026-11-02T15:56:53Z",
+      "updated": "2026-11-14T23:00:32Z",
       "pushed": "2024-08-02T18:19:50Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -8951,7 +8951,7 @@
           "parentId": "root-health-and-social-science-diversity"
         }
       ],
-      "stars": 668,
+      "stars": 669,
       "forks": 76,
       "language": null,
       "license": "CC0-1.0",
@@ -8961,7 +8961,7 @@
         "diversity",
         "technology"
       ],
-      "updated": "2026-11-07T20:51:11Z",
+      "updated": "2026-11-12T07:34:19Z",
       "pushed": "2024-04-14T09:47:36Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -10491,6 +10491,33 @@
               "depth": 2,
               "url": "https://github.com/maehr/awesome-digital-history#global",
               "children": [
+                {
+                  "id": "root-health-and-social-science-digital-history-archives-and-primary-sources-global-allmaps",
+                  "title": "Allmaps",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://allmaps.org/",
+                  "description": "Curate, georeference and explore collections of digitized IIIF maps.",
+                  "external": true,
+                  "sourceRepo": "maehr/awesome-digital-history",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Digital History",
+                    "Archives and primary sources",
+                    "Global",
+                    "Allmaps"
+                  ],
+                  "parentId": "root-health-and-social-science-digital-history-archives-and-primary-sources-global"
+                },
                 {
                   "id": "root-health-and-social-science-digital-history-archives-and-primary-sources-global-atlas-of-mutual-heritage",
                   "title": "Atlas of Mutual Heritage",
@@ -13444,7 +13471,7 @@
               "sourceRepo": "maehr/awesome-digital-history",
               "depth": 2,
               "children": [],
-              "stars": 2978,
+              "stars": 2981,
               "forks": 158,
               "language": null,
               "license": null,
@@ -13458,7 +13485,7 @@
                 "list",
                 "video"
               ],
-              "updated": "2026-11-05T18:21:10Z",
+              "updated": "2026-11-14T20:58:00Z",
               "pushed": "2023-02-01T09:01:45Z",
               "awesome": true,
               "path": [
@@ -13531,10 +13558,10 @@
               "sourceRepo": "maehr/awesome-digital-history",
               "depth": 2,
               "children": [],
-              "stars": 2814,
-              "forks": 285,
+              "stars": 2822,
+              "forks": 293,
               "language": null,
-              "license": null,
+              "license": "CC-BY-SA-4.0",
               "topics": [
                 "awesome",
                 "awesome-list",
@@ -13545,8 +13572,8 @@
                 "research-tools",
                 "tools"
               ],
-              "updated": "2026-11-07T19:28:57Z",
-              "pushed": "2026-05-19T11:43:56Z",
+              "updated": "2026-11-14T14:58:00Z",
+              "pushed": "2026-11-11T10:52:35Z",
               "awesome": true,
               "path": [
                 "Digital History",
@@ -13566,7 +13593,7 @@
               "sourceRepo": "maehr/awesome-digital-history",
               "depth": 2,
               "children": [],
-              "stars": 1019,
+              "stars": 1024,
               "forks": 72,
               "language": null,
               "license": "CC0-1.0",
@@ -13579,7 +13606,7 @@
                 "pandoc",
                 "restructuredtext"
               ],
-              "updated": "2026-11-07T04:14:52Z",
+              "updated": "2026-11-13T12:28:32Z",
               "pushed": "2026-09-15T21:02:37Z",
               "awesome": true,
               "path": [
@@ -13653,7 +13680,7 @@
           "parentId": "root-health-and-social-science-digital-history"
         }
       ],
-      "stars": 366,
+      "stars": 369,
       "forks": 41,
       "language": "JavaScript",
       "license": "AGPL-3.0",
@@ -13673,8 +13700,8 @@
         "maps",
         "newspapers"
       ],
-      "updated": "2026-11-05T04:21:26Z",
-      "pushed": "2026-10-30T08:28:56Z",
+      "updated": "2026-11-13T21:49:29Z",
+      "pushed": "2026-11-13T14:19:25Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -14268,8 +14295,8 @@
           "parentId": "root-health-and-social-science-healthcare"
         }
       ],
-      "stars": 4044,
-      "forks": 572,
+      "stars": 4051,
+      "forks": 576,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -14278,8 +14305,8 @@
         "health",
         "list"
       ],
-      "updated": "2026-11-08T02:43:26Z",
-      "pushed": "2026-11-03T07:53:49Z",
+      "updated": "2026-11-15T08:07:23Z",
+      "pushed": "2026-11-11T08:07:29Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -14497,8 +14524,8 @@
           "parentId": "root-health-and-social-science-mental-health"
         }
       ],
-      "stars": 3685,
-      "forks": 219,
+      "stars": 3689,
+      "forks": 221,
       "language": "HTML",
       "license": "CC0-1.0",
       "topics": [
@@ -14508,7 +14535,7 @@
         "mental-health-awareness",
         "self-care"
       ],
-      "updated": "2026-11-05T19:45:18Z",
+      "updated": "2026-11-15T03:12:09Z",
       "pushed": "2025-05-02T20:01:45Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -16222,8 +16249,8 @@
                   "sourceRepo": "analyticalmonk/awesome-neuroscience",
                   "depth": 3,
                   "children": [],
-                  "stars": 79979,
-                  "forks": 11937,
+                  "stars": 80123,
+                  "forks": 11953,
                   "language": null,
                   "license": "MIT",
                   "topics": [
@@ -16232,8 +16259,8 @@
                     "datasets",
                     "opendata"
                   ],
-                  "updated": "2026-11-08T06:25:05Z",
-                  "pushed": "2026-11-07T15:44:21Z",
+                  "updated": "2026-11-15T08:23:26Z",
+                  "pushed": "2026-11-14T15:52:54Z",
                   "awesome": true,
                   "path": [
                     "Neuroscience",
@@ -16567,8 +16594,8 @@
           "parentId": "root-health-and-social-science-neuroscience"
         }
       ],
-      "stars": 1744,
-      "forks": 188,
+      "stars": 1745,
+      "forks": 190,
       "language": null,
       "license": null,
       "topics": [
@@ -16586,7 +16613,7 @@
         "nirs",
         "python"
       ],
-      "updated": "2026-11-07T13:53:22Z",
+      "updated": "2026-11-14T20:04:51Z",
       "pushed": "2026-06-24T09:55:59Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -18545,7 +18572,7 @@
               "sourceRepo": "dh-tech/awesome-digital-humanities",
               "depth": 2,
               "children": [],
-              "stars": 366,
+              "stars": 369,
               "forks": 41,
               "language": "JavaScript",
               "license": "AGPL-3.0",
@@ -18565,8 +18592,8 @@
                 "maps",
                 "newspapers"
               ],
-              "updated": "2026-11-05T04:21:26Z",
-              "pushed": "2026-10-30T08:28:56Z",
+              "updated": "2026-11-13T21:49:29Z",
+              "pushed": "2026-11-13T14:19:25Z",
               "awesome": true,
               "path": [
                 "Digital Humanities",
@@ -18619,12 +18646,12 @@
               "sourceRepo": "dh-tech/awesome-digital-humanities",
               "depth": 2,
               "children": [],
-              "stars": 3128,
-              "forks": 392,
+              "stars": 3129,
+              "forks": 391,
               "language": null,
               "license": "CC0-1.0",
               "topics": [],
-              "updated": "2026-11-06T03:52:33Z",
+              "updated": "2026-11-14T14:20:29Z",
               "pushed": "2024-07-06T21:02:05Z",
               "awesome": true,
               "path": [
@@ -18645,7 +18672,7 @@
               "sourceRepo": "dh-tech/awesome-digital-humanities",
               "depth": 2,
               "children": [],
-              "stars": 1019,
+              "stars": 1024,
               "forks": 72,
               "language": null,
               "license": "CC0-1.0",
@@ -18658,7 +18685,7 @@
                 "pandoc",
                 "restructuredtext"
               ],
-              "updated": "2026-11-07T04:14:52Z",
+              "updated": "2026-11-13T12:28:32Z",
               "pushed": "2026-09-15T21:02:37Z",
               "awesome": true,
               "path": [
@@ -18679,7 +18706,7 @@
               "sourceRepo": "dh-tech/awesome-digital-humanities",
               "depth": 2,
               "children": [],
-              "stars": 2680,
+              "stars": 2687,
               "forks": 211,
               "language": null,
               "license": "CC0-1.0",
@@ -18688,7 +18715,7 @@
                 "awesome-list",
                 "webarchiving"
               ],
-              "updated": "2026-11-08T01:17:13Z",
+              "updated": "2026-11-14T17:32:55Z",
               "pushed": "2026-11-06T00:44:30Z",
               "awesome": true,
               "path": [
@@ -19157,6 +19184,32 @@
                 "Digital Humanities",
                 "Publishing",
                 "Omeka"
+              ],
+              "parentId": "root-health-and-social-science-digital-humanities-publishing"
+            },
+            {
+              "id": "root-health-and-social-science-digital-humanities-publishing-scalar",
+              "title": "Scalar",
+              "kind": "repo",
+              "repo": "anvc/scalar",
+              "url": "https://github.com/anvc/scalar",
+              "description": "Free, open-source authoring and publishing platform for creating multimedia, nonlinear scholarly works.",
+              "external": false,
+              "sourceRepo": "dh-tech/awesome-digital-humanities",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Digital Humanities",
+                "Publishing",
+                "Scalar"
               ],
               "parentId": "root-health-and-social-science-digital-humanities-publishing"
             },
@@ -20201,8 +20254,8 @@
           "parentId": "root-health-and-social-science-digital-humanities"
         }
       ],
-      "stars": 428,
-      "forks": 69,
+      "stars": 432,
+      "forks": 70,
       "language": "SCSS",
       "license": "CC0-1.0",
       "topics": [
@@ -20212,8 +20265,8 @@
         "dh-tools",
         "digital-humanities"
       ],
-      "updated": "2026-11-03T11:25:44Z",
-      "pushed": "2026-10-17T11:28:30Z",
+      "updated": "2026-11-15T02:43:44Z",
+      "pushed": "2026-11-11T08:51:48Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
