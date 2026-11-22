@@ -4937,6 +4937,58 @@
                 "kova1max/float-claude.nvim"
               ],
               "parentId": "root-editors-neovim-ai"
+            },
+            {
+              "id": "root-editors-neovim-ai-vshulcz-deja-vu",
+              "title": "vshulcz/deja-vu",
+              "kind": "repo",
+              "repo": "vshulcz/deja-vu",
+              "url": "https://github.com/vshulcz/deja-vu",
+              "description": "Local session search, line-level blame, and cross-agent handoff via Snacks, Telescope, or fzf-lua.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "AI",
+                "vshulcz/deja-vu"
+              ],
+              "parentId": "root-editors-neovim-ai"
+            },
+            {
+              "id": "root-editors-neovim-ai-foosoft-boomer-nvim",
+              "title": "foosoft/boomer.nvim",
+              "kind": "link",
+              "repo": "",
+              "url": "https://git.sr.ht/~foosoft/boomer.nvim",
+              "description": "Minimalist agent chat buffer for Codex and ACP agents such as Copilot CLI, Gemini CLI, and Claude Agent.",
+              "external": true,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "AI",
+                "foosoft/boomer.nvim"
+              ],
+              "parentId": "root-editors-neovim-ai"
             }
           ],
           "stars": 0,
@@ -8321,6 +8373,32 @@
                 "Neovim",
                 "Language",
                 "Imngzx/jisho.nvim"
+              ],
+              "parentId": "root-editors-neovim-language"
+            },
+            {
+              "id": "root-editors-neovim-language-refine-sh-refine-nvim",
+              "title": "refine-sh/refine.nvim",
+              "kind": "repo",
+              "repo": "refine-sh/refine.nvim",
+              "url": "https://github.com/refine-sh/refine.nvim",
+              "description": "Grammar and fluency checks with a local LLM, powered by the Refine app for macOS.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "Language",
+                "refine-sh/refine.nvim"
               ],
               "parentId": "root-editors-neovim-language"
             }
@@ -17184,12 +17262,12 @@
               "parentId": "root-editors-neovim-colorscheme"
             },
             {
-              "id": "root-editors-neovim-colorscheme-dybdeskarphet-gruvbox-minimal-nvim",
-              "title": "dybdeskarphet/gruvbox-minimal.nvim",
+              "id": "root-editors-neovim-colorscheme-dybdeskarphet-min-nvim",
+              "title": "dybdeskarphet/min.nvim",
               "kind": "repo",
-              "repo": "dybdeskarphet/gruvbox-minimal.nvim",
-              "url": "https://github.com/dybdeskarphet/gruvbox-minimal.nvim",
-              "description": "[TS][L/D][Lua] A Gruvbox Material theme conceptually inspired by Alabaster.",
+              "repo": "dybdeskarphet/min.nvim",
+              "url": "https://github.com/dybdeskarphet/min.nvim",
+              "description": "[TS][LSP][L/D][Lua] A minimal colorscheme with several flavors, conceptually inspired by Alabaster.",
               "external": false,
               "sourceRepo": "rockerboo/awesome-neovim",
               "depth": 2,
@@ -17205,7 +17283,7 @@
               "path": [
                 "Neovim",
                 "Colorscheme",
-                "dybdeskarphet/gruvbox-minimal.nvim"
+                "dybdeskarphet/min.nvim"
               ],
               "parentId": "root-editors-neovim-colorscheme"
             },
@@ -26927,6 +27005,32 @@
                 "trimclain/builder.nvim"
               ],
               "parentId": "root-editors-neovim-code-runner"
+            },
+            {
+              "id": "root-editors-neovim-code-runner-cxwx-rslime-nvim",
+              "title": "cxwx/rslime.nvim",
+              "kind": "repo",
+              "repo": "cxwx/rslime.nvim",
+              "url": "https://github.com/cxwx/rslime.nvim",
+              "description": "Slime-style REPL for the CERN ROOT C++ interpreter (Cling); send // %% cells to root -l, with kernel restart, .undo, and THttpServer inspection.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "Code Runner",
+                "cxwx/rslime.nvim"
+              ],
+              "parentId": "root-editors-neovim-code-runner"
             }
           ],
           "stars": 0,
@@ -36512,6 +36616,32 @@
                 "azratul/live-share.nvim"
               ],
               "parentId": "root-editors-neovim-remote-development"
+            },
+            {
+              "id": "root-editors-neovim-remote-development-bradley101-nvim-remote-ssh",
+              "title": "bradley101/nvim-remote-ssh",
+              "kind": "repo",
+              "repo": "bradley101/nvim-remote-ssh",
+              "url": "https://github.com/bradley101/nvim-remote-ssh",
+              "description": "Work on a remote machine, similar to VSCode's \"Remote-SSH\" plugin.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "Remote Development",
+                "bradley101/nvim-remote-ssh"
+              ],
+              "parentId": "root-editors-neovim-remote-development"
             }
           ],
           "stars": 0,
@@ -40398,7 +40528,7 @@
                     "nix-flake"
                   ],
                   "updated": "2026-11-13T01:21:44Z",
-                  "pushed": "2026-11-14T21:35:55Z",
+                  "pushed": "2026-11-21T22:21:28Z",
                   "awesome": true,
                   "path": [
                     "Neovim",
@@ -41326,6 +41456,32 @@
                 "nvim-edu"
               ],
               "parentId": "root-editors-neovim-external-resource"
+            },
+            {
+              "id": "root-editors-neovim-external-resource-editortheme-editorthemes-com",
+              "title": "editortheme/editorthemes.com",
+              "kind": "link",
+              "repo": "",
+              "url": "https://editorthemes.com/editors/neovim",
+              "description": "Directory for various colorschemes, with live previews and install snippets.",
+              "external": true,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "External Resource",
+                "editortheme/editorthemes.com"
+              ],
+              "parentId": "root-editors-neovim-external-resource"
             }
           ],
           "stars": 0,
@@ -41343,8 +41499,8 @@
           "parentId": "root-editors-neovim"
         }
       ],
-      "stars": 21579,
-      "forks": 1089,
+      "stars": 21602,
+      "forks": 1099,
       "language": "Shell",
       "license": "CC0-1.0",
       "topics": [
@@ -41354,8 +41510,8 @@
         "neovim-plugins",
         "nvim-lua"
       ],
-      "updated": "2026-11-15T08:53:32Z",
-      "pushed": "2026-11-15T01:23:34Z",
+      "updated": "2026-11-22T09:10:37Z",
+      "pushed": "2026-11-20T12:33:19Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -41374,15 +41530,15 @@
       "sourceRepo": "sindresorhus/awesome",
       "depth": 1,
       "children": [],
-      "stars": 9419,
-      "forks": 601,
+      "stars": 9424,
+      "forks": 602,
       "language": null,
       "license": "Unlicense",
       "topics": [
         "awesome-list",
         "emacs"
       ],
-      "updated": "2026-11-14T07:41:00Z",
+      "updated": "2026-11-21T23:55:37Z",
       "pushed": "2026-09-02T15:57:43Z",
       "awesome": true,
       "readmeStatus": "empty",
@@ -47853,8 +48009,8 @@
           "parentId": "root-editors-visual-studio-code"
         }
       ],
-      "stars": 29231,
-      "forks": 1454,
+      "stars": 29259,
+      "forks": 1458,
       "language": "JavaScript",
       "license": "CC0-1.0",
       "topics": [
@@ -47870,7 +48026,7 @@
         "vscode-extension",
         "vscode-theme"
       ],
-      "updated": "2026-11-15T05:02:38Z",
+      "updated": "2026-11-22T08:00:14Z",
       "pushed": "2026-06-21T09:36:55Z",
       "awesome": true,
       "readmeStatus": "expanded",

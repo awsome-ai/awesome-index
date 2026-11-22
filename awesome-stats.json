@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-11-15T08:55:05.391Z",
+  "generatedAt": "2026-11-22T09:28:26.402Z",
   "rootRepo": "sindresorhus/awesome",
   "categories": [
     {
       "id": "root-platforms",
       "title": "Platforms",
-      "count": 10565,
-      "repos": 5068,
+      "count": 10712,
+      "repos": 5131,
       "awesomeLists": 109,
-      "leaves": 9248,
-      "stars": 1210765,
+      "leaves": 9386,
+      "stars": 1214416,
       "chunk": "data/chunks/root-platforms.json"
     },
     {
       "id": "root-programming-languages",
       "title": "Programming Languages",
-      "count": 11140,
-      "repos": 5547,
+      "count": 11166,
+      "repos": 5566,
       "awesomeLists": 94,
-      "leaves": 9782,
-      "stars": 1585217,
+      "leaves": 9808,
+      "stars": 1590470,
       "chunk": "data/chunks/root-programming-languages.json"
     },
     {
       "id": "root-front-end-development",
       "title": "Front-End Development",
-      "count": 9744,
-      "repos": 3695,
-      "awesomeLists": 106,
-      "leaves": 8478,
-      "stars": 624177,
+      "count": 9757,
+      "repos": 3700,
+      "awesomeLists": 107,
+      "leaves": 8490,
+      "stars": 625980,
       "chunk": "data/chunks/root-front-end-development.json"
     },
     {
@@ -39,27 +39,27 @@
       "repos": 1708,
       "awesomeLists": 48,
       "leaves": 3264,
-      "stars": 370935,
+      "stars": 371258,
       "chunk": "data/chunks/root-back-end-development.json"
     },
     {
       "id": "root-computer-science",
       "title": "Computer Science",
-      "count": 5620,
-      "repos": 953,
+      "count": 5624,
+      "repos": 952,
       "awesomeLists": 124,
-      "leaves": 4751,
-      "stars": 1572922,
+      "leaves": 4754,
+      "stars": 1576289,
       "chunk": "data/chunks/root-computer-science.json"
     },
     {
       "id": "root-big-data",
       "title": "Big Data",
-      "count": 1494,
+      "count": 1495,
       "repos": 243,
       "awesomeLists": 13,
-      "leaves": 1360,
-      "stars": 107133,
+      "leaves": 1361,
+      "stars": 107284,
       "chunk": "data/chunks/root-big-data.json"
     },
     {
@@ -69,7 +69,7 @@
       "repos": 33,
       "awesomeLists": 18,
       "leaves": 769,
-      "stars": 213248,
+      "stars": 213445,
       "chunk": "data/chunks/root-theory.json"
     },
     {
@@ -79,37 +79,37 @@
       "repos": 6,
       "awesomeLists": 1,
       "leaves": 46,
-      "stars": 440,
+      "stars": 441,
       "chunk": "data/chunks/root-books.json"
     },
     {
       "id": "root-editors",
       "title": "Editors",
-      "count": 1861,
-      "repos": 1477,
+      "count": 1867,
+      "repos": 1481,
       "awesomeLists": 5,
-      "leaves": 1736,
-      "stars": 62427,
+      "leaves": 1742,
+      "stars": 62483,
       "chunk": "data/chunks/root-editors.json"
     },
     {
       "id": "root-gaming",
       "title": "Gaming",
-      "count": 5522,
-      "repos": 1981,
+      "count": 5533,
+      "repos": 1983,
       "awesomeLists": 39,
-      "leaves": 4955,
-      "stars": 112167,
+      "leaves": 4966,
+      "stars": 112311,
       "chunk": "data/chunks/root-gaming.json"
     },
     {
       "id": "root-development-environment",
       "title": "Development Environment",
-      "count": 4608,
-      "repos": 3595,
+      "count": 4616,
+      "repos": 3604,
       "awesomeLists": 41,
-      "leaves": 4349,
-      "stars": 178842,
+      "leaves": 4357,
+      "stars": 178994,
       "chunk": "data/chunks/root-development-environment.json"
     },
     {
@@ -119,17 +119,17 @@
       "repos": 5,
       "awesomeLists": 5,
       "leaves": 965,
-      "stars": 12565,
+      "stars": 12587,
       "chunk": "data/chunks/root-entertainment.json"
     },
     {
       "id": "root-databases",
       "title": "Databases",
-      "count": 1420,
-      "repos": 670,
+      "count": 1437,
+      "repos": 680,
       "awesomeLists": 16,
-      "leaves": 1181,
-      "stars": 31279,
+      "leaves": 1200,
+      "stars": 31299,
       "chunk": "data/chunks/root-databases.json"
     },
     {
@@ -139,47 +139,47 @@
       "repos": 182,
       "awesomeLists": 15,
       "leaves": 650,
-      "stars": 110062,
+      "stars": 110118,
       "chunk": "data/chunks/root-media.json"
     },
     {
       "id": "root-learn",
       "title": "Learn",
-      "count": 924,
-      "repos": 138,
+      "count": 926,
+      "repos": 140,
       "awesomeLists": 18,
-      "leaves": 781,
-      "stars": 68822,
+      "leaves": 783,
+      "stars": 68943,
       "chunk": "data/chunks/root-learn.json"
     },
     {
       "id": "root-security",
       "title": "Security",
-      "count": 5032,
+      "count": 5035,
       "repos": 1132,
       "awesomeLists": 88,
-      "leaves": 4432,
-      "stars": 832236,
+      "leaves": 4435,
+      "stars": 835414,
       "chunk": "data/chunks/root-security.json"
     },
     {
       "id": "root-content-management-systems",
       "title": "Content Management Systems",
-      "count": 1285,
-      "repos": 466,
+      "count": 1287,
+      "repos": 468,
       "awesomeLists": 11,
-      "leaves": 1087,
+      "leaves": 1089,
       "stars": 1309,
       "chunk": "data/chunks/root-content-management-systems.json"
     },
     {
       "id": "root-hardware",
       "title": "Hardware",
-      "count": 1248,
-      "repos": 171,
+      "count": 1250,
+      "repos": 173,
       "awesomeLists": 21,
-      "leaves": 1013,
-      "stars": 47519,
+      "leaves": 1015,
+      "stars": 47621,
       "chunk": "data/chunks/root-hardware.json"
     },
     {
@@ -189,7 +189,7 @@
       "repos": 88,
       "awesomeLists": 19,
       "leaves": 1238,
-      "stars": 85684,
+      "stars": 86011,
       "chunk": "data/chunks/root-business.json"
     },
     {
@@ -199,17 +199,17 @@
       "repos": 75,
       "awesomeLists": 10,
       "leaves": 329,
-      "stars": 66637,
+      "stars": 66912,
       "chunk": "data/chunks/root-work.json"
     },
     {
       "id": "root-networking",
       "title": "Networking",
-      "count": 429,
-      "repos": 157,
-      "awesomeLists": 10,
-      "leaves": 364,
-      "stars": 11289,
+      "count": 433,
+      "repos": 168,
+      "awesomeLists": 11,
+      "leaves": 366,
+      "stars": 11300,
       "chunk": "data/chunks/root-networking.json"
     },
     {
@@ -219,17 +219,17 @@
       "repos": 582,
       "awesomeLists": 18,
       "leaves": 1559,
-      "stars": 5310,
+      "stars": 5307,
       "chunk": "data/chunks/root-decentralized-systems.json"
     },
     {
       "id": "root-health-and-social-science",
       "title": "Health and Social Science",
-      "count": 1079,
-      "repos": 89,
-      "awesomeLists": 21,
-      "leaves": 892,
-      "stars": 107493,
+      "count": 1133,
+      "repos": 94,
+      "awesomeLists": 24,
+      "leaves": 942,
+      "stars": 112242,
       "chunk": "data/chunks/root-health-and-social-science.json"
     },
     {
@@ -245,21 +245,21 @@
     {
       "id": "root-testing",
       "title": "Testing",
-      "count": 1515,
-      "repos": 593,
+      "count": 1527,
+      "repos": 603,
       "awesomeLists": 37,
-      "leaves": 1294,
-      "stars": 562109,
+      "leaves": 1306,
+      "stars": 562239,
       "chunk": "data/chunks/root-testing.json"
     },
     {
       "id": "root-miscellaneous",
       "title": "Miscellaneous",
-      "count": 16784,
-      "repos": 4762,
+      "count": 16879,
+      "repos": 4815,
       "awesomeLists": 825,
-      "leaves": 14532,
-      "stars": 6010975,
+      "leaves": 14626,
+      "stars": 6024681,
       "chunk": "data/chunks/root-miscellaneous.json"
     },
     {
@@ -275,19 +275,19 @@
   ],
   "totals": {
     "categories": 27,
-    "nodes": 90789,
-    "repos": 33421,
-    "awesomeLists": 1717,
-    "leaves": 79157,
-    "stars": 13993378,
+    "nodes": 91196,
+    "repos": 33617,
+    "awesomeLists": 1722,
+    "leaves": 79548,
+    "stars": 14031170,
     "maxTreeDepth": 7,
     "maxRecursionDepth": 3,
     "expandedReadmes": 604,
     "missingReadmes": 0
   },
   "readmes": {
-    "total": 897,
-    "fetched": 894,
+    "total": 900,
+    "fetched": 897,
     "cached": 0,
     "missing": 3
   }

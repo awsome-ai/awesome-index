@@ -263,7 +263,7 @@
       "language": null,
       "license": null,
       "topics": [],
-      "updated": "2026-11-14T20:26:53Z",
+      "updated": "2026-11-19T19:29:27Z",
       "pushed": "2021-03-03T04:05:01Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -462,8 +462,8 @@
           "parentId": "root-learn-speaking"
         }
       ],
-      "stars": 2009,
-      "forks": 618,
+      "stars": 2011,
+      "forks": 619,
       "language": null,
       "license": "MIT",
       "topics": [
@@ -474,7 +474,7 @@
         "speaking",
         "speaking-resources"
       ],
-      "updated": "2026-11-12T18:07:37Z",
+      "updated": "2026-11-22T00:34:40Z",
       "pushed": "2026-09-11T12:09:17Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -3373,7 +3373,7 @@
         }
       ],
       "stars": 848,
-      "forks": 63,
+      "forks": 64,
       "language": null,
       "license": null,
       "topics": [],
@@ -6194,8 +6194,8 @@
           "parentId": "root-learn-computer-history"
         }
       ],
-      "stars": 2981,
-      "forks": 158,
+      "stars": 2982,
+      "forks": 159,
       "language": null,
       "license": null,
       "topics": [
@@ -6208,7 +6208,7 @@
         "list",
         "video"
       ],
-      "updated": "2026-11-14T20:58:00Z",
+      "updated": "2026-11-21T05:52:15Z",
       "pushed": "2023-02-01T09:01:45Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -6295,7 +6295,7 @@
           "parentId": "root-learn-programming-for-kids"
         }
       ],
-      "stars": 1229,
+      "stars": 1228,
       "forks": 96,
       "language": null,
       "license": "CC0-1.0",
@@ -6306,7 +6306,7 @@
         "list",
         "teach-kids"
       ],
-      "updated": "2026-11-12T22:16:05Z",
+      "updated": "2026-11-19T20:04:13Z",
       "pushed": "2024-11-15T03:27:51Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -6326,8 +6326,8 @@
       "sourceRepo": "sindresorhus/awesome",
       "depth": 1,
       "children": [],
-      "stars": 285,
-      "forks": 55,
+      "stars": 288,
+      "forks": 57,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -6352,7 +6352,7 @@
         "stem",
         "technology"
       ],
-      "updated": "2026-11-12T14:08:24Z",
+      "updated": "2026-11-19T21:07:07Z",
       "pushed": "2026-05-05T19:45:05Z",
       "awesome": true,
       "readmeStatus": "empty",
@@ -7966,8 +7966,8 @@
           "parentId": "root-learn-educational-games"
         }
       ],
-      "stars": 1209,
-      "forks": 93,
+      "stars": 1207,
+      "forks": 94,
       "language": null,
       "license": "MIT",
       "topics": [
@@ -7975,7 +7975,7 @@
         "education",
         "games"
       ],
-      "updated": "2026-11-15T05:59:46Z",
+      "updated": "2026-11-20T09:16:19Z",
       "pushed": "2024-04-08T06:32:51Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -9869,8 +9869,8 @@
           "parentId": "root-learn-javascript-learning"
         }
       ],
-      "stars": 5881,
-      "forks": 605,
+      "stars": 5883,
+      "forks": 606,
       "language": null,
       "license": "NOASSERTION",
       "topics": [
@@ -9881,7 +9881,7 @@
         "learning",
         "resources"
       ],
-      "updated": "2026-11-12T20:15:40Z",
+      "updated": "2026-11-22T05:36:43Z",
       "pushed": "2026-02-01T20:52:43Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -11317,7 +11317,7 @@
           "parentId": "root-learn-css-learning"
         }
       ],
-      "stars": 3877,
+      "stars": 3884,
       "forks": 271,
       "language": null,
       "license": "NOASSERTION",
@@ -11329,7 +11329,7 @@
         "learning",
         "resources"
       ],
-      "updated": "2026-11-14T16:34:59Z",
+      "updated": "2026-11-22T05:46:24Z",
       "pushed": "2026-02-01T00:22:35Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -16646,8 +16646,8 @@
           "parentId": "root-learn-product-management"
         }
       ],
-      "stars": 2467,
-      "forks": 230,
+      "stars": 2474,
+      "forks": 228,
       "language": "CSS",
       "license": "CC0-1.0",
       "topics": [
@@ -16657,7 +16657,7 @@
         "product",
         "product-management"
       ],
-      "updated": "2026-11-14T17:06:41Z",
+      "updated": "2026-11-21T16:44:07Z",
       "pushed": "2026-11-07T22:12:37Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -16939,6 +16939,32 @@
                 "Roadmaps",
                 "Web Development",
                 "ASP.NET Core Developer Roadmap"
+              ],
+              "parentId": "root-learn-roadmaps-web-development"
+            },
+            {
+              "id": "root-learn-roadmaps-web-development-backend-roadmap",
+              "title": "Backend Roadmap",
+              "kind": "repo",
+              "repo": "tapankumarbarik/backend-roadmap",
+              "url": "https://github.com/tapankumarbarik/backend-roadmap",
+              "description": "Free curriculum of hands-on modules covering backend engineering, system design, DevOps, and GenAI.",
+              "external": false,
+              "sourceRepo": "liuchong/awesome-roadmaps",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Roadmaps",
+                "Web Development",
+                "Backend Roadmap"
               ],
               "parentId": "root-learn-roadmaps-web-development"
             },
@@ -17659,6 +17685,32 @@
               "parentId": "root-learn-roadmaps-ai-machine-learning-data-science"
             },
             {
+              "id": "root-learn-roadmaps-ai-machine-learning-data-science-ai-product-engineer-roadmap",
+              "title": "AI Product Engineer Roadmap",
+              "kind": "repo",
+              "repo": "landedjobs/ai-product-engineer-roadmap",
+              "url": "https://github.com/landedjobs/ai-product-engineer-roadmap",
+              "description": "Seven-stage roadmap from LLM apps to RAG, agents, evals, and shipping AI features, with annotated resources and portfolio projects.",
+              "external": false,
+              "sourceRepo": "liuchong/awesome-roadmaps",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Roadmaps",
+                "AI / Machine Learning / Data Science",
+                "AI Product Engineer Roadmap"
+              ],
+              "parentId": "root-learn-roadmaps-ai-machine-learning-data-science"
+            },
+            {
               "id": "root-learn-roadmaps-ai-machine-learning-data-science-ai-governance-and-gtm-career-roadmaps",
               "title": "AI, Governance & GTM Career Roadmaps",
               "kind": "repo",
@@ -18079,7 +18131,7 @@
               "sourceRepo": "liuchong/awesome-roadmaps",
               "depth": 2,
               "children": [],
-              "stars": 2213,
+              "stars": 2214,
               "forks": 363,
               "language": null,
               "license": "CC0-1.0",
@@ -18096,7 +18148,7 @@
                 "software-testing",
                 "testing"
               ],
-              "updated": "2026-11-13T01:28:23Z",
+              "updated": "2026-11-21T07:55:16Z",
               "pushed": "2026-06-04T11:08:57Z",
               "awesome": true,
               "path": [
@@ -18547,7 +18599,7 @@
               "title": "Building Effective Agents",
               "kind": "link",
               "repo": "",
-              "url": "https://www.anthropic.com/engineering/building-effective-agents",
+              "url": "https://www.anthropic.com/research/building-effective-agents",
               "description": "Anthropic engineering article covering practical patterns for workflows, autonomous agents, evaluation, and agent-computer interfaces.",
               "external": true,
               "sourceRepo": "liuchong/awesome-roadmaps",
@@ -18625,7 +18677,7 @@
               "title": "Effective Context Engineering for AI Agents",
               "kind": "link",
               "repo": "",
-              "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+              "url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
               "description": "Anthropic engineering article explaining context engineering strategies for long-running AI agents.",
               "external": true,
               "sourceRepo": "liuchong/awesome-roadmaps",
@@ -18792,8 +18844,8 @@
           "parentId": "root-learn-roadmaps"
         }
       ],
-      "stars": 7486,
-      "forks": 492,
+      "stars": 7500,
+      "forks": 494,
       "language": null,
       "license": "NOASSERTION",
       "topics": [
@@ -18803,8 +18855,8 @@
         "resources",
         "roadmap"
       ],
-      "updated": "2026-11-15T03:27:57Z",
-      "pushed": "2026-10-19T09:16:12Z",
+      "updated": "2026-11-22T06:41:51Z",
+      "pushed": "2026-11-21T17:23:47Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -19298,8 +19350,8 @@
           "parentId": "root-learn-youtubers"
         }
       ],
-      "stars": 7941,
-      "forks": 502,
+      "stars": 7954,
+      "forks": 503,
       "language": "Markdown",
       "license": "CC0-1.0",
       "topics": [
@@ -19309,7 +19361,7 @@
         "youtube",
         "youtubers"
       ],
-      "updated": "2026-11-14T13:15:21Z",
+      "updated": "2026-11-22T05:32:31Z",
       "pushed": "2026-10-19T17:58:32Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -21673,7 +21725,7 @@
                   "sourceRepo": "dribdat/awesome-hackathon",
                   "depth": 3,
                   "children": [],
-                  "stars": 21725,
+                  "stars": 21758,
                   "forks": 3961,
                   "language": null,
                   "license": null,
@@ -21683,7 +21735,7 @@
                     "list",
                     "readme"
                   ],
-                  "updated": "2026-11-15T08:48:57Z",
+                  "updated": "2026-11-22T05:22:56Z",
                   "pushed": "2026-11-10T13:27:42Z",
                   "awesome": true,
                   "path": [
@@ -22775,8 +22827,8 @@
           "parentId": "root-learn-hackathon"
         }
       ],
-      "stars": 315,
-      "forks": 38,
+      "stars": 316,
+      "forks": 39,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -22785,7 +22837,7 @@
         "hackathon",
         "hackathons"
       ],
-      "updated": "2026-11-11T20:25:33Z",
+      "updated": "2026-11-17T14:39:30Z",
       "pushed": "2026-10-08T20:49:49Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -23878,8 +23930,8 @@
           "parentId": "root-learn-certificates"
         }
       ],
-      "stars": 5973,
-      "forks": 481,
+      "stars": 6013,
+      "forks": 482,
       "language": "HTML",
       "license": "CC0-1.0",
       "topics": [
@@ -23894,7 +23946,7 @@
         "free",
         "hacktoberfest"
       ],
-      "updated": "2026-11-15T02:56:34Z",
+      "updated": "2026-11-22T05:36:12Z",
       "pushed": "2026-11-13T20:58:35Z",
       "awesome": true,
       "readmeStatus": "expanded",

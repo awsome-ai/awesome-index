@@ -741,6 +741,33 @@
                     "Puput"
                   ],
                   "parentId": "root-content-management-systems-wagtail-apps-blogging-news"
+                },
+                {
+                  "id": "root-content-management-systems-wagtail-apps-blogging-news-commentail",
+                  "title": "Commentail",
+                  "kind": "repo",
+                  "repo": "hardcodd/commentail",
+                  "url": "https://github.com/hardcodd/commentail",
+                  "description": "Self-hosted comments for Wagtail with moderation, email-verified guests and threaded replies.",
+                  "external": false,
+                  "sourceRepo": "springload/awesome-wagtail",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Wagtail",
+                    "Apps",
+                    "Blogging/news",
+                    "Commentail"
+                  ],
+                  "parentId": "root-content-management-systems-wagtail-apps-blogging-news"
                 }
               ],
               "stars": 0,
@@ -2554,6 +2581,33 @@
                     "Apps",
                     "Misc",
                     "Wagtail Cache Invalidator"
+                  ],
+                  "parentId": "root-content-management-systems-wagtail-apps-misc"
+                },
+                {
+                  "id": "root-content-management-systems-wagtail-apps-misc-wagtail-subscriptions",
+                  "title": "wagtail-subscriptions",
+                  "kind": "repo",
+                  "repo": "mojnomiya/wagtail_subscriptions",
+                  "url": "https://github.com/mojnomiya/wagtail_subscriptions",
+                  "description": "Subscription management system for Wagtail CMS with Stripe integration, feature-based access control, and multi-tenant support.",
+                  "external": false,
+                  "sourceRepo": "springload/awesome-wagtail",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Wagtail",
+                    "Apps",
+                    "Misc",
+                    "wagtail-subscriptions"
                   ],
                   "parentId": "root-content-management-systems-wagtail-apps-misc"
                 }
@@ -8254,7 +8308,7 @@
         "textpattern",
         "textpattern-development"
       ],
-      "updated": "2026-10-30T00:06:03Z",
+      "updated": "2026-11-21T18:58:02Z",
       "pushed": "2020-10-05T11:22:17Z",
       "awesome": true,
       "readmeStatus": "empty",
@@ -29462,7 +29516,7 @@
         "silverstripe"
       ],
       "updated": "2026-10-22T14:09:47Z",
-      "pushed": "2024-02-22T13:53:02Z",
+      "pushed": "2026-11-19T11:50:38Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -33220,7 +33274,7 @@
         }
       ],
       "stars": 99,
-      "forks": 11,
+      "forks": 12,
       "language": null,
       "license": "CC0-1.0",
       "topics": [

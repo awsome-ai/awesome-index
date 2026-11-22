@@ -1043,8 +1043,8 @@
       "sourceRepo": "sindresorhus/awesome",
       "depth": 1,
       "children": [],
-      "stars": 80123,
-      "forks": 11953,
+      "stars": 80243,
+      "forks": 11939,
       "language": null,
       "license": "MIT",
       "topics": [
@@ -1053,8 +1053,8 @@
         "datasets",
         "opendata"
       ],
-      "updated": "2026-11-15T08:23:26Z",
-      "pushed": "2026-11-14T15:52:54Z",
+      "updated": "2026-11-22T08:40:45Z",
+      "pushed": "2026-11-22T00:43:58Z",
       "awesome": true,
       "readmeStatus": "empty",
       "path": [
@@ -11124,15 +11124,15 @@
           "parentId": "root-big-data-data-engineering"
         }
       ],
-      "stars": 9262,
-      "forks": 1678,
+      "stars": 9284,
+      "forks": 1688,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
         "awesome",
         "awesome-list"
       ],
-      "updated": "2026-11-14T21:58:19Z",
+      "updated": "2026-11-22T05:31:29Z",
       "pushed": "2026-11-10T12:08:49Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -14420,6 +14420,32 @@
               "parentId": "root-big-data-streaming-applications-and-tools"
             },
             {
+              "id": "root-big-data-streaming-applications-and-tools-stream-fraud-python",
+              "title": "stream-fraud [Python]",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "Teaching demo of simulated transaction scoring, sliding-window features, and PSI/KS drift replay; not production stream processing infrastructure.",
+              "external": false,
+              "sourceRepo": "manuzhang/awesome-streaming",
+              "depth": 3,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Streaming",
+                "Applications and Tools",
+                "stream-fraud [Python]"
+              ],
+              "parentId": "root-big-data-streaming-applications-and-tools"
+            },
+            {
               "id": "root-big-data-streaming-applications-and-tools-streamalert-archived-archived-badge-python-language-python",
               "title": "StreamAlert ![Archived][archived-badge] ![Python][language-python]",
               "kind": "topic",
@@ -14919,8 +14945,8 @@
           "parentId": "root-big-data-streaming"
         }
       ],
-      "stars": 3033,
-      "forks": 332,
+      "stars": 3037,
+      "forks": 333,
       "language": "JavaScript",
       "license": null,
       "topics": [
@@ -14929,8 +14955,8 @@
         "list",
         "stream-processing"
       ],
-      "updated": "2026-11-13T12:35:22Z",
-      "pushed": "2026-11-14T22:03:39Z",
+      "updated": "2026-11-18T06:57:47Z",
+      "pushed": "2026-11-21T22:52:16Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -15780,7 +15806,7 @@
           "parentId": "root-big-data-apache-spark"
         }
       ],
-      "stars": 1904,
+      "stars": 1903,
       "forks": 347,
       "language": "Shell",
       "license": "CC0-1.0",
@@ -15790,7 +15816,7 @@
         "pyspark",
         "sparkr"
       ],
-      "updated": "2026-11-13T06:20:28Z",
+      "updated": "2026-11-20T09:49:56Z",
       "pushed": "2026-02-27T08:06:58Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -16776,7 +16802,7 @@
           "parentId": "root-big-data-qlik"
         }
       ],
-      "stars": 79,
+      "stars": 80,
       "forks": 7,
       "language": null,
       "license": "CC0-1.0",
@@ -16802,7 +16828,7 @@
         "reporting",
         "resources"
       ],
-      "updated": "2026-10-14T05:54:23Z",
+      "updated": "2026-11-15T19:24:58Z",
       "pushed": "2019-11-15T14:27:40Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -18480,7 +18506,7 @@
           "parentId": "root-big-data-splunk"
         }
       ],
-      "stars": 163,
+      "stars": 164,
       "forks": 18,
       "language": null,
       "license": "CC0-1.0",
@@ -18490,7 +18516,7 @@
         "splunk",
         "splunk-resources"
       ],
-      "updated": "2026-11-12T18:42:49Z",
+      "updated": "2026-11-17T03:47:59Z",
       "pushed": "2020-09-11T03:50:06Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -35863,7 +35889,7 @@
                 "structural-attention",
                 "weisfeiler-lehman"
               ],
-              "updated": "2026-11-04T08:03:06Z",
+              "updated": "2026-11-21T20:03:41Z",
               "pushed": "2023-03-18T12:10:08Z",
               "awesome": true,
               "path": [
@@ -35884,7 +35910,7 @@
               "sourceRepo": "briatte/awesome-network-analysis",
               "depth": 2,
               "children": [],
-              "stars": 2454,
+              "stars": 2452,
               "forks": 355,
               "language": "Python",
               "license": "CC0-1.0",
@@ -35910,7 +35936,7 @@
                 "social-network",
                 "unsupervised-learning"
               ],
-              "updated": "2026-11-13T16:15:02Z",
+              "updated": "2026-11-19T21:07:44Z",
               "pushed": "2025-12-20T17:06:00Z",
               "awesome": true,
               "path": [
@@ -39104,8 +39130,8 @@
           "parentId": "root-big-data-network-analysis"
         }
       ],
-      "stars": 4150,
-      "forks": 645,
+      "stars": 4156,
+      "forks": 644,
       "language": "R",
       "license": null,
       "topics": [
@@ -39125,7 +39151,7 @@
         "social-network-analysis",
         "social-networks"
       ],
-      "updated": "2026-11-15T05:50:19Z",
+      "updated": "2026-11-22T05:44:28Z",
       "pushed": "2026-08-20T13:22:11Z",
       "awesome": true,
       "readmeStatus": "expanded",

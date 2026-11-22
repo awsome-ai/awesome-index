@@ -25540,8 +25540,8 @@
           "parentId": "root-computer-science-university-courses"
         }
       ],
-      "stars": 72883,
-      "forks": 8480,
+      "stars": 73079,
+      "forks": 8468,
       "language": null,
       "license": null,
       "topics": [
@@ -25550,7 +25550,7 @@
         "computer-science",
         "courses"
       ],
-      "updated": "2026-11-15T07:49:14Z",
+      "updated": "2026-11-22T06:43:42Z",
       "pushed": "2023-05-04T12:49:34Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -26863,8 +26863,8 @@
                   "sourceRepo": "siboehm/awesome-learn-datascience",
                   "depth": 3,
                   "children": [],
-                  "stars": 18366,
-                  "forks": 3965,
+                  "stars": 18379,
+                  "forks": 3964,
                   "language": null,
                   "license": "CC0-1.0",
                   "topics": [
@@ -26880,7 +26880,7 @@
                     "neural-network",
                     "neural-networks"
                   ],
-                  "updated": "2026-11-15T07:45:12Z",
+                  "updated": "2026-11-21T21:42:58Z",
                   "pushed": "2024-06-12T08:11:59Z",
                   "awesome": false,
                   "path": [
@@ -27877,8 +27877,8 @@
                   "sourceRepo": "academic/awesome-datascience",
                   "depth": 3,
                   "children": [],
-                  "stars": 48,
-                  "forks": 6,
+                  "stars": 51,
+                  "forks": 7,
                   "language": null,
                   "license": "MIT",
                   "topics": [
@@ -27894,8 +27894,8 @@
                     "rag-interview",
                     "system-design"
                   ],
-                  "updated": "2026-11-14T22:31:41Z",
-                  "pushed": "2026-10-26T05:55:51Z",
+                  "updated": "2026-11-19T04:38:59Z",
+                  "pushed": "2026-11-17T14:05:31Z",
                   "awesome": true,
                   "path": [
                     "Data Science",
@@ -38180,33 +38180,6 @@
                   "parentId": "root-computer-science-data-science-literature-and-media-bloggers"
                 },
                 {
-                  "id": "root-computer-science-data-science-literature-and-media-bloggers-datascopeanalytics",
-                  "title": "datascopeanalytics",
-                  "kind": "link",
-                  "repo": "",
-                  "url": "https://datascopeanalytics.com/blog/",
-                  "description": "",
-                  "external": true,
-                  "sourceRepo": "academic/awesome-datascience",
-                  "depth": 3,
-                  "children": [],
-                  "stars": 0,
-                  "forks": 0,
-                  "language": null,
-                  "license": null,
-                  "topics": [],
-                  "updated": null,
-                  "pushed": null,
-                  "awesome": false,
-                  "path": [
-                    "Data Science",
-                    "Literature and Media",
-                    "Bloggers",
-                    "datascopeanalytics"
-                  ],
-                  "parentId": "root-computer-science-data-science-literature-and-media-bloggers"
-                },
-                {
                   "id": "root-computer-science-data-science-literature-and-media-bloggers-digital-transformation",
                   "title": "Digital transformation",
                   "kind": "link",
@@ -41858,6 +41831,33 @@
               "url": "https://github.com/academic/awesome-datascience#datasets",
               "children": [
                 {
+                  "id": "root-computer-science-data-science-fun-datasets-openradar-research-dataset",
+                  "title": "openradar research dataset",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://openradar.fun/research",
+                  "description": "Live and monthly frozen pay medians for IT jobs and freelance orders (CC BY 4.0), with methodology and CSV/JSON downloads.",
+                  "external": true,
+                  "sourceRepo": "academic/awesome-datascience",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Data Science",
+                    "Fun",
+                    "Datasets",
+                    "openradar research dataset"
+                  ],
+                  "parentId": "root-computer-science-data-science-fun-datasets-2"
+                },
+                {
                   "id": "root-computer-science-data-science-fun-datasets-whatfontis-bench",
                   "title": "WhatFontIs-Bench",
                   "kind": "repo",
@@ -44047,11 +44047,11 @@
                 {
                   "id": "root-computer-science-data-science-fun-datasets-verified-supplement-evidence",
                   "title": "Verified Supplement Evidence",
-                  "kind": "repo",
-                  "repo": "erinheit451/verified-supplement-evidence",
-                  "url": "https://github.com/erinheit451/verified-supplement-evidence",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://huggingface.co/datasets/erinheit451/verified-supplement-evidence",
                   "description": "Evidence-graded dietary-supplement dataset covering dosing, bioavailability by form, drug-nutrient interactions, NHANES deficiency prevalence, FDA FAERS adverse-event signals, and cost-per-effective-dose, with every clinical claim citing a PubMed PMID. CC BY 4.0, DOI 10.57967/hf/9356.",
-                  "external": false,
+                  "external": true,
                   "sourceRepo": "academic/awesome-datascience",
                   "depth": 3,
                   "children": [],
@@ -44441,13 +44441,13 @@
               "sourceRepo": "academic/awesome-datascience",
               "depth": 2,
               "children": [],
-              "stars": 74832,
-              "forks": 15705,
+              "stars": 74877,
+              "forks": 15697,
               "language": "Python",
               "license": "NOASSERTION",
               "topics": [],
-              "updated": "2026-11-15T07:18:54Z",
-              "pushed": "2026-11-12T19:27:12Z",
+              "updated": "2026-11-22T04:18:52Z",
+              "pushed": "2026-11-21T15:46:05Z",
               "awesome": true,
               "path": [
                 "Data Science",
@@ -44493,8 +44493,8 @@
               "sourceRepo": "academic/awesome-datascience",
               "depth": 2,
               "children": [],
-              "stars": 4463,
-              "forks": 484,
+              "stars": 4465,
+              "forks": 487,
               "language": "JavaScript",
               "license": "NOASSERTION",
               "topics": [
@@ -44505,7 +44505,7 @@
                 "visualization",
                 "visualize-data"
               ],
-              "updated": "2026-11-15T07:19:02Z",
+              "updated": "2026-11-19T19:39:17Z",
               "pushed": "2026-11-11T21:52:21Z",
               "awesome": true,
               "path": [
@@ -44526,8 +44526,8 @@
               "sourceRepo": "academic/awesome-datascience",
               "depth": 2,
               "children": [],
-              "stars": 334853,
-              "forks": 29107,
+              "stars": 336352,
+              "forks": 29140,
               "language": "Python",
               "license": "NOASSERTION",
               "topics": [
@@ -44538,8 +44538,8 @@
                 "python-libraries",
                 "python-tools"
               ],
-              "updated": "2026-11-15T08:39:52Z",
-              "pushed": "2026-11-14T17:06:55Z",
+              "updated": "2026-11-22T09:24:26Z",
+              "pushed": "2026-11-17T10:02:01Z",
               "awesome": true,
               "path": [
                 "Data Science",
@@ -44585,8 +44585,8 @@
               "sourceRepo": "academic/awesome-datascience",
               "depth": 2,
               "children": [],
-              "stars": 6545,
-              "forks": 1509,
+              "stars": 6547,
+              "forks": 1508,
               "language": "R",
               "license": null,
               "topics": [
@@ -44598,7 +44598,7 @@
                 "r",
                 "rstats"
               ],
-              "updated": "2026-11-14T19:42:47Z",
+              "updated": "2026-11-22T05:34:54Z",
               "pushed": "2025-09-18T16:46:19Z",
               "awesome": true,
               "path": [
@@ -44619,8 +44619,8 @@
               "sourceRepo": "academic/awesome-datascience",
               "depth": 2,
               "children": [],
-              "stars": 80123,
-              "forks": 11953,
+              "stars": 80243,
+              "forks": 11939,
               "language": null,
               "license": "MIT",
               "topics": [
@@ -44629,8 +44629,8 @@
                 "datasets",
                 "opendata"
               ],
-              "updated": "2026-11-15T08:23:26Z",
-              "pushed": "2026-11-14T15:52:54Z",
+              "updated": "2026-11-22T08:40:45Z",
+              "pushed": "2026-11-22T00:43:58Z",
               "awesome": true,
               "path": [
                 "Data Science",
@@ -44650,8 +44650,8 @@
               "sourceRepo": "academic/awesome-datascience",
               "depth": 2,
               "children": [],
-              "stars": 18366,
-              "forks": 3965,
+              "stars": 18379,
+              "forks": 3964,
               "language": null,
               "license": "CC0-1.0",
               "topics": [
@@ -44667,7 +44667,7 @@
                 "neural-network",
                 "neural-networks"
               ],
-              "updated": "2026-11-15T07:45:12Z",
+              "updated": "2026-11-21T21:42:58Z",
               "pushed": "2024-06-12T08:11:59Z",
               "awesome": true,
               "path": [
@@ -44689,7 +44689,7 @@
               "depth": 2,
               "children": [],
               "stars": 691,
-              "forks": 89,
+              "forks": 90,
               "language": null,
               "license": null,
               "topics": [
@@ -44769,7 +44769,7 @@
               "sourceRepo": "academic/awesome-datascience",
               "depth": 2,
               "children": [],
-              "stars": 6676,
+              "stars": 6679,
               "forks": 829,
               "language": null,
               "license": "CC-BY-SA-4.0",
@@ -44779,7 +44779,7 @@
                 "machine-learning",
                 "machine-learning-on-source-code"
               ],
-              "updated": "2026-11-14T20:41:28Z",
+              "updated": "2026-11-22T05:34:27Z",
               "pushed": "2020-12-03T17:58:42Z",
               "awesome": true,
               "path": [
@@ -44800,7 +44800,7 @@
               "sourceRepo": "academic/awesome-datascience",
               "depth": 2,
               "children": [],
-              "stars": 2454,
+              "stars": 2452,
               "forks": 355,
               "language": "Python",
               "license": "CC0-1.0",
@@ -44826,7 +44826,7 @@
                 "social-network",
                 "unsupervised-learning"
               ],
-              "updated": "2026-11-13T16:15:02Z",
+              "updated": "2026-11-19T21:07:44Z",
               "pushed": "2025-12-20T17:06:00Z",
               "awesome": true,
               "path": [
@@ -44873,7 +44873,7 @@
                 "structural-attention",
                 "weisfeiler-lehman"
               ],
-              "updated": "2026-11-04T08:03:06Z",
+              "updated": "2026-11-21T20:03:41Z",
               "pushed": "2023-03-18T12:10:08Z",
               "awesome": true,
               "path": [
@@ -44920,7 +44920,7 @@
                 "tree-ensemble",
                 "xgboost"
               ],
-              "updated": "2026-11-10T09:20:12Z",
+              "updated": "2026-11-21T16:06:16Z",
               "pushed": "2025-12-28T23:17:27Z",
               "awesome": true,
               "path": [
@@ -44941,7 +44941,7 @@
               "sourceRepo": "academic/awesome-datascience",
               "depth": 2,
               "children": [],
-              "stars": 1842,
+              "stars": 1843,
               "forks": 330,
               "language": "Python",
               "license": "CC0-1.0",
@@ -44967,7 +44967,7 @@
                 "logistic-regression",
                 "random-forest"
               ],
-              "updated": "2026-11-14T17:05:16Z",
+              "updated": "2026-11-19T21:24:40Z",
               "pushed": "2026-01-05T12:28:59Z",
               "awesome": true,
               "path": [
@@ -44988,7 +44988,7 @@
               "sourceRepo": "academic/awesome-datascience",
               "depth": 2,
               "children": [],
-              "stars": 1054,
+              "stars": 1053,
               "forks": 165,
               "language": "Python",
               "license": "CC0-1.0",
@@ -45014,7 +45014,7 @@
                 "xgboost",
                 "xgboost-algorithm"
               ],
-              "updated": "2026-11-02T13:55:52Z",
+              "updated": "2026-11-19T21:23:32Z",
               "pushed": "2026-01-05T12:39:45Z",
               "awesome": true,
               "path": [
@@ -45178,7 +45178,7 @@
               "depth": 2,
               "children": [],
               "stars": 1146,
-              "forks": 103,
+              "forks": 104,
               "language": null,
               "license": "CC-BY-4.0",
               "topics": [
@@ -45192,7 +45192,7 @@
                 "game",
                 "games"
               ],
-              "updated": "2026-11-12T12:16:05Z",
+              "updated": "2026-11-20T15:10:10Z",
               "pushed": "2026-10-25T21:38:10Z",
               "awesome": true,
               "path": [
@@ -45278,7 +45278,7 @@
                 "graph-algorithms",
                 "graphml"
               ],
-              "updated": "2026-10-30T17:00:50Z",
+              "updated": "2026-11-19T22:14:39Z",
               "pushed": "2022-04-04T14:54:08Z",
               "awesome": true,
               "path": [
@@ -45736,8 +45736,8 @@
               "sourceRepo": "academic/awesome-datascience",
               "depth": 2,
               "children": [],
-              "stars": 2208,
-              "forks": 335,
+              "stars": 2226,
+              "forks": 341,
               "language": null,
               "license": "CC0-1.0",
               "topics": [
@@ -45762,7 +45762,7 @@
                 "statistics",
                 "tutorials"
               ],
-              "updated": "2026-11-15T08:49:50Z",
+              "updated": "2026-11-21T22:43:59Z",
               "pushed": "2026-11-01T10:46:08Z",
               "awesome": true,
               "path": [
@@ -45784,7 +45784,7 @@
               "depth": 2,
               "children": [],
               "stars": 36,
-              "forks": 10,
+              "forks": 11,
               "language": null,
               "license": "CC-BY-4.0",
               "topics": [
@@ -45887,8 +45887,8 @@
                   "sourceRepo": "academic/awesome-datascience",
                   "depth": 3,
                   "children": [],
-                  "stars": 1560,
-                  "forks": 211,
+                  "stars": 1574,
+                  "forks": 214,
                   "language": null,
                   "license": "ISC",
                   "topics": [
@@ -45902,7 +45902,7 @@
                     "sound",
                     "synthesizer"
                   ],
-                  "updated": "2026-11-14T00:24:29Z",
+                  "updated": "2026-11-22T03:47:00Z",
                   "pushed": "2026-11-08T07:23:39Z",
                   "awesome": true,
                   "path": [
@@ -45945,8 +45945,8 @@
           "parentId": "root-computer-science-data-science"
         }
       ],
-      "stars": 30332,
-      "forks": 6706,
+      "stars": 30358,
+      "forks": 6708,
       "language": null,
       "license": "MIT",
       "topics": [
@@ -45961,8 +45961,8 @@
         "machine-learning",
         "science"
       ],
-      "updated": "2026-11-15T06:46:47Z",
-      "pushed": "2026-11-10T10:15:31Z",
+      "updated": "2026-11-22T07:49:58Z",
+      "pushed": "2026-11-20T13:39:38Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -45992,8 +45992,8 @@
           "sourceRepo": "sindresorhus/awesome",
           "depth": 2,
           "children": [],
-          "stars": 18366,
-          "forks": 3965,
+          "stars": 18379,
+          "forks": 3964,
           "language": null,
           "license": "CC0-1.0",
           "topics": [
@@ -46009,7 +46009,7 @@
             "neural-network",
             "neural-networks"
           ],
-          "updated": "2026-11-15T07:45:12Z",
+          "updated": "2026-11-21T21:42:58Z",
           "pushed": "2024-06-12T08:11:59Z",
           "awesome": false,
           "path": [
@@ -46170,8 +46170,8 @@
               "parentId": "root-computer-science-machine-learning-core-ml-models"
             }
           ],
-          "stars": 7076,
-          "forks": 509,
+          "stars": 7079,
+          "forks": 508,
           "language": "Python",
           "license": "MIT",
           "topics": [
@@ -46196,7 +46196,7 @@
             "models",
             "tensorflow-models"
           ],
-          "updated": "2026-11-15T07:41:25Z",
+          "updated": "2026-11-22T05:33:49Z",
           "pushed": "2025-06-17T05:43:09Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -51418,7 +51418,7 @@
               "parentId": "root-computer-science-machine-learning-software-engineering-for-machine-learning"
             }
           ],
-          "stars": 1377,
+          "stars": 1375,
           "forks": 122,
           "language": null,
           "license": "CC0-1.0",
@@ -51430,7 +51430,7 @@
             "ml-ops",
             "software-engineering"
           ],
-          "updated": "2026-11-13T13:13:24Z",
+          "updated": "2026-11-22T06:22:42Z",
           "pushed": "2024-03-26T22:53:29Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -60340,8 +60340,8 @@
                       "sourceRepo": "georgezouq/awesome-ai-in-finance",
                       "depth": 5,
                       "children": [],
-                      "stars": 30643,
-                      "forks": 4364,
+                      "stars": 30771,
+                      "forks": 4398,
                       "language": "Python",
                       "license": null,
                       "topics": [
@@ -60366,8 +60366,8 @@
                         "trading-strategies",
                         "yahoo-finance"
                       ],
-                      "updated": "2026-11-15T08:18:59Z",
-                      "pushed": "2026-11-15T01:02:15Z",
+                      "updated": "2026-11-22T06:23:35Z",
+                      "pushed": "2026-11-22T01:02:36Z",
                       "awesome": true,
                       "path": [
                         "Machine Learning",
@@ -60524,8 +60524,8 @@
               "parentId": "root-computer-science-machine-learning-ai-in-finance"
             }
           ],
-          "stars": 6755,
-          "forks": 920,
+          "stars": 6781,
+          "forks": 929,
           "language": null,
           "license": "CC0-1.0",
           "topics": [
@@ -60542,7 +60542,7 @@
             "stock-market",
             "technology-analysis"
           ],
-          "updated": "2026-11-15T04:53:34Z",
+          "updated": "2026-11-21T15:09:37Z",
           "pushed": "2026-11-12T05:25:29Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -67024,7 +67024,7 @@
               "parentId": "root-computer-science-machine-learning-jax"
             }
           ],
-          "stars": 2176,
+          "stars": 2179,
           "forks": 170,
           "language": null,
           "license": "CC0-1.0",
@@ -67039,7 +67039,7 @@
             "numpy",
             "xla"
           ],
-          "updated": "2026-11-12T11:00:19Z",
+          "updated": "2026-11-22T07:03:32Z",
           "pushed": "2026-01-20T05:48:13Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -77292,13 +77292,13 @@
           "parentId": "root-computer-science-machine-learning"
         }
       ],
-      "stars": 74832,
-      "forks": 15705,
+      "stars": 74877,
+      "forks": 15697,
       "language": "Python",
       "license": "NOASSERTION",
       "topics": [],
-      "updated": "2026-11-15T07:18:54Z",
-      "pushed": "2026-11-12T19:27:12Z",
+      "updated": "2026-11-22T04:18:52Z",
+      "pushed": "2026-11-21T15:46:05Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -78855,7 +78855,7 @@
           "sourceRepo": "sindresorhus/awesome",
           "depth": 2,
           "children": [],
-          "stars": 1077,
+          "stars": 1076,
           "forks": 72,
           "language": "Ruby",
           "license": "CC0-1.0",
@@ -78873,7 +78873,7 @@
             "rubynlp",
             "sentiment-analysis"
           ],
-          "updated": "2026-10-26T12:00:39Z",
+          "updated": "2026-11-19T19:55:37Z",
           "pushed": "2023-06-27T09:38:04Z",
           "awesome": false,
           "path": [
@@ -87702,7 +87702,7 @@
               "parentId": "root-computer-science-speech-and-natural-language-processing-natural-language-generation"
             }
           ],
-          "stars": 483,
+          "stars": 484,
           "forks": 58,
           "language": null,
           "license": "CC0-1.0",
@@ -87713,7 +87713,7 @@
             "natural-language-understanding",
             "nlg"
           ],
-          "updated": "2026-10-23T01:19:29Z",
+          "updated": "2026-11-16T15:19:33Z",
           "pushed": "2026-09-22T07:34:37Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -88473,8 +88473,8 @@
           "parentId": "root-computer-science-linguistics"
         }
       ],
-      "stars": 468,
-      "forks": 40,
+      "stars": 467,
+      "forks": 41,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -88483,7 +88483,7 @@
         "linguistics",
         "resources"
       ],
-      "updated": "2026-11-12T17:13:00Z",
+      "updated": "2026-11-16T07:48:40Z",
       "pushed": "2026-02-12T19:09:16Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -88996,7 +88996,7 @@
             "cryptography",
             "howto"
           ],
-          "updated": "2026-11-08T18:16:11Z",
+          "updated": "2026-11-20T10:01:06Z",
           "pushed": "2024-10-17T18:13:08Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -97447,8 +97447,8 @@
           "parentId": "root-computer-science-cryptography"
         }
       ],
-      "stars": 7202,
-      "forks": 790,
+      "stars": 7217,
+      "forks": 793,
       "language": null,
       "license": "NOASSERTION",
       "topics": [
@@ -97459,7 +97459,7 @@
         "encryption",
         "list"
       ],
-      "updated": "2026-11-15T00:46:45Z",
+      "updated": "2026-11-22T05:33:39Z",
       "pushed": "2026-07-15T08:39:47Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -97498,13 +97498,13 @@
               "sourceRepo": "jbhuang0604/awesome-computer-vision",
               "depth": 2,
               "children": [],
-              "stars": 74832,
-              "forks": 15705,
+              "stars": 74877,
+              "forks": 15697,
               "language": "Python",
               "license": "NOASSERTION",
               "topics": [],
-              "updated": "2026-11-15T07:18:54Z",
-              "pushed": "2026-11-12T19:27:12Z",
+              "updated": "2026-11-22T04:18:52Z",
+              "pushed": "2026-11-21T15:46:05Z",
               "awesome": true,
               "path": [
                 "Computer Vision",
@@ -97524,12 +97524,12 @@
               "sourceRepo": "jbhuang0604/awesome-computer-vision",
               "depth": 2,
               "children": [],
-              "stars": 11194,
+              "stars": 11196,
               "forks": 2759,
               "language": null,
               "license": null,
               "topics": [],
-              "updated": "2026-11-14T10:13:57Z",
+              "updated": "2026-11-20T19:35:32Z",
               "pushed": "2023-08-15T10:52:15Z",
               "awesome": true,
               "path": [
@@ -97550,7 +97550,7 @@
               "sourceRepo": "jbhuang0604/awesome-computer-vision",
               "depth": 2,
               "children": [],
-              "stars": 5463,
+              "stars": 5464,
               "forks": 876,
               "language": null,
               "license": "MIT",
@@ -97565,7 +97565,7 @@
                 "transfer-learning",
                 "zero-shot-learning"
               ],
-              "updated": "2026-11-11T09:28:55Z",
+              "updated": "2026-11-19T07:40:09Z",
               "pushed": "2025-12-08T06:04:32Z",
               "awesome": true,
               "path": [
@@ -97586,7 +97586,7 @@
               "sourceRepo": "jbhuang0604/awesome-computer-vision",
               "depth": 2,
               "children": [],
-              "stars": 7516,
+              "stars": 7518,
               "forks": 1913,
               "language": null,
               "license": null,
@@ -97597,7 +97597,7 @@
                 "object-detection",
                 "object-localisation"
               ],
-              "updated": "2026-11-12T09:50:39Z",
+              "updated": "2026-11-21T00:10:25Z",
               "pushed": "2022-12-17T04:28:58Z",
               "awesome": true,
               "path": [
@@ -97618,7 +97618,7 @@
               "sourceRepo": "jbhuang0604/awesome-computer-vision",
               "depth": 2,
               "children": [],
-              "stars": 10224,
+              "stars": 10232,
               "forks": 1795,
               "language": null,
               "license": null,
@@ -97634,7 +97634,7 @@
                 "primitives",
                 "voxel"
               ],
-              "updated": "2026-11-12T13:20:32Z",
+              "updated": "2026-11-20T01:56:46Z",
               "pushed": "2024-07-04T19:13:09Z",
               "awesome": true,
               "path": [
@@ -97655,7 +97655,7 @@
               "sourceRepo": "jbhuang0604/awesome-computer-vision",
               "depth": 2,
               "children": [],
-              "stars": 4043,
+              "stars": 4046,
               "forks": 718,
               "language": null,
               "license": null,
@@ -97673,7 +97673,7 @@
                 "video-recognition",
                 "video-understanding"
               ],
-              "updated": "2026-11-12T07:36:07Z",
+              "updated": "2026-11-22T05:45:19Z",
               "pushed": "2023-05-13T17:00:12Z",
               "awesome": true,
               "path": [
@@ -97727,12 +97727,12 @@
               "sourceRepo": "jbhuang0604/awesome-computer-vision",
               "depth": 2,
               "children": [],
-              "stars": 1918,
+              "stars": 1916,
               "forks": 288,
               "language": null,
               "license": null,
               "topics": [],
-              "updated": "2026-11-11T10:58:56Z",
+              "updated": "2026-11-19T20:16:04Z",
               "pushed": "2020-11-26T16:09:26Z",
               "awesome": true,
               "path": [
@@ -97819,8 +97819,8 @@
               "sourceRepo": "jbhuang0604/awesome-computer-vision",
               "depth": 2,
               "children": [],
-              "stars": 4767,
-              "forks": 969,
+              "stars": 4766,
+              "forks": 971,
               "language": null,
               "license": null,
               "topics": [
@@ -97834,7 +97834,7 @@
                 "face-tracking",
                 "face-transfer"
               ],
-              "updated": "2026-11-11T09:32:28Z",
+              "updated": "2026-11-20T18:08:36Z",
               "pushed": "2023-02-09T07:02:58Z",
               "awesome": true,
               "path": [
@@ -97879,7 +97879,7 @@
                 "real-time-pose-estimation",
                 "video-pose-estimation"
               ],
-              "updated": "2026-11-11T09:32:25Z",
+              "updated": "2026-11-21T23:54:37Z",
               "pushed": "2020-08-07T18:44:25Z",
               "awesome": true,
               "path": [
@@ -97933,12 +97933,12 @@
               "sourceRepo": "jbhuang0604/awesome-computer-vision",
               "depth": 2,
               "children": [],
-              "stars": 2521,
+              "stars": 2520,
               "forks": 242,
               "language": null,
               "license": null,
               "topics": [],
-              "updated": "2026-11-14T23:26:03Z",
+              "updated": "2026-11-19T19:17:54Z",
               "pushed": "2026-07-06T09:21:22Z",
               "awesome": true,
               "path": [
@@ -97959,12 +97959,12 @@
               "sourceRepo": "jbhuang0604/awesome-computer-vision",
               "depth": 2,
               "children": [],
-              "stars": 1124,
+              "stars": 1123,
               "forks": 86,
               "language": null,
               "license": "CC0-1.0",
               "topics": [],
-              "updated": "2026-11-05T19:26:31Z",
+              "updated": "2026-11-19T19:49:36Z",
               "pushed": "2020-02-29T22:27:34Z",
               "awesome": true,
               "path": [
@@ -98011,12 +98011,12 @@
               "sourceRepo": "jbhuang0604/awesome-computer-vision",
               "depth": 2,
               "children": [],
-              "stars": 2656,
-              "forks": 147,
+              "stars": 2658,
+              "forks": 148,
               "language": null,
               "license": "MIT",
               "topics": [],
-              "updated": "2026-11-10T17:12:24Z",
+              "updated": "2026-11-21T03:37:04Z",
               "pushed": "2024-02-11T22:48:44Z",
               "awesome": true,
               "path": [
@@ -98038,7 +98038,7 @@
               "depth": 2,
               "children": [],
               "stars": 2361,
-              "forks": 218,
+              "forks": 219,
               "language": null,
               "license": "MIT",
               "topics": [
@@ -98048,7 +98048,7 @@
                 "neural-rendering",
                 "neural-representations"
               ],
-              "updated": "2026-11-11T17:50:02Z",
+              "updated": "2026-11-21T03:33:49Z",
               "pushed": "2026-07-16T09:04:05Z",
               "awesome": true,
               "path": [
@@ -98069,8 +98069,8 @@
               "sourceRepo": "jbhuang0604/awesome-computer-vision",
               "depth": 2,
               "children": [],
-              "stars": 80123,
-              "forks": 11953,
+              "stars": 80243,
+              "forks": 11939,
               "language": null,
               "license": "MIT",
               "topics": [
@@ -98079,8 +98079,8 @@
                 "datasets",
                 "opendata"
               ],
-              "updated": "2026-11-15T08:23:26Z",
-              "pushed": "2026-11-14T15:52:54Z",
+              "updated": "2026-11-22T08:40:45Z",
+              "pushed": "2026-11-22T00:43:58Z",
               "awesome": true,
               "path": [
                 "Computer Vision",
@@ -98101,7 +98101,7 @@
               "depth": 2,
               "children": [],
               "stars": 946,
-              "forks": 133,
+              "forks": 134,
               "language": null,
               "license": "MIT",
               "topics": [
@@ -98185,7 +98185,7 @@
               "sourceRepo": "jbhuang0604/awesome-computer-vision",
               "depth": 2,
               "children": [],
-              "stars": 1661,
+              "stars": 1660,
               "forks": 228,
               "language": "Markdown",
               "license": "MIT",
@@ -98199,7 +98199,7 @@
                 "xai",
                 "xml"
               ],
-              "updated": "2026-11-04T22:36:05Z",
+              "updated": "2026-11-19T21:42:23Z",
               "pushed": "2026-08-19T02:09:45Z",
               "awesome": true,
               "path": [
@@ -98221,7 +98221,7 @@
               "depth": 2,
               "children": [],
               "stars": 341,
-              "forks": 67,
+              "forks": 66,
               "language": null,
               "license": "MIT",
               "topics": [
@@ -98255,7 +98255,7 @@
               "sourceRepo": "jbhuang0604/awesome-computer-vision",
               "depth": 2,
               "children": [],
-              "stars": 4086,
+              "stars": 4089,
               "forks": 630,
               "language": null,
               "license": "CC0-1.0",
@@ -98281,7 +98281,7 @@
                 "transparency",
                 "xai"
               ],
-              "updated": "2026-11-11T23:24:05Z",
+              "updated": "2026-11-22T05:44:50Z",
               "pushed": "2026-06-03T15:17:31Z",
               "awesome": true,
               "path": [
@@ -98302,8 +98302,8 @@
               "sourceRepo": "jbhuang0604/awesome-computer-vision",
               "depth": 2,
               "children": [],
-              "stars": 21102,
-              "forks": 2618,
+              "stars": 21123,
+              "forks": 2621,
               "language": null,
               "license": "MIT",
               "topics": [
@@ -98327,7 +98327,7 @@
                 "production-ml",
                 "responsible-ai"
               ],
-              "updated": "2026-11-14T10:08:17Z",
+              "updated": "2026-11-22T07:59:52Z",
               "pushed": "2026-11-12T09:25:16Z",
               "awesome": true,
               "path": [
@@ -98485,7 +98485,7 @@
               "depth": 2,
               "children": [],
               "stars": 5104,
-              "forks": 813,
+              "forks": 814,
               "language": null,
               "license": "CC0-1.0",
               "topics": [
@@ -98496,7 +98496,7 @@
                 "github",
                 "papers"
               ],
-              "updated": "2026-11-14T19:29:49Z",
+              "updated": "2026-11-19T22:56:50Z",
               "pushed": "2026-06-08T10:40:14Z",
               "awesome": true,
               "path": [
@@ -98543,7 +98543,7 @@
               "sourceRepo": "jbhuang0604/awesome-computer-vision",
               "depth": 2,
               "children": [],
-              "stars": 3071,
+              "stars": 3072,
               "forks": 601,
               "language": null,
               "license": null,
@@ -98555,7 +98555,7 @@
                 "image-classification",
                 "papers"
               ],
-              "updated": "2026-11-11T13:35:19Z",
+              "updated": "2026-11-19T18:47:15Z",
               "pushed": "2022-04-20T15:52:51Z",
               "awesome": true,
               "path": [
@@ -98576,7 +98576,7 @@
               "sourceRepo": "jbhuang0604/awesome-computer-vision",
               "depth": 2,
               "children": [],
-              "stars": 29193,
+              "stars": 29218,
               "forks": 6340,
               "language": null,
               "license": null,
@@ -98591,7 +98591,7 @@
                 "neural-network",
                 "recurrent-networks"
               ],
-              "updated": "2026-11-15T05:50:14Z",
+              "updated": "2026-11-22T07:17:52Z",
               "pushed": "2025-05-26T12:28:00Z",
               "awesome": true,
               "path": [
@@ -98638,8 +98638,8 @@
               "sourceRepo": "jbhuang0604/awesome-computer-vision",
               "depth": 2,
               "children": [],
-              "stars": 2518,
-              "forks": 645,
+              "stars": 2517,
+              "forks": 646,
               "language": "HTML",
               "license": null,
               "topics": [
@@ -98654,7 +98654,7 @@
                 "tracking",
                 "tracking-by-detection"
               ],
-              "updated": "2026-11-09T14:45:07Z",
+              "updated": "2026-11-19T22:56:33Z",
               "pushed": "2026-03-09T08:39:53Z",
               "awesome": true,
               "path": [
@@ -98699,7 +98699,7 @@
                 "real-time-pose-estimation",
                 "video-pose-estimation"
               ],
-              "updated": "2026-11-11T09:32:25Z",
+              "updated": "2026-11-21T23:54:37Z",
               "pushed": "2020-08-07T18:44:25Z",
               "awesome": true,
               "path": [
@@ -98733,7 +98733,7 @@
                 "video-classification",
                 "video-dataset"
               ],
-              "updated": "2026-11-04T05:31:25Z",
+              "updated": "2026-11-19T20:30:32Z",
               "pushed": "2021-10-10T10:18:12Z",
               "awesome": true,
               "path": [
@@ -98754,7 +98754,7 @@
               "sourceRepo": "jbhuang0604/awesome-computer-vision",
               "depth": 2,
               "children": [],
-              "stars": 1161,
+              "stars": 1160,
               "forks": 104,
               "language": null,
               "license": null,
@@ -98765,7 +98765,7 @@
                 "vision-and-language",
                 "vl-ptms"
               ],
-              "updated": "2026-11-07T12:42:00Z",
+              "updated": "2026-11-19T21:45:06Z",
               "pushed": "2022-08-19T04:55:18Z",
               "awesome": true,
               "path": [
@@ -98786,14 +98786,14 @@
               "sourceRepo": "jbhuang0604/awesome-computer-vision",
               "depth": 2,
               "children": [],
-              "stars": 7309,
-              "forks": 1111,
+              "stars": 7317,
+              "forks": 1112,
               "language": null,
               "license": "NOASSERTION",
               "topics": [
                 "robotics"
               ],
-              "updated": "2026-11-15T05:39:53Z",
+              "updated": "2026-11-22T05:46:22Z",
               "pushed": "2024-09-22T20:24:10Z",
               "awesome": true,
               "path": [
@@ -98814,7 +98814,7 @@
               "sourceRepo": "jbhuang0604/awesome-computer-vision",
               "depth": 2,
               "children": [],
-              "stars": 3591,
+              "stars": 3590,
               "forks": 407,
               "language": null,
               "license": null,
@@ -98826,7 +98826,7 @@
                 "transformer-with-cv",
                 "visual-transformer"
               ],
-              "updated": "2026-11-07T08:53:56Z",
+              "updated": "2026-11-19T22:03:22Z",
               "pushed": "2025-01-07T01:59:49Z",
               "awesome": true,
               "path": [
@@ -98880,8 +98880,8 @@
               "sourceRepo": "jbhuang0604/awesome-computer-vision",
               "depth": 2,
               "children": [],
-              "stars": 2921,
-              "forks": 507,
+              "stars": 2924,
+              "forks": 505,
               "language": null,
               "license": null,
               "topics": [
@@ -98895,7 +98895,7 @@
                 "machine-learning",
                 "machinelearning"
               ],
-              "updated": "2026-11-12T18:08:19Z",
+              "updated": "2026-11-21T00:42:08Z",
               "pushed": "2022-09-20T09:33:40Z",
               "awesome": true,
               "path": [
@@ -98979,7 +98979,7 @@
               "sourceRepo": "jbhuang0604/awesome-computer-vision",
               "depth": 2,
               "children": [],
-              "stars": 2921,
+              "stars": 2922,
               "forks": 372,
               "language": null,
               "license": null,
@@ -98999,7 +98999,7 @@
                 "stereo-deblurring",
                 "video-deblurring"
               ],
-              "updated": "2026-11-14T01:10:26Z",
+              "updated": "2026-11-20T20:50:30Z",
               "pushed": "2025-06-29T07:34:16Z",
               "awesome": true,
               "path": [
@@ -99184,8 +99184,8 @@
               "sourceRepo": "jbhuang0604/awesome-computer-vision",
               "depth": 2,
               "children": [],
-              "stars": 1547,
-              "forks": 183,
+              "stars": 1546,
+              "forks": 184,
               "language": null,
               "license": null,
               "topics": [
@@ -99210,7 +99210,7 @@
                 "rpa",
                 "unstructured-data"
               ],
-              "updated": "2026-11-14T06:46:46Z",
+              "updated": "2026-11-19T22:11:00Z",
               "pushed": "2023-06-02T03:56:06Z",
               "awesome": true,
               "path": [
@@ -102119,12 +102119,12 @@
           "parentId": "root-computer-science-computer-vision"
         }
       ],
-      "stars": 23648,
+      "stars": 23664,
       "forks": 4435,
       "language": null,
       "license": null,
       "topics": [],
-      "updated": "2026-11-15T00:50:04Z",
+      "updated": "2026-11-22T08:35:50Z",
       "pushed": "2024-05-17T14:24:27Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -102478,12 +102478,12 @@
               "parentId": "root-computer-science-deep-learning-tensorflow"
             }
           ],
-          "stars": 17534,
-          "forks": 2955,
+          "stars": 17539,
+          "forks": 2952,
           "language": null,
           "license": "CC0-1.0",
           "topics": [],
-          "updated": "2026-11-14T20:28:11Z",
+          "updated": "2026-11-21T16:05:56Z",
           "pushed": "2026-02-08T17:13:47Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -105230,8 +105230,8 @@
               "parentId": "root-computer-science-deep-learning-tensorflow-lite"
             }
           ],
-          "stars": 1399,
-          "forks": 191,
+          "stars": 1397,
+          "forks": 190,
           "language": null,
           "license": "Apache-2.0",
           "topics": [
@@ -105256,7 +105256,7 @@
             "tflite",
             "tflite-models"
           ],
-          "updated": "2026-11-11T11:49:27Z",
+          "updated": "2026-11-19T21:41:07Z",
           "pushed": "2022-03-01T02:42:46Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -112347,8 +112347,8 @@
               "parentId": "root-computer-science-deep-learning-papers"
             }
           ],
-          "stars": 26207,
-          "forks": 4394,
+          "stars": 26210,
+          "forks": 4393,
           "language": "TeX",
           "license": null,
           "topics": [
@@ -112356,7 +112356,7 @@
             "deep-neural-networks",
             "machine-learning"
           ],
-          "updated": "2026-11-15T06:32:10Z",
+          "updated": "2026-11-21T20:22:39Z",
           "pushed": "2024-01-18T13:29:44Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -116554,7 +116554,7 @@
               "parentId": "root-computer-science-deep-learning-education"
             }
           ],
-          "stars": 1822,
+          "stars": 1821,
           "forks": 290,
           "language": null,
           "license": "CC0-1.0",
@@ -116567,7 +116567,7 @@
             "machine-learning",
             "tensorflow"
           ],
-          "updated": "2026-11-13T03:26:41Z",
+          "updated": "2026-11-19T20:14:23Z",
           "pushed": "2024-01-18T13:35:40Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -116849,7 +116849,7 @@
           "parentId": "root-computer-science-deep-learning"
         }
       ],
-      "stars": 29193,
+      "stars": 29218,
       "forks": 6340,
       "language": null,
       "license": null,
@@ -116864,7 +116864,7 @@
         "neural-network",
         "recurrent-networks"
       ],
-      "updated": "2026-11-15T05:50:14Z",
+      "updated": "2026-11-22T07:17:52Z",
       "pushed": "2025-05-26T12:28:00Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -117553,12 +117553,12 @@
           "parentId": "root-computer-science-deep-vision"
         }
       ],
-      "stars": 11194,
+      "stars": 11196,
       "forks": 2759,
       "language": null,
       "license": null,
       "topics": [],
-      "updated": "2026-11-14T10:13:57Z",
+      "updated": "2026-11-20T19:35:32Z",
       "pushed": "2023-08-15T10:52:15Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -119826,7 +119826,7 @@
       "language": null,
       "license": null,
       "topics": [],
-      "updated": "2026-11-08T20:38:56Z",
+      "updated": "2026-11-21T07:57:07Z",
       "pushed": "2024-04-22T09:00:07Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -121885,8 +121885,8 @@
       "sourceRepo": "sindresorhus/awesome",
       "depth": 1,
       "children": [],
-      "stars": 14897,
-      "forks": 1528,
+      "stars": 14916,
+      "forks": 1530,
       "language": "Rust",
       "license": "MIT",
       "topics": [
@@ -121900,8 +121900,8 @@
         "static-analyzers",
         "static-code-analysis"
       ],
-      "updated": "2026-11-15T08:45:39Z",
-      "pushed": "2026-11-12T23:04:46Z",
+      "updated": "2026-11-22T09:23:04Z",
+      "pushed": "2026-11-20T09:18:39Z",
       "awesome": false,
       "path": [
         "Static Analysis & Code Quality"
@@ -125373,12 +125373,12 @@
           "parentId": "root-computer-science-information-retrieval"
         }
       ],
-      "stars": 1209,
+      "stars": 1213,
       "forks": 145,
       "language": null,
       "license": "CC0-1.0",
       "topics": [],
-      "updated": "2026-11-05T12:06:28Z",
+      "updated": "2026-11-21T07:57:24Z",
       "pushed": "2023-04-20T07:55:24Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -129165,8 +129165,8 @@
           "parentId": "root-computer-science-quantum-computing"
         }
       ],
-      "stars": 3302,
-      "forks": 478,
+      "stars": 3306,
+      "forks": 479,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -129175,7 +129175,7 @@
         "quantum",
         "quantum-computing"
       ],
-      "updated": "2026-11-15T07:29:21Z",
+      "updated": "2026-11-20T14:21:54Z",
       "pushed": "2024-07-24T23:26:58Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -132537,6 +132537,55 @@
           "parentId": "root-computer-science-theoretical-computer-science"
         },
         {
+          "id": "root-computer-science-theoretical-computer-science-big-lists",
+          "title": "Big Lists",
+          "kind": "section",
+          "sourceRepo": "mostafatouny/awesome-theoretical-computer-science",
+          "depth": 1,
+          "url": "https://github.com/mostafatouny/awesome-theoretical-computer-science#big-lists",
+          "children": [
+            {
+              "id": "root-computer-science-theoretical-computer-science-big-lists-error-correction-zoo",
+              "title": "Error Correction Zoo",
+              "kind": "link",
+              "repo": "",
+              "url": "https://errorcorrectionzoo.org/",
+              "description": "Catalog of classical and quantum error-correcting codes, organized by their relations, with references.",
+              "external": true,
+              "sourceRepo": "mostafatouny/awesome-theoretical-computer-science",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Theoretical Computer Science",
+                "Big Lists",
+                "Error Correction Zoo"
+              ],
+              "parentId": "root-computer-science-theoretical-computer-science-big-lists"
+            }
+          ],
+          "stars": 0,
+          "forks": 0,
+          "language": null,
+          "license": null,
+          "topics": [],
+          "updated": null,
+          "pushed": null,
+          "awesome": false,
+          "path": [
+            "Theoretical Computer Science",
+            "Big Lists"
+          ],
+          "parentId": "root-computer-science-theoretical-computer-science"
+        },
+        {
           "id": "root-computer-science-theoretical-computer-science-other",
           "title": "Other",
           "kind": "section",
@@ -135513,8 +135562,8 @@
           "parentId": "root-computer-science-theoretical-computer-science"
         }
       ],
-      "stars": 1242,
-      "forks": 74,
+      "stars": 1245,
+      "forks": 75,
       "language": "Python",
       "license": "CC0-1.0",
       "topics": [
@@ -135527,8 +135576,8 @@
         "theoretical-computer-science",
         "theory-of-computation"
       ],
-      "updated": "2026-11-15T02:05:40Z",
-      "pushed": "2026-10-23T08:43:48Z",
+      "updated": "2026-11-21T00:34:35Z",
+      "pushed": "2026-11-16T15:27:43Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -136030,7 +136079,7 @@
               "language": null,
               "license": null,
               "topics": [],
-              "updated": "2026-10-30T23:18:16Z",
+              "updated": "2026-11-19T20:01:18Z",
               "pushed": "2026-01-24T00:32:10Z",
               "awesome": true,
               "path": [
@@ -136051,13 +136100,13 @@
               "sourceRepo": "jyguyomarch/awesome-conversational-ai",
               "depth": 2,
               "children": [],
-              "stars": 74832,
-              "forks": 15705,
+              "stars": 74877,
+              "forks": 15697,
               "language": "Python",
               "license": "NOASSERTION",
               "topics": [],
-              "updated": "2026-11-15T07:18:54Z",
-              "pushed": "2026-11-12T19:27:12Z",
+              "updated": "2026-11-22T04:18:52Z",
+              "pushed": "2026-11-21T15:46:05Z",
               "awesome": true,
               "path": [
                 "Conversational AI",
@@ -136077,7 +136126,7 @@
               "sourceRepo": "jyguyomarch/awesome-conversational-ai",
               "depth": 2,
               "children": [],
-              "stars": 483,
+              "stars": 484,
               "forks": 58,
               "language": null,
               "license": "CC0-1.0",
@@ -136088,7 +136137,7 @@
                 "natural-language-understanding",
                 "nlg"
               ],
-              "updated": "2026-10-23T01:19:29Z",
+              "updated": "2026-11-16T15:19:33Z",
               "pushed": "2026-09-22T07:34:37Z",
               "awesome": true,
               "path": [
@@ -136109,7 +136158,7 @@
               "sourceRepo": "jyguyomarch/awesome-conversational-ai",
               "depth": 2,
               "children": [],
-              "stars": 19159,
+              "stars": 19179,
               "forks": 2884,
               "language": null,
               "license": "CC0-1.0",
@@ -136123,8 +136172,8 @@
                 "nlp",
                 "text-mining"
               ],
-              "updated": "2026-11-14T20:41:42Z",
-              "pushed": "2026-10-12T22:26:23Z",
+              "updated": "2026-11-22T05:23:59Z",
+              "pushed": "2026-11-20T23:32:14Z",
               "awesome": true,
               "path": [
                 "Conversational AI",
@@ -136144,7 +136193,7 @@
               "sourceRepo": "jyguyomarch/awesome-conversational-ai",
               "depth": 2,
               "children": [],
-              "stars": 1077,
+              "stars": 1076,
               "forks": 72,
               "language": "Ruby",
               "license": "CC0-1.0",
@@ -136162,7 +136211,7 @@
                 "rubynlp",
                 "sentiment-analysis"
               ],
-              "updated": "2026-10-26T12:00:39Z",
+              "updated": "2026-11-19T19:55:37Z",
               "pushed": "2023-06-27T09:38:04Z",
               "awesome": true,
               "path": [
@@ -136419,8 +136468,8 @@
           "parentId": "root-computer-science-conversational-ai"
         }
       ],
-      "stars": 325,
-      "forks": 26,
+      "stars": 326,
+      "forks": 25,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -136433,7 +136482,7 @@
         "list",
         "nlu"
       ],
-      "updated": "2026-11-15T04:53:50Z",
+      "updated": "2026-11-16T13:59:51Z",
       "pushed": "2022-01-23T18:14:08Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -145038,6 +145087,33 @@
                     "TTS WebUI"
                   ],
                   "parentId": "root-computer-science-generative-ai-audio-text-to-speech"
+                },
+                {
+                  "id": "root-computer-science-generative-ai-audio-text-to-speech-voicestudio",
+                  "title": "VoiceStudio",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://voicestudio.sh/",
+                  "description": "A local AI voice studio for speech generation, voice cloning, voice design, dubbing, and transcription. #opensource",
+                  "external": true,
+                  "sourceRepo": "steven2358/awesome-generative-ai",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Generative AI",
+                    "Audio",
+                    "Text-to-speech",
+                    "VoiceStudio"
+                  ],
+                  "parentId": "root-computer-science-generative-ai-audio-text-to-speech"
                 }
               ],
               "stars": 0,
@@ -145249,6 +145325,33 @@
                     "Audio",
                     "Speech-to-text",
                     "Parakeet"
+                  ],
+                  "parentId": "root-computer-science-generative-ai-audio-speech-to-text"
+                },
+                {
+                  "id": "root-computer-science-generative-ai-audio-speech-to-text-handy",
+                  "title": "Handy",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://handy.computer/",
+                  "description": "A desktop application for offline speech transcription into text fields on Windows, macOS, and Linux. #opensource",
+                  "external": true,
+                  "sourceRepo": "steven2358/awesome-generative-ai",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Generative AI",
+                    "Audio",
+                    "Speech-to-text",
+                    "Handy"
                   ],
                   "parentId": "root-computer-science-generative-ai-audio-speech-to-text"
                 }
@@ -146447,7 +146550,7 @@
               "depth": 2,
               "children": [],
               "stars": 3575,
-              "forks": 980,
+              "forks": 992,
               "language": null,
               "license": "CC0-1.0",
               "topics": [
@@ -146470,7 +146573,7 @@
                 "text-to-image",
                 "txt2img"
               ],
-              "updated": "2026-11-15T05:50:29Z",
+              "updated": "2026-11-19T22:17:01Z",
               "pushed": "2025-12-18T07:31:25Z",
               "awesome": true,
               "path": [
@@ -146622,7 +146725,7 @@
               "depth": 2,
               "children": [],
               "stars": 7,
-              "forks": 12,
+              "forks": 14,
               "language": null,
               "license": "CC0-1.0",
               "topics": [],
@@ -146647,7 +146750,7 @@
               "sourceRepo": "steven2358/awesome-generative-ai",
               "depth": 2,
               "children": [],
-              "stars": 355,
+              "stars": 356,
               "forks": 26,
               "language": "Python",
               "license": "MIT",
@@ -146672,8 +146775,8 @@
                 "vc",
                 "venture-capital"
               ],
-              "updated": "2026-11-14T05:19:22Z",
-              "pushed": "2026-11-13T18:31:22Z",
+              "updated": "2026-11-19T14:02:07Z",
+              "pushed": "2026-11-16T18:34:54Z",
               "awesome": true,
               "path": [
                 "Generative AI",
@@ -146693,8 +146796,8 @@
               "sourceRepo": "steven2358/awesome-generative-ai",
               "depth": 2,
               "children": [],
-              "stars": 295,
-              "forks": 87,
+              "stars": 297,
+              "forks": 88,
               "language": "Python",
               "license": "CC0-1.0",
               "topics": [
@@ -146719,7 +146822,7 @@
                 "retrieval-augmented-generation",
                 "vector-database"
               ],
-              "updated": "2026-11-14T16:14:26Z",
+              "updated": "2026-11-19T18:24:55Z",
               "pushed": "2026-11-14T11:51:04Z",
               "awesome": true,
               "path": [
@@ -146748,8 +146851,8 @@
                   "sourceRepo": "steven2358/awesome-generative-ai",
                   "depth": 3,
                   "children": [],
-                  "stars": 8208,
-                  "forks": 574,
+                  "stars": 8205,
+                  "forks": 576,
                   "language": null,
                   "license": null,
                   "topics": [
@@ -146758,7 +146861,7 @@
                     "gpt3",
                     "openai"
                   ],
-                  "updated": "2026-11-14T10:20:53Z",
+                  "updated": "2026-11-21T18:06:33Z",
                   "pushed": "2025-10-15T20:35:53Z",
                   "awesome": true,
                   "path": [
@@ -146780,8 +146883,8 @@
                   "sourceRepo": "steven2358/awesome-generative-ai",
                   "depth": 3,
                   "children": [],
-                  "stars": 177449,
-                  "forks": 22619,
+                  "stars": 178228,
+                  "forks": 22731,
                   "language": "MDX",
                   "license": "NOASSERTION",
                   "topics": [
@@ -146804,8 +146907,8 @@
                     "prompts-chat",
                     "typescript"
                   ],
-                  "updated": "2026-11-15T08:48:10Z",
-                  "pushed": "2026-11-15T07:04:27Z",
+                  "updated": "2026-11-22T09:21:17Z",
+                  "pushed": "2026-11-22T03:13:47Z",
                   "awesome": true,
                   "path": [
                     "Generative AI",
@@ -146880,8 +146983,8 @@
                   "sourceRepo": "steven2358/awesome-generative-ai",
                   "depth": 3,
                   "children": [],
-                  "stars": 6498,
-                  "forks": 490,
+                  "stars": 6505,
+                  "forks": 496,
                   "language": null,
                   "license": "CC0-1.0",
                   "topics": [
@@ -146895,8 +146998,8 @@
                     "gpt-4",
                     "openai"
                   ],
-                  "updated": "2026-11-15T06:51:28Z",
-                  "pushed": "2026-02-15T18:05:30Z",
+                  "updated": "2026-11-22T05:34:59Z",
+                  "pushed": "2026-11-15T18:41:25Z",
                   "awesome": true,
                   "path": [
                     "Generative AI",
@@ -146938,8 +147041,8 @@
           "parentId": "root-computer-science-generative-ai"
         }
       ],
-      "stars": 12833,
-      "forks": 2779,
+      "stars": 12853,
+      "forks": 2855,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -146952,8 +147055,8 @@
         "large-language-models",
         "llm"
       ],
-      "updated": "2026-11-15T07:04:47Z",
-      "pushed": "2026-10-30T17:31:48Z",
+      "updated": "2026-11-22T05:27:14Z",
+      "pushed": "2026-11-20T12:16:34Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
