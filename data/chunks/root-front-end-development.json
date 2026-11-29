@@ -7843,7 +7843,7 @@
               "language": null,
               "license": null,
               "topics": [],
-              "updated": "2026-11-03T10:39:29Z",
+              "updated": "2026-11-26T17:38:20Z",
               "pushed": "2021-07-23T08:15:07Z",
               "awesome": true,
               "path": [
@@ -7895,8 +7895,8 @@
           "parentId": "root-front-end-development-web-performance-optimization"
         }
       ],
-      "stars": 9198,
-      "forks": 625,
+      "stars": 9205,
+      "forks": 632,
       "language": null,
       "license": "MIT",
       "topics": [
@@ -7907,7 +7907,7 @@
         "webperf-metrics",
         "webperformance"
       ],
-      "updated": "2026-11-22T08:07:07Z",
+      "updated": "2026-11-27T13:06:48Z",
       "pushed": "2026-10-16T03:50:58Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -9578,8 +9578,8 @@
               "parentId": "root-front-end-development-css-frameworks"
             }
           ],
-          "stars": 9601,
-          "forks": 498,
+          "stars": 9605,
+          "forks": 499,
           "language": "CSS",
           "license": null,
           "topics": [
@@ -9592,7 +9592,7 @@
             "list",
             "scss"
           ],
-          "updated": "2026-11-22T05:30:57Z",
+          "updated": "2026-11-29T07:45:17Z",
           "pushed": "2026-11-07T21:20:23Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -10517,7 +10517,34 @@
           "sourceRepo": "awesome-css-group/awesome-css",
           "depth": 1,
           "url": "https://github.com/awesome-css-group/awesome-css#miscellaneous",
-          "children": [],
+          "children": [
+            {
+              "id": "root-front-end-development-css-miscellaneous-cssnippets",
+              "title": "CSSnippets",
+              "kind": "link",
+              "repo": "",
+              "url": "https://cssnippets.shefali.dev/",
+              "description": "A collection of HTML, React, CSS and Tailwind CSS code snippets for buttons, box-shadows, cards, checkboxes, dropdowns and many more.",
+              "external": true,
+              "sourceRepo": "awesome-css-group/awesome-css",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "CSS",
+                "Miscellaneous",
+                "CSSnippets"
+              ],
+              "parentId": "root-front-end-development-css-miscellaneous"
+            }
+          ],
           "stars": 0,
           "forks": 0,
           "language": null,
@@ -10757,8 +10784,8 @@
           "parentId": "root-front-end-development-css"
         }
       ],
-      "stars": 5669,
-      "forks": 460,
+      "stars": 5673,
+      "forks": 464,
       "language": null,
       "license": "CC-BY-SA-4.0",
       "topics": [
@@ -10767,8 +10794,8 @@
         "css",
         "list"
       ],
-      "updated": "2026-11-22T05:37:22Z",
-      "pushed": "2024-10-30T07:00:24Z",
+      "updated": "2026-11-29T09:12:24Z",
+      "pushed": "2026-11-24T10:00:50Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -14761,7 +14788,7 @@
             }
           ],
           "stars": 1228,
-          "forks": 88,
+          "forks": 87,
           "language": null,
           "license": "CC0-1.0",
           "topics": [
@@ -17070,8 +17097,8 @@
                   "sourceRepo": "enaqx/awesome-react",
                   "depth": 4,
                   "children": [],
-                  "stars": 48946,
-                  "forks": 3882,
+                  "stars": 48990,
+                  "forks": 3887,
                   "language": null,
                   "license": "CC0-1.0",
                   "topics": [
@@ -17081,7 +17108,7 @@
                     "react-component",
                     "react-components"
                   ],
-                  "updated": "2026-11-22T09:13:35Z",
+                  "updated": "2026-11-29T09:08:34Z",
                   "pushed": "2026-01-26T16:36:45Z",
                   "awesome": true,
                   "path": [
@@ -19454,8 +19481,8 @@
           "parentId": "root-front-end-development-react"
         }
       ],
-      "stars": 75371,
-      "forks": 7682,
+      "stars": 75437,
+      "forks": 7691,
       "language": null,
       "license": null,
       "topics": [
@@ -19470,7 +19497,7 @@
         "tutorial",
         "typescript"
       ],
-      "updated": "2026-11-22T09:11:13Z",
+      "updated": "2026-11-29T09:07:27Z",
       "pushed": "2026-09-04T01:13:20Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -25303,8 +25330,8 @@
                   "sourceRepo": "web-padawan/awesome-web-components",
                   "depth": 3,
                   "children": [],
-                  "stars": 1410,
-                  "forks": 221,
+                  "stars": 1415,
+                  "forks": 224,
                   "language": "TypeScript",
                   "license": "MIT",
                   "topics": [
@@ -25312,8 +25339,8 @@
                     "opensource",
                     "webcomponents"
                   ],
-                  "updated": "2026-11-21T21:21:08Z",
-                  "pushed": "2026-11-20T20:10:07Z",
+                  "updated": "2026-11-29T00:34:53Z",
+                  "pushed": "2026-11-24T22:08:10Z",
                   "awesome": true,
                   "path": [
                     "Web Components",
@@ -34793,7 +34820,7 @@
         }
       ],
       "stars": 3636,
-      "forks": 224,
+      "forks": 229,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -34804,7 +34831,7 @@
         "web-components",
         "webcomponents"
       ],
-      "updated": "2026-11-22T05:50:01Z",
+      "updated": "2026-11-29T01:31:48Z",
       "pushed": "2026-10-15T08:40:49Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -37905,7 +37932,7 @@
         }
       ],
       "stars": 10101,
-      "forks": 1443,
+      "forks": 1450,
       "language": "HTML",
       "license": "CC0-1.0",
       "topics": [
@@ -37919,8 +37946,8 @@
         "awesome",
         "awesome-list"
       ],
-      "updated": "2026-11-22T05:30:03Z",
-      "pushed": "2026-11-22T03:37:34Z",
+      "updated": "2026-11-28T05:39:19Z",
+      "pushed": "2026-11-28T16:24:27Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -42686,7 +42713,7 @@
           "parentId": "root-front-end-development-html5"
         }
       ],
-      "stars": 2828,
+      "stars": 2832,
       "forks": 260,
       "language": null,
       "license": "MIT",
@@ -42695,7 +42722,7 @@
         "awesome-list",
         "list"
       ],
-      "updated": "2026-11-18T03:26:33Z",
+      "updated": "2026-11-28T06:41:31Z",
       "pushed": "2023-09-26T08:12:13Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -42761,14 +42788,14 @@
         }
       ],
       "stars": 4665,
-      "forks": 453,
+      "forks": 458,
       "language": "Shell",
       "license": null,
       "topics": [
         "awesome-list",
         "svg"
       ],
-      "updated": "2026-11-18T15:39:23Z",
+      "updated": "2026-11-26T01:56:42Z",
       "pushed": "2026-07-16T16:17:42Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -44977,8 +45004,8 @@
           "parentId": "root-front-end-development-canvas"
         }
       ],
-      "stars": 1875,
-      "forks": 197,
+      "stars": 1879,
+      "forks": 199,
       "language": "Markdown",
       "license": "MIT",
       "topics": [
@@ -44992,7 +45019,7 @@
         "javascript",
         "particles"
       ],
-      "updated": "2026-11-20T08:27:50Z",
+      "updated": "2026-11-28T02:18:29Z",
       "pushed": "2026-06-14T09:29:51Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -46324,7 +46351,7 @@
         }
       ],
       "stars": 99,
-      "forks": 16,
+      "forks": 15,
       "language": null,
       "license": null,
       "topics": [
@@ -73160,7 +73187,7 @@
         }
       ],
       "stars": 208,
-      "forks": 18,
+      "forks": 17,
       "language": null,
       "license": "NOASSERTION",
       "topics": [
@@ -73214,8 +73241,8 @@
           "parentId": "root-front-end-development-android-ui"
         }
       ],
-      "stars": 58612,
-      "forks": 10240,
+      "stars": 58723,
+      "forks": 10235,
       "language": null,
       "license": "MIT",
       "topics": [
@@ -73223,7 +73250,7 @@
         "awesome",
         "ui"
       ],
-      "updated": "2026-11-22T09:22:07Z",
+      "updated": "2026-11-29T09:24:01Z",
       "pushed": "2026-06-05T05:39:52Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -73248,7 +73275,7 @@
       "language": null,
       "license": null,
       "topics": [],
-      "updated": "2026-11-20T10:45:02Z",
+      "updated": "2026-11-26T19:19:05Z",
       "pushed": "2018-03-08T08:57:40Z",
       "awesome": true,
       "readmeStatus": "empty",
@@ -78965,7 +78992,7 @@
         }
       ],
       "stars": 1407,
-      "forks": 150,
+      "forks": 149,
       "language": null,
       "license": "MIT",
       "topics": [],
@@ -79574,8 +79601,8 @@
           "parentId": "root-front-end-development-web-accessibility"
         }
       ],
-      "stars": 2006,
-      "forks": 315,
+      "stars": 2008,
+      "forks": 337,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -79587,8 +79614,8 @@
         "wai-aria",
         "wcag"
       ],
-      "updated": "2026-11-19T20:38:10Z",
-      "pushed": "2026-08-03T22:10:04Z",
+      "updated": "2026-11-29T04:00:52Z",
+      "pushed": "2026-11-23T14:34:27Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -83086,8 +83113,8 @@
           "parentId": "root-front-end-development-d3"
         }
       ],
-      "stars": 5323,
-      "forks": 311,
+      "stars": 5324,
+      "forks": 310,
       "language": null,
       "license": "NOASSERTION",
       "topics": [
@@ -83097,7 +83124,7 @@
         "javascript",
         "maps"
       ],
-      "updated": "2026-11-21T01:31:59Z",
+      "updated": "2026-11-22T20:06:39Z",
       "pushed": "2023-01-13T16:10:34Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -87195,8 +87222,8 @@
           "parentId": "root-front-end-development-emails"
         }
       ],
-      "stars": 2777,
-      "forks": 279,
+      "stars": 2778,
+      "forks": 281,
       "language": null,
       "license": null,
       "topics": [
@@ -87211,7 +87238,7 @@
         "jdion",
         "responsive-email"
       ],
-      "updated": "2026-11-20T20:27:19Z",
+      "updated": "2026-11-22T17:11:27Z",
       "pushed": "2024-10-03T21:09:35Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -87882,7 +87909,7 @@
         "javascript",
         "jquery"
       ],
-      "updated": "2026-11-19T19:23:03Z",
+      "updated": "2026-11-28T23:38:43Z",
       "pushed": "2026-01-01T15:37:15Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -91373,8 +91400,8 @@
           "parentId": "root-front-end-development-web-audio"
         }
       ],
-      "stars": 1407,
-      "forks": 196,
+      "stars": 1408,
+      "forks": 210,
       "language": null,
       "license": null,
       "topics": [
@@ -91385,7 +91412,7 @@
         "midi",
         "webaudio"
       ],
-      "updated": "2026-11-20T06:40:07Z",
+      "updated": "2026-11-26T21:07:12Z",
       "pushed": "2026-10-26T08:37:45Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -91405,8 +91432,8 @@
       "sourceRepo": "sindresorhus/awesome",
       "depth": 1,
       "children": [],
-      "stars": 3328,
-      "forks": 196,
+      "stars": 3329,
+      "forks": 197,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -91418,7 +91445,7 @@
         "service-worker",
         "serviceworkers"
       ],
-      "updated": "2026-11-21T20:10:42Z",
+      "updated": "2026-11-26T12:37:57Z",
       "pushed": "2022-11-23T17:08:40Z",
       "awesome": false,
       "path": [
@@ -95947,8 +95974,8 @@
           "parentId": "root-front-end-development-static-website-services"
         }
       ],
-      "stars": 1996,
-      "forks": 193,
+      "stars": 1997,
+      "forks": 194,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -95956,7 +95983,7 @@
         "awesome-list",
         "list"
       ],
-      "updated": "2026-11-21T12:47:35Z",
+      "updated": "2026-11-26T00:37:57Z",
       "pushed": "2026-04-20T16:35:39Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -96772,7 +96799,7 @@
         }
       ],
       "stars": 821,
-      "forks": 71,
+      "forks": 70,
       "language": null,
       "license": null,
       "topics": [],
@@ -96886,7 +96913,7 @@
         }
       ],
       "stars": 302,
-      "forks": 21,
+      "forks": 19,
       "language": null,
       "license": null,
       "topics": [],
@@ -100906,8 +100933,8 @@
                   "sourceRepo": "vuejs/awesome-vue",
                   "depth": 3,
                   "children": [],
-                  "stars": 17300,
-                  "forks": 1345,
+                  "stars": 17299,
+                  "forks": 1348,
                   "language": "JavaScript",
                   "license": "MIT",
                   "topics": [
@@ -100916,7 +100943,7 @@
                     "vite",
                     "vitejs"
                   ],
-                  "updated": "2026-11-22T05:21:35Z",
+                  "updated": "2026-11-29T09:20:49Z",
                   "pushed": "2026-02-04T13:10:54Z",
                   "awesome": true,
                   "path": [
@@ -134292,12 +134319,12 @@
           "parentId": "root-front-end-development-vue-js"
         }
       ],
-      "stars": 73466,
-      "forks": 9484,
+      "stars": 73455,
+      "forks": 9490,
       "language": null,
       "license": "MIT",
       "topics": [],
-      "updated": "2026-11-22T04:47:01Z",
+      "updated": "2026-11-29T09:22:35Z",
       "pushed": "2026-11-03T16:02:10Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -137564,7 +137591,7 @@
         }
       ],
       "stars": 309,
-      "forks": 37,
+      "forks": 36,
       "language": null,
       "license": null,
       "topics": [
@@ -137830,7 +137857,7 @@
         "javascript",
         "open-source"
       ],
-      "updated": "2026-11-19T19:53:46Z",
+      "updated": "2026-11-28T07:28:06Z",
       "pushed": "2024-02-18T16:12:11Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -138357,7 +138384,7 @@
               "depth": 2,
               "children": [],
               "stars": 641,
-              "forks": 68,
+              "forks": 69,
               "language": "HTML",
               "license": "CC0-1.0",
               "topics": [
@@ -151089,15 +151116,15 @@
           "parentId": "root-front-end-development-chrome-devtools"
         }
       ],
-      "stars": 7237,
-      "forks": 457,
+      "stars": 7243,
+      "forks": 456,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
         "awesome",
         "awesome-list"
       ],
-      "updated": "2026-11-22T05:33:27Z",
+      "updated": "2026-11-28T13:25:27Z",
       "pushed": "2026-10-06T23:24:39Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -167823,7 +167850,7 @@
       "language": null,
       "license": "NOASSERTION",
       "topics": [],
-      "updated": "2026-11-20T07:48:46Z",
+      "updated": "2026-11-23T19:15:08Z",
       "pushed": "2025-07-29T08:15:52Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -173390,7 +173417,7 @@
         }
       ],
       "stars": 1548,
-      "forks": 128,
+      "forks": 133,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -173407,7 +173434,7 @@
         "webgl-tutorials"
       ],
       "updated": "2026-11-19T20:17:11Z",
-      "pushed": "2026-11-15T03:04:53Z",
+      "pushed": "2026-11-28T22:00:47Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -175839,6 +175866,58 @@
                 "Revo UI"
               ],
               "parentId": "root-front-end-development-preact-components"
+            },
+            {
+              "id": "root-front-end-development-preact-components-qrdx",
+              "title": "QRdx",
+              "kind": "repo",
+              "repo": "qrdxinc/qrdx",
+              "url": "https://github.com/qrdxinc/qrdx",
+              "description": "Styled QR code components for Preact (qrdx/preact) with dot and eye patterns, gradients, logos and frames, drawn as SVG without preact/compat.",
+              "external": false,
+              "sourceRepo": "preactjs/awesome-preact",
+              "depth": 3,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Preact",
+                "Components",
+                "QRdx"
+              ],
+              "parentId": "root-front-end-development-preact-components"
+            },
+            {
+              "id": "root-front-end-development-preact-components-clio-css-preact",
+              "title": "Clio.css Preact",
+              "kind": "repo",
+              "repo": "surfine/clio.css",
+              "url": "https://github.com/surfine/clio.css",
+              "description": "Preact components for clio.css, which draws Classic Mac OS and NeXTSTEP windows, menus and controls.",
+              "external": false,
+              "sourceRepo": "preactjs/awesome-preact",
+              "depth": 3,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Preact",
+                "Components",
+                "Clio.css Preact"
+              ],
+              "parentId": "root-front-end-development-preact-components"
             }
           ],
           "stars": 0,
@@ -177725,6 +177804,84 @@
                 "Couscous"
               ],
               "parentId": "root-front-end-development-preact-example-apps"
+            },
+            {
+              "id": "root-front-end-development-preact-example-apps-ligungi",
+              "title": "ligungi",
+              "kind": "link",
+              "repo": "",
+              "url": "https://ligungi.org",
+              "description": "Play Gungi, the HUNTER×HUNTER strategy board game, online: real-time games over WebSockets, a bot in a Web Worker and a framework-free board, with prerendered public pages (GitHub Project).",
+              "external": true,
+              "sourceRepo": "preactjs/awesome-preact",
+              "depth": 3,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Preact",
+                "Example Apps",
+                "ligungi"
+              ],
+              "parentId": "root-front-end-development-preact-example-apps"
+            },
+            {
+              "id": "root-front-end-development-preact-example-apps-ellaz",
+              "title": "Ellaz",
+              "kind": "link",
+              "repo": "",
+              "url": "https://ellaz.fun/",
+              "description": "Free browser games for kids and grown-ups, an offline-capable PWA built on Preact (via preact/compat) and Phaser. (GitHub project).",
+              "external": true,
+              "sourceRepo": "preactjs/awesome-preact",
+              "depth": 3,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Preact",
+                "Example Apps",
+                "Ellaz"
+              ],
+              "parentId": "root-front-end-development-preact-example-apps"
+            },
+            {
+              "id": "root-front-end-development-preact-example-apps-wiro-ai-browser-extension",
+              "title": "Wiro AI Browser Extension",
+              "kind": "link",
+              "repo": "",
+              "url": "https://wiro.ai/browser-extension",
+              "description": "Runs AI models on images, video, audio and text from the right-click menu; its side panel is a Preact app shared by the Chromium, Firefox and Safari builds (GitHub Project).",
+              "external": true,
+              "sourceRepo": "preactjs/awesome-preact",
+              "depth": 3,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Preact",
+                "Example Apps",
+                "Wiro AI Browser Extension"
+              ],
+              "parentId": "root-front-end-development-preact-example-apps"
             }
           ],
           "stars": 0,
@@ -177891,8 +178048,8 @@
           "parentId": "root-front-end-development-preact"
         }
       ],
-      "stars": 1012,
-      "forks": 93,
+      "stars": 1011,
+      "forks": 96,
       "language": null,
       "license": null,
       "topics": [
@@ -177902,8 +178059,8 @@
         "preact",
         "resources"
       ],
-      "updated": "2026-11-19T06:35:01Z",
-      "pushed": "2026-11-07T11:50:43Z",
+      "updated": "2026-11-23T04:47:06Z",
+      "pushed": "2026-11-26T23:00:40Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -184077,7 +184234,7 @@
         }
       ],
       "stars": 11107,
-      "forks": 1325,
+      "forks": 1341,
       "language": null,
       "license": null,
       "topics": [
@@ -184092,7 +184249,7 @@
         "tutorials",
         "universal"
       ],
-      "updated": "2026-11-21T23:13:12Z",
+      "updated": "2026-11-28T15:50:46Z",
       "pushed": "2026-11-02T17:22:34Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -186912,8 +187069,8 @@
               "sourceRepo": "web-padawan/awesome-lit",
               "depth": 2,
               "children": [],
-              "stars": 1410,
-              "forks": 221,
+              "stars": 1415,
+              "forks": 224,
               "language": "TypeScript",
               "license": "MIT",
               "topics": [
@@ -186921,8 +187078,8 @@
                 "opensource",
                 "webcomponents"
               ],
-              "updated": "2026-11-21T21:21:08Z",
-              "pushed": "2026-11-20T20:10:07Z",
+              "updated": "2026-11-29T00:34:53Z",
+              "pushed": "2026-11-24T22:08:10Z",
               "awesome": true,
               "path": [
                 "lit",
@@ -189818,7 +189975,7 @@
         }
       ],
       "stars": 1740,
-      "forks": 109,
+      "forks": 111,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -195021,8 +195178,8 @@
           "parentId": "root-front-end-development-jamstack"
         }
       ],
-      "stars": 1374,
-      "forks": 218,
+      "stars": 1375,
+      "forks": 221,
       "language": null,
       "license": null,
       "topics": [
@@ -195033,7 +195190,7 @@
         "static-site",
         "static-site-generator"
       ],
-      "updated": "2026-11-19T20:56:54Z",
+      "updated": "2026-11-23T03:15:13Z",
       "pushed": "2026-08-17T09:12:20Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -198360,8 +198517,8 @@
               "sourceRepo": "myshov/awesome-mobile-web-development",
               "depth": 2,
               "children": [],
-              "stars": 3328,
-              "forks": 196,
+              "stars": 3329,
+              "forks": 197,
               "language": null,
               "license": "CC0-1.0",
               "topics": [
@@ -198373,7 +198530,7 @@
                 "service-worker",
                 "serviceworkers"
               ],
-              "updated": "2026-11-21T20:10:42Z",
+              "updated": "2026-11-26T12:37:57Z",
               "pushed": "2022-11-23T17:08:40Z",
               "awesome": true,
               "path": [
@@ -200550,6 +200707,32 @@
           "url": "https://github.com/lauthieb/awesome-storybook#community-resources",
           "children": [
             {
+              "id": "root-front-end-development-storybook-community-resources-buddy-visual-tests",
+              "title": "Buddy Visual Tests",
+              "kind": "link",
+              "repo": "",
+              "url": "https://buddy.works/docs/tests/visual-tests/storybook",
+              "description": "Visual regression testing for Storybook in the Buddy.Works cloud. Upload the built Storybook to compare every story with approved baselines across browsers and devices, and get a hosted Storybook for each tested version.",
+              "external": true,
+              "sourceRepo": "lauthieb/awesome-storybook",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Storybook",
+                "Community resources",
+                "Buddy Visual Tests"
+              ],
+              "parentId": "root-front-end-development-storybook-community-resources"
+            },
+            {
               "id": "root-front-end-development-storybook-community-resources-dev-to-storybook",
               "title": "DEV.to #storybook",
               "kind": "link",
@@ -201516,7 +201699,7 @@
         }
       ],
       "stars": 426,
-      "forks": 31,
+      "forks": 32,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -201525,7 +201708,7 @@
         "storybook"
       ],
       "updated": "2026-11-16T13:02:03Z",
-      "pushed": "2026-10-20T19:42:30Z",
+      "pushed": "2026-11-26T08:37:15Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -202741,7 +202924,7 @@
           "parentId": "root-front-end-development-blazor"
         }
       ],
-      "stars": 9395,
+      "stars": 9399,
       "forks": 1014,
       "language": null,
       "license": "CC0-1.0",
@@ -202767,8 +202950,8 @@
         "razor-components",
         "webassembly"
       ],
-      "updated": "2026-11-22T05:31:14Z",
-      "pushed": "2026-11-16T14:27:30Z",
+      "updated": "2026-11-28T21:49:38Z",
+      "pushed": "2026-11-23T10:07:17Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -206038,7 +206221,7 @@
           "parentId": "root-front-end-development-pagespeed-metrics"
         }
       ],
-      "stars": 696,
+      "stars": 695,
       "forks": 28,
       "language": null,
       "license": "NOASSERTION",
@@ -206051,7 +206234,7 @@
         "performance",
         "web-performance"
       ],
-      "updated": "2026-11-11T13:26:41Z",
+      "updated": "2026-11-26T08:14:53Z",
       "pushed": "2024-02-17T15:29:57Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -208085,8 +208268,8 @@
           "parentId": "root-front-end-development-tailwind-css"
         }
       ],
-      "stars": 15236,
-      "forks": 1031,
+      "stars": 15238,
+      "forks": 1032,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -208100,7 +208283,7 @@
         "tailwindcss",
         "websites"
       ],
-      "updated": "2026-11-22T05:25:34Z",
+      "updated": "2026-11-29T09:13:08Z",
       "pushed": "2026-10-27T06:37:59Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -214630,7 +214813,7 @@
           "parentId": "root-front-end-development-web-animation"
         }
       ],
-      "stars": 1608,
+      "stars": 1612,
       "forks": 93,
       "language": "JavaScript",
       "license": "CC0-1.0",
@@ -214643,7 +214826,7 @@
         "transitions",
         "web-animation"
       ],
-      "updated": "2026-11-21T10:08:22Z",
+      "updated": "2026-11-28T15:44:16Z",
       "pushed": "2026-09-20T16:58:09Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -220227,8 +220410,8 @@
               "sourceRepo": "jetli/awesome-yew",
               "depth": 2,
               "children": [],
-              "stars": 9683,
-              "forks": 638,
+              "stars": 9695,
+              "forks": 647,
               "language": null,
               "license": "CC0-1.0",
               "topics": [
@@ -220242,7 +220425,7 @@
                 "wasm",
                 "webassembly"
               ],
-              "updated": "2026-11-22T05:30:52Z",
+              "updated": "2026-11-29T08:46:02Z",
               "pushed": "2026-10-09T05:19:38Z",
               "awesome": true,
               "path": [
@@ -220263,16 +220446,16 @@
               "sourceRepo": "jetli/awesome-yew",
               "depth": 2,
               "children": [],
-              "stars": 60720,
-              "forks": 3836,
+              "stars": 60908,
+              "forks": 3859,
               "language": "Rust",
               "license": "CC0-1.0",
               "topics": [
                 "awesome",
                 "rust"
               ],
-              "updated": "2026-11-22T08:58:16Z",
-              "pushed": "2026-11-21T00:26:37Z",
+              "updated": "2026-11-29T09:30:55Z",
+              "pushed": "2026-11-29T09:32:02Z",
               "awesome": true,
               "path": [
                 "Yew",
@@ -220297,7 +220480,7 @@
           "parentId": "root-front-end-development-yew"
         }
       ],
-      "stars": 1617,
+      "stars": 1618,
       "forks": 68,
       "language": null,
       "license": "CC0-1.0",
@@ -220310,7 +220493,7 @@
         "yew",
         "yew-framework"
       ],
-      "updated": "2026-11-21T20:59:07Z",
+      "updated": "2026-11-29T09:04:14Z",
       "pushed": "2026-02-28T09:26:58Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -224743,8 +224926,8 @@
               "sourceRepo": "componently-com/awesome-building-blocks-for-web-apps",
               "depth": 2,
               "children": [],
-              "stars": 14587,
-              "forks": 1874,
+              "stars": 14597,
+              "forks": 1877,
               "language": null,
               "license": "CC0-1.0",
               "topics": [
@@ -224754,7 +224937,7 @@
                 "microservices",
                 "microservices-architecture"
               ],
-              "updated": "2026-11-22T05:25:53Z",
+              "updated": "2026-11-29T09:13:36Z",
               "pushed": "2026-08-20T15:52:41Z",
               "awesome": true,
               "path": [
@@ -224807,7 +224990,7 @@
         }
       ],
       "stars": 202,
-      "forks": 16,
+      "forks": 15,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -225802,7 +225985,7 @@
                   "title": "Svelte Native",
                   "kind": "link",
                   "repo": "",
-                  "url": "https://svelte-native.technology/",
+                  "url": "https://svelte.nativescript.org/",
                   "description": "Svelte controlling native components via Nativescript.",
                   "external": true,
                   "sourceRepo": "thecomputerm/awesome-svelte",
@@ -227179,6 +227362,33 @@
                     "svelte-sonner"
                   ],
                   "parentId": "root-front-end-development-svelte-ui-components-notification"
+                },
+                {
+                  "id": "root-front-end-development-svelte-ui-components-notification-ding",
+                  "title": "Ding",
+                  "kind": "repo",
+                  "repo": "yusufceng1z/ding",
+                  "url": "https://github.com/yusufceng1z/ding",
+                  "description": "Zero-dependency toast notifications for Svelte 5 with spring physics, where one toast stays on screen and a new call morphs it in place instead of stacking.",
+                  "external": false,
+                  "sourceRepo": "thecomputerm/awesome-svelte",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Svelte",
+                    "UI Components",
+                    "Notification",
+                    "Ding"
+                  ],
+                  "parentId": "root-front-end-development-svelte-ui-components-notification"
                 }
               ],
               "stars": 0,
@@ -227347,7 +227557,7 @@
                   "sourceRepo": "thecomputerm/awesome-svelte",
                   "depth": 3,
                   "children": [],
-                  "stars": 508,
+                  "stars": 507,
                   "forks": 25,
                   "language": "TypeScript",
                   "license": "MIT",
@@ -227362,7 +227572,7 @@
                     "svg-icon-component",
                     "svg-icons"
                   ],
-                  "updated": "2026-10-23T22:19:05Z",
+                  "updated": "2026-11-24T15:34:44Z",
                   "pushed": "2025-04-21T06:53:40Z",
                   "awesome": true,
                   "path": [
@@ -227667,6 +227877,33 @@
                     "UI Components",
                     "Icons",
                     "moving icons"
+                  ],
+                  "parentId": "root-front-end-development-svelte-ui-components-icons"
+                },
+                {
+                  "id": "root-front-end-development-svelte-ui-components-icons-favicons-page",
+                  "title": "favicons.page",
+                  "kind": "repo",
+                  "repo": "peleda-app/favicons",
+                  "url": "https://github.com/peleda-app/favicons",
+                  "description": "A use:favicon action that shows any website's icon as a sandboxed SVG, served by a privacy-first, self-hostable favicon service.",
+                  "external": false,
+                  "sourceRepo": "thecomputerm/awesome-svelte",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Svelte",
+                    "UI Components",
+                    "Icons",
+                    "favicons.page"
                   ],
                   "parentId": "root-front-end-development-svelte-ui-components-icons"
                 }
@@ -228922,6 +229159,32 @@
                 "Svelte",
                 "Scaffold",
                 "microfolio"
+              ],
+              "parentId": "root-front-end-development-svelte-scaffold"
+            },
+            {
+              "id": "root-front-end-development-svelte-scaffold-svelte-commerce",
+              "title": "Svelte Commerce",
+              "kind": "repo",
+              "repo": "itswadesh/svelte-commerce",
+              "url": "https://github.com/itswadesh/svelte-commerce",
+              "description": "A headless SvelteKit storefront that connects to Shopify, WooCommerce, Medusa, Saleor, Vendure and 21 other ecommerce backends through swappable connector packages.",
+              "external": false,
+              "sourceRepo": "thecomputerm/awesome-svelte",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Svelte",
+                "Scaffold",
+                "Svelte Commerce"
               ],
               "parentId": "root-front-end-development-svelte-scaffold"
             }
@@ -230968,6 +231231,33 @@
                     "jest-transform-svelte"
                   ],
                   "parentId": "root-front-end-development-svelte-dev-tools-test"
+                },
+                {
+                  "id": "root-front-end-development-svelte-dev-tools-test-mockatoo",
+                  "title": "Mockatoo",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://mockatoo.globalunderdog.com",
+                  "description": "Hosted mock OAuth provider for testing GitHub, Google and six other sign-ins in SvelteKit apps without real accounts, with a SvelteKit guide for Better Auth and Auth.js.",
+                  "external": true,
+                  "sourceRepo": "thecomputerm/awesome-svelte",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Svelte",
+                    "Dev Tools",
+                    "Test",
+                    "Mockatoo"
+                  ],
+                  "parentId": "root-front-end-development-svelte-dev-tools-test"
                 }
               ],
               "stars": 0,
@@ -231388,6 +231678,33 @@
                     "PR Cockpit"
                   ],
                   "parentId": "root-front-end-development-svelte-application-examples-desktop"
+                },
+                {
+                  "id": "root-front-end-development-svelte-application-examples-desktop-nicedb",
+                  "title": "NiceDB",
+                  "kind": "repo",
+                  "repo": "maxib0n/nicedb",
+                  "url": "https://github.com/maxib0n/nicedb",
+                  "description": "Desktop database client for PostgreSQL, MySQL, MongoDB, Redis and twenty other engines, with a Svelte 5 interface in a Tauri 2 shell.",
+                  "external": false,
+                  "sourceRepo": "thecomputerm/awesome-svelte",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Svelte",
+                    "Application Examples",
+                    "Desktop",
+                    "NiceDB"
+                  ],
+                  "parentId": "root-front-end-development-svelte-application-examples-desktop"
                 }
               ],
               "stars": 0,
@@ -231421,8 +231738,8 @@
           "parentId": "root-front-end-development-svelte"
         }
       ],
-      "stars": 2180,
-      "forks": 233,
+      "stars": 2183,
+      "forks": 240,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -231432,8 +231749,8 @@
         "svelte",
         "sveltejs"
       ],
-      "updated": "2026-11-22T02:27:20Z",
-      "pushed": "2026-11-03T09:18:50Z",
+      "updated": "2026-11-28T08:01:37Z",
+      "pushed": "2026-11-23T05:46:44Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -234785,8 +235102,8 @@
           "parentId": "root-front-end-development-design-systems"
         }
       ],
-      "stars": 912,
-      "forks": 86,
+      "stars": 911,
+      "forks": 89,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -234808,7 +235125,7 @@
         "reusable-components",
         "storybook"
       ],
-      "updated": "2026-11-19T21:47:23Z",
+      "updated": "2026-11-28T14:51:32Z",
       "pushed": "2026-11-10T09:38:44Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -242682,7 +242999,7 @@
           "parentId": "root-front-end-development-tiny-js"
         }
       ],
-      "stars": 777,
+      "stars": 778,
       "forks": 13,
       "language": "JavaScript",
       "license": "CC0-1.0",
@@ -242693,7 +243010,7 @@
         "tiny",
         "typescript"
       ],
-      "updated": "2026-11-19T22:50:44Z",
+      "updated": "2026-11-26T17:13:00Z",
       "pushed": "2024-09-24T10:21:03Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -243520,8 +243837,8 @@
                   "sourceRepo": "joewdavies/awesome-frontend-gis",
                   "depth": 3,
                   "children": [],
-                  "stars": 2557,
-                  "forks": 219,
+                  "stars": 2558,
+                  "forks": 218,
                   "language": null,
                   "license": "CC0-1.0",
                   "topics": [
@@ -243530,7 +243847,7 @@
                     "geojson",
                     "list"
                   ],
-                  "updated": "2026-11-19T10:31:56Z",
+                  "updated": "2026-11-22T19:54:12Z",
                   "pushed": "2026-11-12T15:29:05Z",
                   "awesome": true,
                   "path": [
@@ -244599,8 +244916,8 @@
                   "sourceRepo": "joewdavies/awesome-frontend-gis",
                   "depth": 3,
                   "children": [],
-                  "stars": 1208,
-                  "forks": 192,
+                  "stars": 1213,
+                  "forks": 195,
                   "language": "Python",
                   "license": "MIT",
                   "topics": [
@@ -244625,8 +244942,8 @@
                     "spectral-index",
                     "spectral-indices"
                   ],
-                  "updated": "2026-11-22T02:49:19Z",
-                  "pushed": "2026-11-22T05:50:20Z",
+                  "updated": "2026-11-27T07:30:44Z",
+                  "pushed": "2026-11-29T06:27:06Z",
                   "awesome": true,
                   "path": [
                     "Frontend GIS",
@@ -246281,13 +246598,13 @@
                   "sourceRepo": "joewdavies/awesome-frontend-gis",
                   "depth": 3,
                   "children": [],
-                  "stars": 1110,
-                  "forks": 193,
+                  "stars": 1113,
+                  "forks": 202,
                   "language": null,
                   "license": "BSD-3-Clause",
                   "topics": [],
-                  "updated": "2026-11-20T22:49:51Z",
-                  "pushed": "2026-11-19T06:16:00Z",
+                  "updated": "2026-11-29T06:36:34Z",
+                  "pushed": "2026-11-26T10:28:58Z",
                   "awesome": true,
                   "path": [
                     "Frontend GIS",
@@ -246308,8 +246625,8 @@
                   "sourceRepo": "joewdavies/awesome-frontend-gis",
                   "depth": 3,
                   "children": [],
-                  "stars": 80243,
-                  "forks": 11939,
+                  "stars": 80550,
+                  "forks": 11970,
                   "language": null,
                   "license": "MIT",
                   "topics": [
@@ -246318,8 +246635,8 @@
                     "datasets",
                     "opendata"
                   ],
-                  "updated": "2026-11-22T08:40:45Z",
-                  "pushed": "2026-11-22T00:43:58Z",
+                  "updated": "2026-11-29T09:41:58Z",
+                  "pushed": "2026-11-28T17:38:19Z",
                   "awesome": true,
                   "path": [
                     "Frontend GIS",
@@ -249112,7 +249429,7 @@
           "parentId": "root-front-end-development-frontend-gis"
         }
       ],
-      "stars": 884,
+      "stars": 888,
       "forks": 78,
       "language": null,
       "license": "CC0-1.0",
@@ -249138,7 +249455,7 @@
         "visualization",
         "webgl"
       ],
-      "updated": "2026-11-21T13:39:40Z",
+      "updated": "2026-11-27T04:49:17Z",
       "pushed": "2026-11-19T19:38:53Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -253698,8 +254015,8 @@
           "parentId": "root-front-end-development-webgpu"
         }
       ],
-      "stars": 2023,
-      "forks": 153,
+      "stars": 2024,
+      "forks": 160,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -253712,7 +254029,7 @@
         "webgl",
         "webgpu"
       ],
-      "updated": "2026-11-19T21:42:08Z",
+      "updated": "2026-11-24T12:52:18Z",
       "pushed": "2026-09-10T09:00:23Z",
       "awesome": true,
       "readmeStatus": "expanded",

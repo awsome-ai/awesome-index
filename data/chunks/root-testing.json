@@ -888,6 +888,33 @@
                     "appfuzz"
                   ],
                   "parentId": "root-testing-testing-software-security-testing"
+                },
+                {
+                  "id": "root-testing-testing-software-security-testing-viberaven",
+                  "title": "VibeRaven",
+                  "kind": "repo",
+                  "repo": "ohad6k/viberaven",
+                  "url": "https://github.com/ohad6k/viberaven",
+                  "description": "Open-source CLI that checks Supabase migrations for missing RLS and grants, and replays two concurrent requests on a fresh PostgreSQL to reproduce a bug and confirm its fix.",
+                  "external": false,
+                  "sourceRepo": "thejambo/awesome-testing",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Testing",
+                    "Software",
+                    "Security Testing",
+                    "VibeRaven"
+                  ],
+                  "parentId": "root-testing-testing-software-security-testing"
                 }
               ],
               "stars": 0,
@@ -1423,6 +1450,87 @@
                     "Software",
                     "AI & LLM Testing",
                     "agentest"
+                  ],
+                  "parentId": "root-testing-testing-software-ai-and-llm-testing"
+                },
+                {
+                  "id": "root-testing-testing-software-ai-and-llm-testing-evalshift",
+                  "title": "EvalShift",
+                  "kind": "repo",
+                  "repo": "evalshift/evalshift-cli",
+                  "url": "https://github.com/evalshift/evalshift-cli",
+                  "description": "Open-source CLI for regression testing LLM apps and agents before a model change: replays the same cases on two models and reports which outputs and tool calls regressed.",
+                  "external": false,
+                  "sourceRepo": "thejambo/awesome-testing",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Testing",
+                    "Software",
+                    "AI & LLM Testing",
+                    "EvalShift"
+                  ],
+                  "parentId": "root-testing-testing-software-ai-and-llm-testing"
+                },
+                {
+                  "id": "root-testing-testing-software-ai-and-llm-testing-apex-verify",
+                  "title": "Apex verify",
+                  "kind": "repo",
+                  "repo": "apex-engine-dev/apex-verify",
+                  "url": "https://github.com/apex-engine-dev/apex-verify",
+                  "description": "Checks whether an AI coding agent's change does what was asked: a second model writes checks from the task without seeing the change, proves they fail on the old code, and gives a verdict with evidence. CLI and GitHub Action, Apache-2.0.",
+                  "external": false,
+                  "sourceRepo": "thejambo/awesome-testing",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Testing",
+                    "Software",
+                    "AI & LLM Testing",
+                    "Apex verify"
+                  ],
+                  "parentId": "root-testing-testing-software-ai-and-llm-testing"
+                },
+                {
+                  "id": "root-testing-testing-software-ai-and-llm-testing-100x-engineer-skill",
+                  "title": "100x Engineer Skill",
+                  "kind": "repo",
+                  "repo": "deadinternetstudios/100x-engineer-skill",
+                  "url": "https://github.com/deadinternetstudios/100x-engineer-skill",
+                  "description": "Skill and CLI that makes a coding agent state formal properties before building, checks them, and records second-model review evidence before the work can be called done.",
+                  "external": false,
+                  "sourceRepo": "thejambo/awesome-testing",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Testing",
+                    "Software",
+                    "AI & LLM Testing",
+                    "100x Engineer Skill"
                   ],
                   "parentId": "root-testing-testing-software-ai-and-llm-testing"
                 }
@@ -2015,6 +2123,33 @@
                   "parentId": "root-testing-testing-software-visual-testing"
                 },
                 {
+                  "id": "root-testing-testing-software-visual-testing-pdf-snapshot-testing",
+                  "title": "pdf-snapshot-testing",
+                  "kind": "repo",
+                  "repo": "adilsoncruz/pdf-snapshot-testing",
+                  "url": "https://github.com/adilsoncruz/pdf-snapshot-testing",
+                  "description": "Visual snapshot testing library for PDFs on the JVM (Kotlin & Java / JUnit 5).",
+                  "external": false,
+                  "sourceRepo": "thejambo/awesome-testing",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Testing",
+                    "Software",
+                    "Visual Testing",
+                    "pdf-snapshot-testing"
+                  ],
+                  "parentId": "root-testing-testing-software-visual-testing"
+                },
+                {
                   "id": "root-testing-testing-software-visual-testing-testingbot",
                   "title": "TestingBot",
                   "kind": "link",
@@ -2251,6 +2386,33 @@
                     "Software",
                     "UI & End-to-End Testing",
                     "Polarity"
+                  ],
+                  "parentId": "root-testing-testing-software-ui-and-end-to-end-testing"
+                },
+                {
+                  "id": "root-testing-testing-software-ui-and-end-to-end-testing-agentic-test-explorer",
+                  "title": "Agentic Test Explorer",
+                  "kind": "repo",
+                  "repo": "srbarrios/agentic-test-explorer",
+                  "url": "https://github.com/srbarrios/agentic-test-explorer",
+                  "description": "Open-source (MIT) AI exploratory testing framework: LangGraph persona agents drive a real browser through a deterministic Playwright engine, and every bug found becomes a reproducible Playwright spec. Can generate test missions from a GitHub pull request.",
+                  "external": false,
+                  "sourceRepo": "thejambo/awesome-testing",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Testing",
+                    "Software",
+                    "UI & End-to-End Testing",
+                    "Agentic Test Explorer"
                   ],
                   "parentId": "root-testing-testing-software-ui-and-end-to-end-testing"
                 },
@@ -3414,6 +3576,60 @@
                     "sitelooper"
                   ],
                   "parentId": "root-testing-testing-software-ui-and-end-to-end-testing"
+                },
+                {
+                  "id": "root-testing-testing-software-ui-and-end-to-end-testing-chromium-builds",
+                  "title": "Chromium Builds",
+                  "kind": "repo",
+                  "repo": "holtdroid/chromium-builds",
+                  "url": "https://github.com/holtdroid/chromium-builds",
+                  "description": "Unofficial Chromium browser and Android WebView APKs for every milestone since 83, for x8664 emulators and arm64 devices, to test a web page or a WebView app on a specific browser version. Open source (MIT or Apache-2.0).",
+                  "external": false,
+                  "sourceRepo": "thejambo/awesome-testing",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Testing",
+                    "Software",
+                    "UI & End-to-End Testing",
+                    "Chromium Builds"
+                  ],
+                  "parentId": "root-testing-testing-software-ui-and-end-to-end-testing"
+                },
+                {
+                  "id": "root-testing-testing-software-ui-and-end-to-end-testing-selenia",
+                  "title": "Selenia",
+                  "kind": "repo",
+                  "repo": "penielny/selenia",
+                  "url": "https://github.com/penielny/selenia",
+                  "description": "Open-source (MIT) Python library that finds Selenium elements from plain-English descriptions with a 24 MB model that runs on CPU. No LLM or API key; it raises an error instead of guessing when no element, or two elements, fit.",
+                  "external": false,
+                  "sourceRepo": "thejambo/awesome-testing",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Testing",
+                    "Software",
+                    "UI & End-to-End Testing",
+                    "Selenia"
+                  ],
+                  "parentId": "root-testing-testing-software-ui-and-end-to-end-testing"
                 }
               ],
               "stars": 0,
@@ -3572,6 +3788,33 @@
               "url": "https://github.com/thejambo/awesome-testing#test-management",
               "children": [
                 {
+                  "id": "root-testing-testing-software-test-management-gitoza",
+                  "title": "Gitoza",
+                  "kind": "repo",
+                  "repo": "gitoza-io/gitoza",
+                  "url": "https://github.com/gitoza-io/gitoza",
+                  "description": "Open-source desktop test and task management that stores tickets, wiki, cases, and runs as Markdown in Git.",
+                  "external": false,
+                  "sourceRepo": "thejambo/awesome-testing",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Testing",
+                    "Software",
+                    "Test Management",
+                    "Gitoza"
+                  ],
+                  "parentId": "root-testing-testing-software-test-management"
+                },
+                {
                   "id": "root-testing-testing-software-test-management-kiwi-tcms",
                   "title": "Kiwi TCMS",
                   "kind": "repo",
@@ -3703,6 +3946,33 @@
                     "Software",
                     "Test Management",
                     "Testomatio"
+                  ],
+                  "parentId": "root-testing-testing-software-test-management"
+                },
+                {
+                  "id": "root-testing-testing-software-test-management-wardeniq",
+                  "title": "wardenIQ",
+                  "kind": "repo",
+                  "repo": "adlerqa/wardeniq",
+                  "url": "https://github.com/adlerqa/wardeniq",
+                  "description": "Open-source (MIT), self-hosted test intelligence: generates test cases from requirement documents with an LLM and checks the real code against them for coverage.",
+                  "external": false,
+                  "sourceRepo": "thejambo/awesome-testing",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Testing",
+                    "Software",
+                    "Test Management",
+                    "wardenIQ"
                   ],
                   "parentId": "root-testing-testing-software-test-management"
                 }
@@ -4538,6 +4808,33 @@
                   "parentId": "root-testing-testing-software-browser-extensions-and-utilities"
                 },
                 {
+                  "id": "root-testing-testing-software-browser-extensions-and-utilities-deep-link-tester",
+                  "title": "Deep Link Tester",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://bestlatestapps.com/tools/deep-link-tester/",
+                  "description": "Builds shell-safe adb and xcrun simctl commands and a QR code for testing Android and iOS deep links, and shows which intent filter in a pasted manifest catches a link.",
+                  "external": true,
+                  "sourceRepo": "thejambo/awesome-testing",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Testing",
+                    "Software",
+                    "Browser Extensions & Utilities",
+                    "Deep Link Tester"
+                  ],
+                  "parentId": "root-testing-testing-software-browser-extensions-and-utilities"
+                },
+                {
                   "id": "root-testing-testing-software-browser-extensions-and-utilities-full-page-screenshot",
                   "title": "Full Page Screenshot",
                   "kind": "link",
@@ -4750,6 +5047,33 @@
               "depth": 2,
               "url": "https://github.com/thejambo/awesome-testing#accessibility-and-usability-testing",
               "children": [
+                {
+                  "id": "root-testing-testing-software-accessibility-and-usability-testing-a11ied",
+                  "title": "a11ied",
+                  "kind": "repo",
+                  "repo": "hypothesi/a11ied",
+                  "url": "https://github.com/hypothesi/a11ied",
+                  "description": "Accessibility testing CLI and library: WCAG and ARIA lookup, axe-core scans, and VoiceOver, NVDA, and TalkBack automation.",
+                  "external": false,
+                  "sourceRepo": "thejambo/awesome-testing",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Testing",
+                    "Software",
+                    "Accessibility & Usability Testing",
+                    "a11ied"
+                  ],
+                  "parentId": "root-testing-testing-software-accessibility-and-usability-testing"
+                },
                 {
                   "id": "root-testing-testing-software-accessibility-and-usability-testing-auditready",
                   "title": "AuditReady",
@@ -5203,33 +5527,6 @@
                     "Software",
                     "Performance & Load Testing",
                     "k6"
-                  ],
-                  "parentId": "root-testing-testing-software-performance-and-load-testing"
-                },
-                {
-                  "id": "root-testing-testing-software-performance-and-load-testing-jmeterhub",
-                  "title": "JMeterHub",
-                  "kind": "link",
-                  "repo": "",
-                  "url": "https://www.jmeterhub.com",
-                  "description": "Interactive performance report visualizer for Apache JMeter logs with zero setup, AI conclusions, and shareable reports.",
-                  "external": true,
-                  "sourceRepo": "thejambo/awesome-testing",
-                  "depth": 3,
-                  "children": [],
-                  "stars": 0,
-                  "forks": 0,
-                  "language": null,
-                  "license": null,
-                  "topics": [],
-                  "updated": null,
-                  "pushed": null,
-                  "awesome": false,
-                  "path": [
-                    "Testing",
-                    "Software",
-                    "Performance & Load Testing",
-                    "JMeterHub"
                   ],
                   "parentId": "root-testing-testing-software-performance-and-load-testing"
                 },
@@ -5822,12 +6119,12 @@
                   "parentId": "root-testing-testing-software-test-automation-frameworks"
                 },
                 {
-                  "id": "root-testing-testing-software-test-automation-frameworks-blastradius",
-                  "title": "blastradius",
+                  "id": "root-testing-testing-software-test-automation-frameworks-time-provider",
+                  "title": "Time-Provider",
                   "kind": "repo",
-                  "repo": "baokhang83/blastradius",
-                  "url": "https://github.com/baokhang83/blastradius",
-                  "description": "Test impact analysis for JVM projects (Maven, Gradle, JUnit 5) that runs only the tests affected by a change, using class dependencies recorded by a Java agent.",
+                  "repo": "jaenyf/time-provider",
+                  "url": "https://github.com/jaenyf/time-provider",
+                  "description": "JavaScript/TypeScript clock and timer injection with deterministic runtimes, so time-dependent tests run instantly and identically every time.",
                   "external": false,
                   "sourceRepo": "thejambo/awesome-testing",
                   "depth": 3,
@@ -5844,7 +6141,7 @@
                     "Testing",
                     "Software",
                     "Test Automation Frameworks",
-                    "blastradius"
+                    "Time-Provider"
                   ],
                   "parentId": "root-testing-testing-software-test-automation-frameworks"
                 }
@@ -5923,6 +6220,33 @@
                     "Software",
                     "Screen Recording & Session Replays",
                     "Everframe"
+                  ],
+                  "parentId": "root-testing-testing-software-screen-recording-and-session-replays"
+                },
+                {
+                  "id": "root-testing-testing-software-screen-recording-and-session-replays-ghostframe-replay",
+                  "title": "Ghostframe Replay",
+                  "kind": "repo",
+                  "repo": "zakariagharzouli/project-ghostframe",
+                  "url": "https://github.com/zakariagharzouli/project-ghostframe",
+                  "description": "A screenshot that replays its own steps: clicks, timings and notes are encoded in a strip of pixels at the bottom of a JPEG, then replayed in the browser, with no account. MIT.",
+                  "external": false,
+                  "sourceRepo": "thejambo/awesome-testing",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Testing",
+                    "Software",
+                    "Screen Recording & Session Replays",
+                    "Ghostframe Replay"
                   ],
                   "parentId": "root-testing-testing-software-screen-recording-and-session-replays"
                 },
@@ -6792,6 +7116,32 @@
               "parentId": "root-testing-testing-blogs"
             },
             {
+              "id": "root-testing-testing-blogs-ai-testing-guide",
+              "title": "AI Testing Guide",
+              "kind": "link",
+              "repo": "",
+              "url": "https://aitestingguide.com/",
+              "description": "",
+              "external": true,
+              "sourceRepo": "thejambo/awesome-testing",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Testing",
+                "Blogs",
+                "AI Testing Guide"
+              ],
+              "parentId": "root-testing-testing-blogs"
+            },
+            {
               "id": "root-testing-testing-blogs-and-others",
               "title": "And others",
               "kind": "repo",
@@ -6802,7 +7152,7 @@
               "sourceRepo": "thejambo/awesome-testing",
               "depth": 2,
               "children": [],
-              "stars": 119,
+              "stars": 118,
               "forks": 15,
               "language": "Markdown",
               "license": "MIT",
@@ -6824,7 +7174,7 @@
                 "test-automation",
                 "testing"
               ],
-              "updated": "2026-10-12T07:57:45Z",
+              "updated": "2026-11-28T13:25:26Z",
               "pushed": "2026-10-12T06:31:14Z",
               "awesome": true,
               "path": [
@@ -6977,7 +7327,7 @@
                   "sourceRepo": "thejambo/awesome-testing",
                   "depth": 3,
                   "children": [],
-                  "stars": 27882,
+                  "stars": 27902,
                   "forks": 652,
                   "language": null,
                   "license": "CC0-1.0",
@@ -7003,8 +7353,8 @@
                     "unicode-characters",
                     "video-games"
                   ],
-                  "updated": "2026-11-22T05:20:47Z",
-                  "pushed": "2026-11-16T12:58:27Z",
+                  "updated": "2026-11-29T09:10:13Z",
+                  "pushed": "2026-11-23T15:00:17Z",
                   "awesome": true,
                   "path": [
                     "Testing",
@@ -7176,8 +7526,8 @@
                   "sourceRepo": "thejambo/awesome-testing",
                   "depth": 3,
                   "children": [],
-                  "stars": 7152,
-                  "forks": 808,
+                  "stars": 7161,
+                  "forks": 816,
                   "language": "PHP",
                   "license": "MIT",
                   "topics": [
@@ -7188,8 +7538,8 @@
                     "security",
                     "security-experts"
                   ],
-                  "updated": "2026-11-21T05:29:15Z",
-                  "pushed": "2025-02-22T16:39:11Z",
+                  "updated": "2026-11-29T07:00:51Z",
+                  "pushed": "2026-11-25T07:52:42Z",
                   "awesome": true,
                   "path": [
                     "Testing",
@@ -7210,8 +7560,8 @@
                   "sourceRepo": "thejambo/awesome-testing",
                   "depth": 3,
                   "children": [],
-                  "stars": 1140,
-                  "forks": 185,
+                  "stars": 1141,
+                  "forks": 187,
                   "language": null,
                   "license": "CC0-1.0",
                   "topics": [
@@ -7219,7 +7569,7 @@
                     "awesome-list",
                     "list"
                   ],
-                  "updated": "2026-11-20T15:28:06Z",
+                  "updated": "2026-11-26T12:16:07Z",
                   "pushed": "2026-09-19T22:48:23Z",
                   "awesome": true,
                   "path": [
@@ -7241,15 +7591,15 @@
                   "sourceRepo": "thejambo/awesome-testing",
                   "depth": 3,
                   "children": [],
-                  "stars": 15138,
-                  "forks": 2491,
+                  "stars": 15184,
+                  "forks": 2511,
                   "language": null,
                   "license": "MIT",
                   "topics": [
                     "awesome-list",
                     "security"
                   ],
-                  "updated": "2026-11-21T15:19:41Z",
+                  "updated": "2026-11-29T00:09:03Z",
                   "pushed": "2026-01-11T02:00:26Z",
                   "awesome": true,
                   "path": [
@@ -7298,8 +7648,8 @@
                   "sourceRepo": "thejambo/awesome-testing",
                   "depth": 3,
                   "children": [],
-                  "stars": 194,
-                  "forks": 81,
+                  "stars": 209,
+                  "forks": 95,
                   "language": null,
                   "license": "CC0-1.0",
                   "topics": [
@@ -7314,8 +7664,8 @@
                     "test-automation",
                     "test-generation"
                   ],
-                  "updated": "2026-11-21T21:59:26Z",
-                  "pushed": "2026-11-10T16:13:28Z",
+                  "updated": "2026-11-29T08:21:42Z",
+                  "pushed": "2026-11-25T08:55:50Z",
                   "awesome": true,
                   "path": [
                     "Testing",
@@ -7377,7 +7727,7 @@
                   "depth": 3,
                   "children": [],
                   "stars": 811,
-                  "forks": 214,
+                  "forks": 215,
                   "language": "HTML",
                   "license": "CC-BY-4.0",
                   "topics": [
@@ -7390,7 +7740,7 @@
                     "load-testing",
                     "performance-testing"
                   ],
-                  "updated": "2026-11-21T21:24:42Z",
+                  "updated": "2026-11-28T13:59:26Z",
                   "pushed": "2026-11-10T00:54:27Z",
                   "awesome": true,
                   "path": [
@@ -7412,8 +7762,8 @@
                   "sourceRepo": "thejambo/awesome-testing",
                   "depth": 3,
                   "children": [],
-                  "stars": 44,
-                  "forks": 14,
+                  "stars": 45,
+                  "forks": 15,
                   "language": null,
                   "license": "CC0-1.0",
                   "topics": [
@@ -7428,8 +7778,8 @@
                     "performance-testing",
                     "sre"
                   ],
-                  "updated": "2026-11-16T00:14:57Z",
-                  "pushed": "2026-11-11T09:57:51Z",
+                  "updated": "2026-11-25T03:38:05Z",
+                  "pushed": "2026-11-22T19:05:25Z",
                   "awesome": true,
                   "path": [
                     "Testing",
@@ -7734,8 +8084,8 @@
           "parentId": "root-testing-testing"
         }
       ],
-      "stars": 2427,
-      "forks": 569,
+      "stars": 2434,
+      "forks": 601,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -7746,8 +8096,8 @@
         "tester",
         "testing"
       ],
-      "updated": "2026-11-21T21:41:13Z",
-      "pushed": "2026-11-21T07:41:01Z",
+      "updated": "2026-11-27T14:55:44Z",
+      "pushed": "2026-11-29T04:27:26Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -11609,7 +11959,7 @@
         }
       ],
       "stars": 2431,
-      "forks": 262,
+      "forks": 264,
       "language": null,
       "license": "CC-BY-SA-4.0",
       "topics": [
@@ -11618,7 +11968,7 @@
         "testing",
         "testing-tools"
       ],
-      "updated": "2026-11-19T19:42:51Z",
+      "updated": "2026-11-24T19:18:49Z",
       "pushed": "2026-10-02T17:55:10Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -15169,8 +15519,8 @@
           "parentId": "root-testing-selenium"
         }
       ],
-      "stars": 1140,
-      "forks": 185,
+      "stars": 1141,
+      "forks": 187,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -15178,7 +15528,7 @@
         "awesome-list",
         "list"
       ],
-      "updated": "2026-11-20T15:28:06Z",
+      "updated": "2026-11-26T12:16:07Z",
       "pushed": "2026-09-19T22:48:23Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -29575,7 +29925,7 @@
                     "tla",
                     "verification"
                   ],
-                  "updated": "2026-11-21T13:48:50Z",
+                  "updated": "2026-11-28T14:55:04Z",
                   "pushed": "2023-02-01T15:23:18Z",
                   "awesome": true,
                   "path": [
@@ -29597,8 +29947,8 @@
                   "sourceRepo": "aliesbelik/awesome-jmeter",
                   "depth": 3,
                   "children": [],
-                  "stars": 2427,
-                  "forks": 569,
+                  "stars": 2434,
+                  "forks": 601,
                   "language": null,
                   "license": "CC0-1.0",
                   "topics": [
@@ -29609,8 +29959,8 @@
                     "tester",
                     "testing"
                   ],
-                  "updated": "2026-11-21T21:41:13Z",
-                  "pushed": "2026-11-21T07:41:01Z",
+                  "updated": "2026-11-27T14:55:44Z",
+                  "pushed": "2026-11-29T04:27:26Z",
                   "awesome": true,
                   "path": [
                     "JMeter",
@@ -29876,7 +30226,7 @@
         }
       ],
       "stars": 811,
-      "forks": 214,
+      "forks": 215,
       "language": "HTML",
       "license": "CC-BY-4.0",
       "topics": [
@@ -29889,7 +30239,7 @@
         "load-testing",
         "performance-testing"
       ],
-      "updated": "2026-11-21T21:24:42Z",
+      "updated": "2026-11-28T13:59:26Z",
       "pushed": "2026-11-10T00:54:27Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -33357,8 +33707,8 @@
               "sourceRepo": "grafana/awesome-k6",
               "depth": 2,
               "children": [],
-              "stars": 3789,
-              "forks": 260,
+              "stars": 3792,
+              "forks": 263,
               "language": null,
               "license": "MIT",
               "topics": [
@@ -33381,7 +33731,7 @@
                 "testing",
                 "tools"
               ],
-              "updated": "2026-11-22T05:47:16Z",
+              "updated": "2026-11-27T07:52:30Z",
               "pushed": "2026-11-17T06:22:46Z",
               "awesome": true,
               "path": [
@@ -36275,8 +36625,8 @@
           "parentId": "root-testing-playwright"
         }
       ],
-      "stars": 1616,
-      "forks": 380,
+      "stars": 1624,
+      "forks": 390,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -36288,7 +36638,7 @@
         "testing",
         "tests"
       ],
-      "updated": "2026-11-21T23:32:26Z",
+      "updated": "2026-11-28T18:51:08Z",
       "pushed": "2026-11-17T04:35:17Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -36554,7 +36904,7 @@
           "parentId": "root-testing-quality-assurance-roadmap"
         }
       ],
-      "stars": 2214,
+      "stars": 2213,
       "forks": 363,
       "language": null,
       "license": "CC0-1.0",
@@ -36571,7 +36921,7 @@
         "software-testing",
         "testing"
       ],
-      "updated": "2026-11-21T07:55:16Z",
+      "updated": "2026-11-28T14:30:36Z",
       "pushed": "2026-06-04T11:08:57Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -38766,7 +39116,7 @@
                     "tla",
                     "verification"
                   ],
-                  "updated": "2026-11-21T13:48:50Z",
+                  "updated": "2026-11-28T14:55:04Z",
                   "pushed": "2023-02-01T15:23:18Z",
                   "awesome": true,
                   "path": [
@@ -38788,8 +39138,8 @@
                   "sourceRepo": "aliesbelik/awesome-gatling",
                   "depth": 3,
                   "children": [],
-                  "stars": 2427,
-                  "forks": 569,
+                  "stars": 2434,
+                  "forks": 601,
                   "language": null,
                   "license": "CC0-1.0",
                   "topics": [
@@ -38800,8 +39150,8 @@
                     "tester",
                     "testing"
                   ],
-                  "updated": "2026-11-21T21:41:13Z",
-                  "pushed": "2026-11-21T07:41:01Z",
+                  "updated": "2026-11-27T14:55:44Z",
+                  "pushed": "2026-11-29T04:27:26Z",
                   "awesome": true,
                   "path": [
                     "Gatling",
@@ -38823,7 +39173,7 @@
                   "depth": 3,
                   "children": [],
                   "stars": 811,
-                  "forks": 214,
+                  "forks": 215,
                   "language": "HTML",
                   "license": "CC-BY-4.0",
                   "topics": [
@@ -38836,7 +39186,7 @@
                     "load-testing",
                     "performance-testing"
                   ],
-                  "updated": "2026-11-21T21:24:42Z",
+                  "updated": "2026-11-28T13:59:26Z",
                   "pushed": "2026-11-10T00:54:27Z",
                   "awesome": true,
                   "path": [
@@ -40338,8 +40688,8 @@
           "parentId": "root-testing-coderabbit"
         }
       ],
-      "stars": 595,
-      "forks": 87,
+      "stars": 605,
+      "forks": 88,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -40353,7 +40703,7 @@
         "generative-ai",
         "pull-requests"
       ],
-      "updated": "2026-11-22T03:02:23Z",
+      "updated": "2026-11-29T01:03:45Z",
       "pushed": "2026-09-29T15:08:19Z",
       "awesome": true,
       "readmeStatus": "expanded",

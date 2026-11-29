@@ -1043,8 +1043,8 @@
       "sourceRepo": "sindresorhus/awesome",
       "depth": 1,
       "children": [],
-      "stars": 80243,
-      "forks": 11939,
+      "stars": 80550,
+      "forks": 11970,
       "language": null,
       "license": "MIT",
       "topics": [
@@ -1053,8 +1053,8 @@
         "datasets",
         "opendata"
       ],
-      "updated": "2026-11-22T08:40:45Z",
-      "pushed": "2026-11-22T00:43:58Z",
+      "updated": "2026-11-29T09:41:58Z",
+      "pushed": "2026-11-28T17:38:19Z",
       "awesome": true,
       "readmeStatus": "empty",
       "path": [
@@ -6078,6 +6078,32 @@
                 "Data Engineering",
                 "Serialization format",
                 "ParquetKit"
+              ],
+              "parentId": "root-big-data-data-engineering-serialization-format"
+            },
+            {
+              "id": "root-big-data-data-engineering-serialization-format-parqeye",
+              "title": "Parqeye",
+              "kind": "repo",
+              "repo": "kaushiksrini/parqeye",
+              "url": "https://github.com/kaushiksrini/parqeye",
+              "description": "An open source tool that lets you peek inside your Parquet files. Inspect their contents, schema, and metadata — right from your terminal.",
+              "external": false,
+              "sourceRepo": "igorbarinov/awesome-data-engineering",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Data Engineering",
+                "Serialization format",
+                "Parqeye"
               ],
               "parentId": "root-big-data-data-engineering-serialization-format"
             }
@@ -11124,16 +11150,16 @@
           "parentId": "root-big-data-data-engineering"
         }
       ],
-      "stars": 9284,
-      "forks": 1688,
+      "stars": 9301,
+      "forks": 1697,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
         "awesome",
         "awesome-list"
       ],
-      "updated": "2026-11-22T05:31:29Z",
-      "pushed": "2026-11-10T12:08:49Z",
+      "updated": "2026-11-29T06:08:36Z",
+      "pushed": "2026-11-25T21:10:58Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -12271,12 +12297,12 @@
               "parentId": "root-big-data-streaming-engines-and-platforms"
             },
             {
-              "id": "root-big-data-streaming-engines-and-platforms-redpanda-c-language-cpp",
-              "title": "Redpanda ![C++][language-cpp]",
+              "id": "root-big-data-streaming-engines-and-platforms-redpanda-archived-archived-badge-c-language-cpp",
+              "title": "Redpanda ![Archived][archived-badge] ![C++][language-cpp]",
               "kind": "topic",
               "repo": "",
               "url": "",
-              "description": "Kafka API-compatible streaming data platform without ZooKeeper or a JVM.",
+              "description": "Kafka API-compatible streaming data platform without ZooKeeper or a JVM. Releases from 26.3.1 onward are closed source.",
               "external": false,
               "sourceRepo": "manuzhang/awesome-streaming",
               "depth": 3,
@@ -12292,7 +12318,7 @@
               "path": [
                 "Streaming",
                 "Engines and Platforms",
-                "Redpanda ![C++][language-cpp]"
+                "Redpanda ![Archived][archived-badge] ![C++][language-cpp]"
               ],
               "parentId": "root-big-data-streaming-engines-and-platforms"
             },
@@ -14007,6 +14033,32 @@
               "parentId": "root-big-data-streaming-data-integration-and-pipelines"
             },
             {
+              "id": "root-big-data-streaming-data-integration-and-pipelines-filament-go-language-go",
+              "title": "Filament ![Go][language-go]",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "Data replication engine that moves data between databases, SaaS APIs, streams and object storage with full and incremental sync.",
+              "external": false,
+              "sourceRepo": "manuzhang/awesome-streaming",
+              "depth": 3,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Streaming",
+                "Data Integration and Pipelines",
+                "Filament ![Go][language-go]"
+              ],
+              "parentId": "root-big-data-streaming-data-integration-and-pipelines"
+            },
+            {
               "id": "root-big-data-streaming-data-integration-and-pipelines-ingestr-go-python-language-go-python",
               "title": "inGestr ![Go/Python][language-go-python]",
               "kind": "topic",
@@ -14945,8 +14997,8 @@
           "parentId": "root-big-data-streaming"
         }
       ],
-      "stars": 3037,
-      "forks": 333,
+      "stars": 3038,
+      "forks": 334,
       "language": "JavaScript",
       "license": null,
       "topics": [
@@ -14955,8 +15007,8 @@
         "list",
         "stream-processing"
       ],
-      "updated": "2026-11-18T06:57:47Z",
-      "pushed": "2026-11-21T22:52:16Z",
+      "updated": "2026-11-25T09:00:52Z",
+      "pushed": "2026-11-28T23:26:49Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -15807,7 +15859,7 @@
         }
       ],
       "stars": 1903,
-      "forks": 347,
+      "forks": 346,
       "language": "Shell",
       "license": "CC0-1.0",
       "topics": [
@@ -35910,7 +35962,7 @@
               "sourceRepo": "briatte/awesome-network-analysis",
               "depth": 2,
               "children": [],
-              "stars": 2452,
+              "stars": 2453,
               "forks": 355,
               "language": "Python",
               "license": "CC0-1.0",
@@ -35936,7 +35988,7 @@
                 "social-network",
                 "unsupervised-learning"
               ],
-              "updated": "2026-11-19T21:07:44Z",
+              "updated": "2026-11-25T23:16:58Z",
               "pushed": "2025-12-20T17:06:00Z",
               "awesome": true,
               "path": [
@@ -39130,8 +39182,8 @@
           "parentId": "root-big-data-network-analysis"
         }
       ],
-      "stars": 4156,
-      "forks": 644,
+      "stars": 4161,
+      "forks": 643,
       "language": "R",
       "license": null,
       "topics": [
@@ -39151,7 +39203,7 @@
         "social-network-analysis",
         "social-networks"
       ],
-      "updated": "2026-11-22T05:44:28Z",
+      "updated": "2026-11-25T09:51:33Z",
       "pushed": "2026-08-20T13:22:11Z",
       "awesome": true,
       "readmeStatus": "expanded",

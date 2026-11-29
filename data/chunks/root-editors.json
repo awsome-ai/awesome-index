@@ -5248,6 +5248,32 @@
               "parentId": "root-editors-neovim-programming-languages-support"
             },
             {
+              "id": "root-editors-neovim-programming-languages-support-harukikuri-tsconfig-lens-nvim",
+              "title": "harukikuri/tsconfig-lens.nvim",
+              "kind": "repo",
+              "repo": "harukikuri/tsconfig-lens.nvim",
+              "url": "https://github.com/harukikuri/tsconfig-lens.nvim",
+              "description": "Show which tsconfig file applies to the current file, its extends chain and final compiler options.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "Programming Languages Support",
+                "harukikuri/tsconfig-lens.nvim"
+              ],
+              "parentId": "root-editors-neovim-programming-languages-support"
+            },
+            {
               "id": "root-editors-neovim-programming-languages-support-chuwy-ucm-nvim",
               "title": "chuwy/ucm.nvim",
               "kind": "repo",
@@ -6050,6 +6076,32 @@
                 "Neovim",
                 "Programming Languages Support",
                 "dobsontom/dbt-ft.nvim"
+              ],
+              "parentId": "root-editors-neovim-programming-languages-support"
+            },
+            {
+              "id": "root-editors-neovim-programming-languages-support-drumandbytes-dbt-lens-nvim",
+              "title": "drumandbytes/dbt-lens.nvim",
+              "kind": "repo",
+              "repo": "drumandbytes/dbt-lens.nvim",
+              "url": "https://github.com/drumandbytes/dbt-lens.nvim",
+              "description": "Run dbt models, read compiled SQL, and jump to ref(), source() and macro definitions.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "Programming Languages Support",
+                "drumandbytes/dbt-lens.nvim"
               ],
               "parentId": "root-editors-neovim-programming-languages-support"
             },
@@ -8074,6 +8126,33 @@
                     "Programming Languages Support",
                     "Markdown and LaTeX",
                     "ywsrock/nvim-md-preview"
+                  ],
+                  "parentId": "root-editors-neovim-programming-languages-support-markdown-and-latex"
+                },
+                {
+                  "id": "root-editors-neovim-programming-languages-support-markdown-and-latex-kepler2024-iterm-preview-nvim",
+                  "title": "Kepler2024/iterm-preview.nvim",
+                  "kind": "repo",
+                  "repo": "kepler2024/iterm-preview.nvim",
+                  "url": "https://github.com/kepler2024/iterm-preview.nvim",
+                  "description": "Route markdown-preview.nvim live previews into an iTerm2 browser split pane instead of an external browser window, with scroll sync.",
+                  "external": false,
+                  "sourceRepo": "rockerboo/awesome-neovim",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Neovim",
+                    "Programming Languages Support",
+                    "Markdown and LaTeX",
+                    "Kepler2024/iterm-preview.nvim"
                   ],
                   "parentId": "root-editors-neovim-programming-languages-support-markdown-and-latex"
                 }
@@ -11087,6 +11166,32 @@
                 "dtormoen/neural-open.nvim"
               ],
               "parentId": "root-editors-neovim-fuzzy-finder"
+            },
+            {
+              "id": "root-editors-neovim-fuzzy-finder-irdis-swimd",
+              "title": "Irdis/swimd",
+              "kind": "repo",
+              "repo": "irdis/swimd",
+              "url": "https://github.com/irdis/swimd",
+              "description": "A fast C-based fuzzy file finder with SIMD acceleration, Git integration, and file watching.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "Fuzzy Finder",
+                "Irdis/swimd"
+              ],
+              "parentId": "root-editors-neovim-fuzzy-finder"
             }
           ],
           "stars": 0,
@@ -13644,6 +13749,32 @@
                 "Neovim",
                 "Colorscheme",
                 "[Fnl]"
+              ],
+              "parentId": "root-editors-neovim-colorscheme"
+            },
+            {
+              "id": "root-editors-neovim-colorscheme-ryanjayleyva-kasumi-nvim",
+              "title": "ryanjayleyva/kasumi.nvim",
+              "kind": "repo",
+              "repo": "ryanjayleyva/kasumi.nvim",
+              "url": "https://github.com/ryanjayleyva/kasumi.nvim",
+              "description": "[TS][LSP][Lua] Muted dark colorscheme of dusty pinks, sages and greys, with matching themes for Ghostty, WezTerm, tmux and Zsh.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "Colorscheme",
+                "ryanjayleyva/kasumi.nvim"
               ],
               "parentId": "root-editors-neovim-colorscheme"
             },
@@ -18217,6 +18348,60 @@
                     "nitinbhat972/cwal.nvim"
                   ],
                   "parentId": "root-editors-neovim-colorscheme-colorscheme-creation"
+                },
+                {
+                  "id": "root-editors-neovim-colorscheme-colorscheme-creation-malick-tammal-chroma-nvim",
+                  "title": "Malick-Tammal/chroma.nvim",
+                  "kind": "repo",
+                  "repo": "malick-tammal/chroma.nvim",
+                  "url": "https://github.com/malick-tammal/chroma.nvim",
+                  "description": "Fast, customizable Lua theming engine for Neovim with 99+ base46-compatible colorschemes.",
+                  "external": false,
+                  "sourceRepo": "rockerboo/awesome-neovim",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Neovim",
+                    "Colorscheme",
+                    "Colorscheme Creation",
+                    "Malick-Tammal/chroma.nvim"
+                  ],
+                  "parentId": "root-editors-neovim-colorscheme-colorscheme-creation"
+                },
+                {
+                  "id": "root-editors-neovim-colorscheme-colorscheme-creation-j4flmao-themeforgenvim",
+                  "title": "j4flmao/themeforgenvim",
+                  "kind": "repo",
+                  "repo": "j4flmao/themeforge_nvim",
+                  "url": "https://github.com/j4flmao/themeforge_nvim",
+                  "description": "Visual theme workbench to preview, blend, and tune editor colors without editing config files.",
+                  "external": false,
+                  "sourceRepo": "rockerboo/awesome-neovim",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Neovim",
+                    "Colorscheme",
+                    "Colorscheme Creation",
+                    "j4flmao/themeforgenvim"
+                  ],
+                  "parentId": "root-editors-neovim-colorscheme-colorscheme-creation"
                 }
               ],
               "stars": 0,
@@ -18924,33 +19109,6 @@
               "depth": 2,
               "url": "https://github.com/rockerboo/awesome-neovim#statusline",
               "children": [
-                {
-                  "id": "root-editors-neovim-bars-and-lines-statusline-ntbbloodbath-galaxyline-nvim",
-                  "title": "NTBBloodbath/galaxyline.nvim",
-                  "kind": "repo",
-                  "repo": "ntbbloodbath/galaxyline.nvim",
-                  "url": "https://github.com/ntbbloodbath/galaxyline.nvim",
-                  "description": "A light-weight and super fast statusline plugin written in Lua.",
-                  "external": false,
-                  "sourceRepo": "rockerboo/awesome-neovim",
-                  "depth": 3,
-                  "children": [],
-                  "stars": 0,
-                  "forks": 0,
-                  "language": null,
-                  "license": null,
-                  "topics": [],
-                  "updated": null,
-                  "pushed": null,
-                  "awesome": false,
-                  "path": [
-                    "Neovim",
-                    "Bars and Lines",
-                    "Statusline",
-                    "NTBBloodbath/galaxyline.nvim"
-                  ],
-                  "parentId": "root-editors-neovim-bars-and-lines-statusline"
-                },
                 {
                   "id": "root-editors-neovim-bars-and-lines-statusline-tjdevries-expressline-nvim",
                   "title": "tjdevries/expressline.nvim",
@@ -22125,6 +22283,32 @@
                 "Neovim",
                 "Utility",
                 "rktjmp/paperplanes.nvim"
+              ],
+              "parentId": "root-editors-neovim-utility"
+            },
+            {
+              "id": "root-editors-neovim-utility-kochetkov-ma-brewpage-nvim",
+              "title": "kochetkov-ma/brewpage-nvim",
+              "kind": "repo",
+              "repo": "kochetkov-ma/brewpage-nvim",
+              "url": "https://github.com/kochetkov-ma/brewpage-nvim",
+              "description": "Publish buffers or selections to BrewPage as shareable web pages and copy the link.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "Utility",
+                "kochetkov-ma/brewpage-nvim"
               ],
               "parentId": "root-editors-neovim-utility"
             },
@@ -34508,6 +34692,33 @@
                   "parentId": "root-editors-neovim-editing-support-comment"
                 },
                 {
+                  "id": "root-editors-neovim-editing-support-comment-veryspecificaccount-gliter-nvim-gliter-undotree",
+                  "title": "VerySpecificAccount/gliter.nvim#gliter.undotree",
+                  "kind": "repo",
+                  "repo": "veryspecificaccount/gliter.nvim",
+                  "url": "https://github.com/veryspecificaccount/gliter.nvim",
+                  "description": "Module of gliter.nvim for the built-in :Undotree viewer: a u toggle, colors for every part of the tree, and a full-width bottom window showing the diff of each undo step.",
+                  "external": false,
+                  "sourceRepo": "rockerboo/awesome-neovim",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Neovim",
+                    "Editing Support",
+                    "Comment",
+                    "VerySpecificAccount/gliter.nvim#gliter.undotree"
+                  ],
+                  "parentId": "root-editors-neovim-editing-support-comment"
+                },
+                {
                   "id": "root-editors-neovim-editing-support-comment-s1n7ax-nvim-comment-frame",
                   "title": "s1n7ax/nvim-comment-frame",
                   "kind": "repo",
@@ -36536,6 +36747,32 @@
                 "Neovim",
                 "Remote Development",
                 "niuiic/remote.nvim"
+              ],
+              "parentId": "root-editors-neovim-remote-development"
+            },
+            {
+              "id": "root-editors-neovim-remote-development-mistgc-sshdev-nvim",
+              "title": "mistgc/sshdev.nvim",
+              "kind": "repo",
+              "repo": "mistgc/sshdev.nvim",
+              "url": "https://github.com/mistgc/sshdev.nvim",
+              "description": "Happily develop on a remote machine, similar to VSCode's \"Remote-SSH\" plugin.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "Remote Development",
+                "mistgc/sshdev.nvim"
               ],
               "parentId": "root-editors-neovim-remote-development"
             },
@@ -40528,7 +40765,7 @@
                     "nix-flake"
                   ],
                   "updated": "2026-11-13T01:21:44Z",
-                  "pushed": "2026-11-21T22:21:28Z",
+                  "pushed": "2026-11-28T22:57:27Z",
                   "awesome": true,
                   "path": [
                     "Neovim",
@@ -41231,7 +41468,7 @@
               "sourceRepo": "rockerboo/awesome-neovim",
               "depth": 2,
               "children": [],
-              "stars": 2133,
+              "stars": 2134,
               "forks": 147,
               "language": null,
               "license": "MIT",
@@ -41239,7 +41476,7 @@
                 "awesome",
                 "vim"
               ],
-              "updated": "2026-11-04T05:29:58Z",
+              "updated": "2026-11-27T15:56:51Z",
               "pushed": "2025-06-06T18:42:55Z",
               "awesome": true,
               "path": [
@@ -41499,8 +41736,8 @@
           "parentId": "root-editors-neovim"
         }
       ],
-      "stars": 21602,
-      "forks": 1099,
+      "stars": 21619,
+      "forks": 1104,
       "language": "Shell",
       "license": "CC0-1.0",
       "topics": [
@@ -41510,8 +41747,8 @@
         "neovim-plugins",
         "nvim-lua"
       ],
-      "updated": "2026-11-22T09:10:37Z",
-      "pushed": "2026-11-20T12:33:19Z",
+      "updated": "2026-11-29T09:11:13Z",
+      "pushed": "2026-11-29T08:18:34Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -41530,7 +41767,7 @@
       "sourceRepo": "sindresorhus/awesome",
       "depth": 1,
       "children": [],
-      "stars": 9424,
+      "stars": 9427,
       "forks": 602,
       "language": null,
       "license": "Unlicense",
@@ -41538,7 +41775,7 @@
         "awesome-list",
         "emacs"
       ],
-      "updated": "2026-11-21T23:55:37Z",
+      "updated": "2026-11-28T23:31:52Z",
       "pushed": "2026-09-02T15:57:43Z",
       "awesome": true,
       "readmeStatus": "empty",
@@ -48009,8 +48246,8 @@
           "parentId": "root-editors-visual-studio-code"
         }
       ],
-      "stars": 29259,
-      "forks": 1458,
+      "stars": 29280,
+      "forks": 1461,
       "language": "JavaScript",
       "license": "CC0-1.0",
       "topics": [
@@ -48026,7 +48263,7 @@
         "vscode-extension",
         "vscode-theme"
       ],
-      "updated": "2026-11-22T08:00:14Z",
+      "updated": "2026-11-29T09:09:51Z",
       "pushed": "2026-06-21T09:36:55Z",
       "awesome": true,
       "readmeStatus": "expanded",
