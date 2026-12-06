@@ -293,12 +293,12 @@
               "parentId": "root-programming-languages-javascript-promises"
             }
           ],
-          "stars": 1787,
+          "stars": 1791,
           "forks": 122,
           "language": null,
           "license": "CC0-1.0",
           "topics": [],
-          "updated": "2026-11-25T13:01:22Z",
+          "updated": "2026-12-05T05:25:00Z",
           "pushed": "2023-12-15T08:38:32Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -2679,7 +2679,7 @@
             }
           ],
           "stars": 4622,
-          "forks": 447,
+          "forks": 446,
           "language": null,
           "license": "MIT",
           "topics": [],
@@ -8484,8 +8484,8 @@
                   "sourceRepo": "sindresorhus/awesome-npm",
                   "depth": 3,
                   "children": [],
-                  "stars": 67669,
-                  "forks": 6239,
+                  "stars": 67731,
+                  "forks": 6236,
                   "language": null,
                   "license": "CC0-1.0",
                   "topics": [
@@ -8496,7 +8496,7 @@
                     "node",
                     "nodejs"
                   ],
-                  "updated": "2026-11-29T09:15:18Z",
+                  "updated": "2026-12-06T05:50:57Z",
                   "pushed": "2026-09-02T02:11:34Z",
                   "awesome": true,
                   "path": [
@@ -8538,7 +8538,7 @@
             "package-manager",
             "yarn"
           ],
-          "updated": "2026-11-25T21:56:38Z",
+          "updated": "2026-12-06T01:42:43Z",
           "pushed": "2026-04-20T12:11:28Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -17472,8 +17472,8 @@
               "parentId": "root-programming-languages-javascript-eslint"
             }
           ],
-          "stars": 4777,
-          "forks": 268,
+          "stars": 4778,
+          "forks": 269,
           "language": null,
           "license": "CC0-1.0",
           "topics": [
@@ -17482,8 +17482,8 @@
             "eslint",
             "list"
           ],
-          "updated": "2026-11-27T22:24:04Z",
-          "pushed": "2026-10-24T02:24:29Z",
+          "updated": "2026-12-06T01:42:41Z",
+          "pushed": "2026-12-01T03:16:02Z",
           "awesome": true,
           "readmeStatus": "expanded",
           "path": [
@@ -18509,8 +18509,8 @@
                   "sourceRepo": "sindresorhus/awesome-observables",
                   "depth": 3,
                   "children": [],
-                  "stars": 67669,
-                  "forks": 6239,
+                  "stars": 67731,
+                  "forks": 6236,
                   "language": null,
                   "license": "CC0-1.0",
                   "topics": [
@@ -18521,7 +18521,7 @@
                     "node",
                     "nodejs"
                   ],
-                  "updated": "2026-11-29T09:15:18Z",
+                  "updated": "2026-12-06T05:50:57Z",
                   "pushed": "2026-09-02T02:11:34Z",
                   "awesome": true,
                   "path": [
@@ -21932,7 +21932,7 @@
               "parentId": "root-programming-languages-javascript-ponyfills"
             }
           ],
-          "stars": 65,
+          "stars": 66,
           "forks": 3,
           "language": null,
           "license": "CC0-1.0",
@@ -21946,7 +21946,7 @@
             "ponyfill",
             "ponyfills"
           ],
-          "updated": "2026-11-12T22:44:58Z",
+          "updated": "2026-12-02T09:03:20Z",
           "pushed": "2020-10-21T19:20:01Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -21957,152 +21957,20 @@
           "parentId": "root-programming-languages-javascript"
         },
         {
-          "id": "root-programming-languages-javascript-package-managers",
-          "title": "Package Managers",
+          "id": "root-programming-languages-javascript-build-and-packaging",
+          "title": "Build and Packaging",
           "kind": "section",
           "sourceRepo": "sorrycc/awesome-javascript",
           "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#package-managers",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Package Managers"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-component-management",
-          "title": "Component Management",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#component-management",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Component Management"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-loaders",
-          "title": "Loaders",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#loaders",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Loaders"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-transpilers",
-          "title": "Transpilers",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#transpilers",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Transpilers"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-bundlers",
-          "title": "Bundlers",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#bundlers",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Bundlers"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-type-checkers",
-          "title": "Type Checkers",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#type-checkers",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Type Checkers"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-testing-frameworks",
-          "title": "Testing Frameworks",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#testing-frameworks",
+          "url": "https://github.com/sorrycc/awesome-javascript#build-and-packaging",
           "children": [
             {
-              "id": "root-programming-languages-javascript-testing-frameworks-frameworks",
-              "title": "Frameworks",
+              "id": "root-programming-languages-javascript-build-and-packaging-package-managers",
+              "title": "Package Managers",
               "kind": "section",
               "sourceRepo": "sorrycc/awesome-javascript",
               "depth": 2,
-              "url": "https://github.com/sorrycc/awesome-javascript#frameworks",
+              "url": "https://github.com/sorrycc/awesome-javascript#package-managers",
               "children": [],
               "stars": 0,
               "forks": 0,
@@ -22114,18 +21982,18 @@
               "awesome": false,
               "path": [
                 "JavaScript",
-                "Testing Frameworks",
-                "Frameworks"
+                "Build and Packaging",
+                "Package Managers"
               ],
-              "parentId": "root-programming-languages-javascript-testing-frameworks"
+              "parentId": "root-programming-languages-javascript-build-and-packaging"
             },
             {
-              "id": "root-programming-languages-javascript-testing-frameworks-assertion",
-              "title": "Assertion",
+              "id": "root-programming-languages-javascript-build-and-packaging-component-management",
+              "title": "Component Management",
               "kind": "section",
               "sourceRepo": "sorrycc/awesome-javascript",
               "depth": 2,
-              "url": "https://github.com/sorrycc/awesome-javascript#assertion",
+              "url": "https://github.com/sorrycc/awesome-javascript#component-management",
               "children": [],
               "stars": 0,
               "forks": 0,
@@ -22137,13 +22005,197 @@
               "awesome": false,
               "path": [
                 "JavaScript",
-                "Testing Frameworks",
-                "Assertion"
+                "Build and Packaging",
+                "Component Management"
               ],
-              "parentId": "root-programming-languages-javascript-testing-frameworks"
+              "parentId": "root-programming-languages-javascript-build-and-packaging"
             },
             {
-              "id": "root-programming-languages-javascript-testing-frameworks-coverage",
+              "id": "root-programming-languages-javascript-build-and-packaging-loaders",
+              "title": "Loaders",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#loaders",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Build and Packaging",
+                "Loaders"
+              ],
+              "parentId": "root-programming-languages-javascript-build-and-packaging"
+            },
+            {
+              "id": "root-programming-languages-javascript-build-and-packaging-transpilers",
+              "title": "Transpilers",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#transpilers",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Build and Packaging",
+                "Transpilers"
+              ],
+              "parentId": "root-programming-languages-javascript-build-and-packaging"
+            },
+            {
+              "id": "root-programming-languages-javascript-build-and-packaging-bundlers",
+              "title": "Bundlers",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#bundlers",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Build and Packaging",
+                "Bundlers"
+              ],
+              "parentId": "root-programming-languages-javascript-build-and-packaging"
+            },
+            {
+              "id": "root-programming-languages-javascript-build-and-packaging-minimizers",
+              "title": "Minimizers",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#minimizers",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Build and Packaging",
+                "Minimizers"
+              ],
+              "parentId": "root-programming-languages-javascript-build-and-packaging"
+            },
+            {
+              "id": "root-programming-languages-javascript-build-and-packaging-type-checkers",
+              "title": "Type Checkers",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#type-checkers",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Build and Packaging",
+                "Type Checkers"
+              ],
+              "parentId": "root-programming-languages-javascript-build-and-packaging"
+            }
+          ],
+          "stars": 0,
+          "forks": 0,
+          "language": null,
+          "license": null,
+          "topics": [],
+          "updated": null,
+          "pushed": null,
+          "awesome": false,
+          "path": [
+            "JavaScript",
+            "Build and Packaging"
+          ],
+          "parentId": "root-programming-languages-javascript"
+        },
+        {
+          "id": "root-programming-languages-javascript-testing-and-code-quality",
+          "title": "Testing and Code Quality",
+          "kind": "section",
+          "sourceRepo": "sorrycc/awesome-javascript",
+          "depth": 1,
+          "url": "https://github.com/sorrycc/awesome-javascript#testing-and-code-quality",
+          "children": [
+            {
+              "id": "root-programming-languages-javascript-testing-and-code-quality-testing-frameworks",
+              "title": "Testing Frameworks",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#testing-frameworks",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Testing and Code Quality",
+                "Testing Frameworks"
+              ],
+              "parentId": "root-programming-languages-javascript-testing-and-code-quality"
+            },
+            {
+              "id": "root-programming-languages-javascript-testing-and-code-quality-assertions-and-test-utilities",
+              "title": "Assertions and Test Utilities",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#assertions-and-test-utilities",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Testing and Code Quality",
+                "Assertions and Test Utilities"
+              ],
+              "parentId": "root-programming-languages-javascript-testing-and-code-quality"
+            },
+            {
+              "id": "root-programming-languages-javascript-testing-and-code-quality-coverage",
               "title": "Coverage",
               "kind": "section",
               "sourceRepo": "sorrycc/awesome-javascript",
@@ -22160,18 +22212,18 @@
               "awesome": false,
               "path": [
                 "JavaScript",
-                "Testing Frameworks",
+                "Testing and Code Quality",
                 "Coverage"
               ],
-              "parentId": "root-programming-languages-javascript-testing-frameworks"
+              "parentId": "root-programming-languages-javascript-testing-and-code-quality"
             },
             {
-              "id": "root-programming-languages-javascript-testing-frameworks-runner",
-              "title": "Runner",
+              "id": "root-programming-languages-javascript-testing-and-code-quality-test-runners-and-browser-automation",
+              "title": "Test Runners and Browser Automation",
               "kind": "section",
               "sourceRepo": "sorrycc/awesome-javascript",
               "depth": 2,
-              "url": "https://github.com/sorrycc/awesome-javascript#runner",
+              "url": "https://github.com/sorrycc/awesome-javascript#test-runners-and-browser-automation",
               "children": [],
               "stars": 0,
               "forks": 0,
@@ -22183,10 +22235,56 @@
               "awesome": false,
               "path": [
                 "JavaScript",
-                "Testing Frameworks",
-                "Runner"
+                "Testing and Code Quality",
+                "Test Runners and Browser Automation"
               ],
-              "parentId": "root-programming-languages-javascript-testing-frameworks"
+              "parentId": "root-programming-languages-javascript-testing-and-code-quality"
+            },
+            {
+              "id": "root-programming-languages-javascript-testing-and-code-quality-qa-tools",
+              "title": "QA Tools",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#qa-tools",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Testing and Code Quality",
+                "QA Tools"
+              ],
+              "parentId": "root-programming-languages-javascript-testing-and-code-quality"
+            },
+            {
+              "id": "root-programming-languages-javascript-testing-and-code-quality-benchmark",
+              "title": "Benchmark",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#benchmark",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Testing and Code Quality",
+                "Benchmark"
+              ],
+              "parentId": "root-programming-languages-javascript-testing-and-code-quality"
             }
           ],
           "stars": 0,
@@ -22199,18 +22297,180 @@
           "awesome": false,
           "path": [
             "JavaScript",
-            "Testing Frameworks"
+            "Testing and Code Quality"
           ],
           "parentId": "root-programming-languages-javascript"
         },
         {
-          "id": "root-programming-languages-javascript-qa-tools",
-          "title": "QA Tools",
+          "id": "root-programming-languages-javascript-application-development",
+          "title": "Application Development",
           "kind": "section",
           "sourceRepo": "sorrycc/awesome-javascript",
           "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#qa-tools",
-          "children": [],
+          "url": "https://github.com/sorrycc/awesome-javascript#application-development",
+          "children": [
+            {
+              "id": "root-programming-languages-javascript-application-development-mvc-frameworks-and-libraries",
+              "title": "MVC Frameworks and Libraries",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#mvc-frameworks-and-libraries",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Application Development",
+                "MVC Frameworks and Libraries"
+              ],
+              "parentId": "root-programming-languages-javascript-application-development"
+            },
+            {
+              "id": "root-programming-languages-javascript-application-development-node-powered-cms-frameworks",
+              "title": "Node-Powered CMS Frameworks",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#node-powered-cms-frameworks",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Application Development",
+                "Node-Powered CMS Frameworks"
+              ],
+              "parentId": "root-programming-languages-javascript-application-development"
+            },
+            {
+              "id": "root-programming-languages-javascript-application-development-templating-engines",
+              "title": "Templating Engines",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#templating-engines",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Application Development",
+                "Templating Engines"
+              ],
+              "parentId": "root-programming-languages-javascript-application-development"
+            },
+            {
+              "id": "root-programming-languages-javascript-application-development-routing",
+              "title": "Routing",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#routing",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Application Development",
+                "Routing"
+              ],
+              "parentId": "root-programming-languages-javascript-application-development"
+            },
+            {
+              "id": "root-programming-languages-javascript-application-development-streaming",
+              "title": "Streaming",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#streaming",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Application Development",
+                "Streaming"
+              ],
+              "parentId": "root-programming-languages-javascript-application-development"
+            },
+            {
+              "id": "root-programming-languages-javascript-application-development-generators",
+              "title": "Generators",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#generators",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Application Development",
+                "Generators"
+              ],
+              "parentId": "root-programming-languages-javascript-application-development"
+            },
+            {
+              "id": "root-programming-languages-javascript-application-development-game-engines",
+              "title": "Game Engines",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#game-engines",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Application Development",
+                "Game Engines"
+              ],
+              "parentId": "root-programming-languages-javascript-application-development"
+            }
+          ],
           "stars": 0,
           "forks": 0,
           "language": null,
@@ -22221,117 +22481,7 @@
           "awesome": false,
           "path": [
             "JavaScript",
-            "QA Tools"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-mvc-frameworks-and-libraries",
-          "title": "MVC Frameworks and Libraries",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#mvc-frameworks-and-libraries",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "MVC Frameworks and Libraries"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-node-powered-cms-frameworks",
-          "title": "Node-Powered CMS Frameworks",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#node-powered-cms-frameworks",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Node-Powered CMS Frameworks"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-templating-engines",
-          "title": "Templating Engines",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#templating-engines",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Templating Engines"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-game-engines",
-          "title": "Game Engines",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#game-engines",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Game Engines"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-articles-and-posts",
-          "title": "Articles and Posts",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#articles-and-posts",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Articles and Posts"
+            "Application Development"
           ],
           "parentId": "root-programming-languages-javascript"
         },
@@ -22342,7 +22492,77 @@
           "sourceRepo": "sorrycc/awesome-javascript",
           "depth": 1,
           "url": "https://github.com/sorrycc/awesome-javascript#data-visualization",
-          "children": [],
+          "children": [
+            {
+              "id": "root-programming-languages-javascript-data-visualization-timeline",
+              "title": "Timeline",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#timeline",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Data Visualization",
+                "Timeline"
+              ],
+              "parentId": "root-programming-languages-javascript-data-visualization"
+            },
+            {
+              "id": "root-programming-languages-javascript-data-visualization-spreadsheet",
+              "title": "Spreadsheet",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#spreadsheet",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Data Visualization",
+                "Spreadsheet"
+              ],
+              "parentId": "root-programming-languages-javascript-data-visualization"
+            },
+            {
+              "id": "root-programming-languages-javascript-data-visualization-maps",
+              "title": "Maps",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#maps",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Data Visualization",
+                "Maps"
+              ],
+              "parentId": "root-programming-languages-javascript-data-visualization"
+            }
+          ],
           "stars": 0,
           "forks": 0,
           "language": null,
@@ -22354,72 +22574,6 @@
           "path": [
             "JavaScript",
             "Data Visualization"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-timeline",
-          "title": "Timeline",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#timeline",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Timeline"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-spreadsheet",
-          "title": "Spreadsheet",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#spreadsheet",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Spreadsheet"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-editors",
-          "title": "Editors",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#editors",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Editors"
           ],
           "parentId": "root-programming-languages-javascript"
         },
@@ -22446,724 +22600,20 @@
           "parentId": "root-programming-languages-javascript"
         },
         {
-          "id": "root-programming-languages-javascript-files",
-          "title": "Files",
+          "id": "root-programming-languages-javascript-utilities",
+          "title": "Utilities",
           "kind": "section",
           "sourceRepo": "sorrycc/awesome-javascript",
           "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#files",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Files"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-functional-programming",
-          "title": "Functional Programming",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#functional-programming",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Functional Programming"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-reactive-programming",
-          "title": "Reactive Programming",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#reactive-programming",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Reactive Programming"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-data-structure",
-          "title": "Data Structure",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#data-structure",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Data Structure"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-date",
-          "title": "Date",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#date",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Date"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-string",
-          "title": "String",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#string",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "String"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-number",
-          "title": "Number",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#number",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Number"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-storage",
-          "title": "Storage",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#storage",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Storage"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-color",
-          "title": "Color",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#color",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Color"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-i18n-and-l10n",
-          "title": "I18n And L10n",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#i18n-and-l10n",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "I18n And L10n"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-control-flow",
-          "title": "Control Flow",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#control-flow",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Control Flow"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-routing",
-          "title": "Routing",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#routing",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Routing"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-security",
-          "title": "Security",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#security",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Security"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-log",
-          "title": "Log",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#log",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Log"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-regexp",
-          "title": "RegExp",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#regexp",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "RegExp"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-voice-command",
-          "title": "Voice Command",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#voice-command",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Voice Command"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-api",
-          "title": "API",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#api",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "API"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-streaming",
-          "title": "Streaming",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#streaming",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Streaming"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-vision-detection",
-          "title": "Vision Detection",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#vision-detection",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Vision Detection"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-machine-learning",
-          "title": "Machine Learning",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#machine-learning",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Machine Learning"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-browser-detection",
-          "title": "Browser Detection",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#browser-detection",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Browser Detection"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-operating-system",
-          "title": "Operating System",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#operating-system",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Operating System"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-benchmark",
-          "title": "Benchmark",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#benchmark",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Benchmark"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-web-worker",
-          "title": "Web Worker",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#web-worker",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Web Worker"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-code-highlighting",
-          "title": "Code highlighting",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#code-highlighting",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Code highlighting"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-loading-status",
-          "title": "Loading Status",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#loading-status",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Loading Status"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-validation",
-          "title": "Validation",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#validation",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Validation"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-keyboard-wrappers",
-          "title": "Keyboard Wrappers",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#keyboard-wrappers",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Keyboard Wrappers"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-tours-and-guides",
-          "title": "Tours And Guides",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#tours-and-guides",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Tours And Guides"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-notifications",
-          "title": "Notifications",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#notifications",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Notifications"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-sliders",
-          "title": "Sliders",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#sliders",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Sliders"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-range-sliders",
-          "title": "Range Sliders",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#range-sliders",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Range Sliders"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-form-widgets",
-          "title": "Form Widgets",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#form-widgets",
+          "url": "https://github.com/sorrycc/awesome-javascript#utilities",
           "children": [
             {
-              "id": "root-programming-languages-javascript-form-widgets-input",
-              "title": "Input",
+              "id": "root-programming-languages-javascript-utilities-files",
+              "title": "Files",
               "kind": "section",
               "sourceRepo": "sorrycc/awesome-javascript",
               "depth": 2,
-              "url": "https://github.com/sorrycc/awesome-javascript#input",
+              "url": "https://github.com/sorrycc/awesome-javascript#files",
               "children": [],
               "stars": 0,
               "forks": 0,
@@ -23175,18 +22625,18 @@
               "awesome": false,
               "path": [
                 "JavaScript",
-                "Form Widgets",
-                "Input"
+                "Utilities",
+                "Files"
               ],
-              "parentId": "root-programming-languages-javascript-form-widgets"
+              "parentId": "root-programming-languages-javascript-utilities"
             },
             {
-              "id": "root-programming-languages-javascript-form-widgets-calendar",
-              "title": "Calendar",
+              "id": "root-programming-languages-javascript-utilities-functional-programming",
+              "title": "Functional Programming",
               "kind": "section",
               "sourceRepo": "sorrycc/awesome-javascript",
               "depth": 2,
-              "url": "https://github.com/sorrycc/awesome-javascript#calendar",
+              "url": "https://github.com/sorrycc/awesome-javascript#functional-programming",
               "children": [],
               "stars": 0,
               "forks": 0,
@@ -23198,18 +22648,18 @@
               "awesome": false,
               "path": [
                 "JavaScript",
-                "Form Widgets",
-                "Calendar"
+                "Utilities",
+                "Functional Programming"
               ],
-              "parentId": "root-programming-languages-javascript-form-widgets"
+              "parentId": "root-programming-languages-javascript-utilities"
             },
             {
-              "id": "root-programming-languages-javascript-form-widgets-select",
-              "title": "Select",
+              "id": "root-programming-languages-javascript-utilities-reactive-programming",
+              "title": "Reactive Programming",
               "kind": "section",
               "sourceRepo": "sorrycc/awesome-javascript",
               "depth": 2,
-              "url": "https://github.com/sorrycc/awesome-javascript#select",
+              "url": "https://github.com/sorrycc/awesome-javascript#reactive-programming",
               "children": [],
               "stars": 0,
               "forks": 0,
@@ -23221,18 +22671,18 @@
               "awesome": false,
               "path": [
                 "JavaScript",
-                "Form Widgets",
-                "Select"
+                "Utilities",
+                "Reactive Programming"
               ],
-              "parentId": "root-programming-languages-javascript-form-widgets"
+              "parentId": "root-programming-languages-javascript-utilities"
             },
             {
-              "id": "root-programming-languages-javascript-form-widgets-file-uploader",
-              "title": "File Uploader",
+              "id": "root-programming-languages-javascript-utilities-data-structure",
+              "title": "Data Structure",
               "kind": "section",
               "sourceRepo": "sorrycc/awesome-javascript",
               "depth": 2,
-              "url": "https://github.com/sorrycc/awesome-javascript#file-uploader",
+              "url": "https://github.com/sorrycc/awesome-javascript#data-structure",
               "children": [],
               "stars": 0,
               "forks": 0,
@@ -23244,18 +22694,18 @@
               "awesome": false,
               "path": [
                 "JavaScript",
-                "Form Widgets",
-                "File Uploader"
+                "Utilities",
+                "Data Structure"
               ],
-              "parentId": "root-programming-languages-javascript-form-widgets"
+              "parentId": "root-programming-languages-javascript-utilities"
             },
             {
-              "id": "root-programming-languages-javascript-form-widgets-other",
-              "title": "Other",
+              "id": "root-programming-languages-javascript-utilities-date",
+              "title": "Date",
               "kind": "section",
               "sourceRepo": "sorrycc/awesome-javascript",
               "depth": 2,
-              "url": "https://github.com/sorrycc/awesome-javascript#other",
+              "url": "https://github.com/sorrycc/awesome-javascript#date",
               "children": [],
               "stars": 0,
               "forks": 0,
@@ -23267,10 +22717,286 @@
               "awesome": false,
               "path": [
                 "JavaScript",
-                "Form Widgets",
-                "Other"
+                "Utilities",
+                "Date"
               ],
-              "parentId": "root-programming-languages-javascript-form-widgets"
+              "parentId": "root-programming-languages-javascript-utilities"
+            },
+            {
+              "id": "root-programming-languages-javascript-utilities-string",
+              "title": "String",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#string",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Utilities",
+                "String"
+              ],
+              "parentId": "root-programming-languages-javascript-utilities"
+            },
+            {
+              "id": "root-programming-languages-javascript-utilities-number",
+              "title": "Number",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#number",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Utilities",
+                "Number"
+              ],
+              "parentId": "root-programming-languages-javascript-utilities"
+            },
+            {
+              "id": "root-programming-languages-javascript-utilities-storage",
+              "title": "Storage",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#storage",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Utilities",
+                "Storage"
+              ],
+              "parentId": "root-programming-languages-javascript-utilities"
+            },
+            {
+              "id": "root-programming-languages-javascript-utilities-color",
+              "title": "Color",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#color",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Utilities",
+                "Color"
+              ],
+              "parentId": "root-programming-languages-javascript-utilities"
+            },
+            {
+              "id": "root-programming-languages-javascript-utilities-i18n-and-l10n",
+              "title": "i18n And l10n",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#i18n-and-l10n",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Utilities",
+                "i18n And l10n"
+              ],
+              "parentId": "root-programming-languages-javascript-utilities"
+            },
+            {
+              "id": "root-programming-languages-javascript-utilities-control-flow",
+              "title": "Control Flow",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#control-flow",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Utilities",
+                "Control Flow"
+              ],
+              "parentId": "root-programming-languages-javascript-utilities"
+            },
+            {
+              "id": "root-programming-languages-javascript-utilities-security",
+              "title": "Security",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#security",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Utilities",
+                "Security"
+              ],
+              "parentId": "root-programming-languages-javascript-utilities"
+            },
+            {
+              "id": "root-programming-languages-javascript-utilities-log",
+              "title": "Log",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#log",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Utilities",
+                "Log"
+              ],
+              "parentId": "root-programming-languages-javascript-utilities"
+            },
+            {
+              "id": "root-programming-languages-javascript-utilities-regexp",
+              "title": "RegExp",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#regexp",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Utilities",
+                "RegExp"
+              ],
+              "parentId": "root-programming-languages-javascript-utilities"
+            },
+            {
+              "id": "root-programming-languages-javascript-utilities-browser-detection",
+              "title": "Browser Detection",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#browser-detection",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Utilities",
+                "Browser Detection"
+              ],
+              "parentId": "root-programming-languages-javascript-utilities"
+            },
+            {
+              "id": "root-programming-languages-javascript-utilities-operating-system",
+              "title": "Operating System",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#operating-system",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Utilities",
+                "Operating System"
+              ],
+              "parentId": "root-programming-languages-javascript-utilities"
+            },
+            {
+              "id": "root-programming-languages-javascript-utilities-web-worker",
+              "title": "Web Worker",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#web-worker",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Utilities",
+                "Web Worker"
+              ],
+              "parentId": "root-programming-languages-javascript-utilities"
             }
           ],
           "stars": 0,
@@ -23283,18 +23009,134 @@
           "awesome": false,
           "path": [
             "JavaScript",
-            "Form Widgets"
+            "Utilities"
           ],
           "parentId": "root-programming-languages-javascript"
         },
         {
-          "id": "root-programming-languages-javascript-tips",
-          "title": "Tips",
+          "id": "root-programming-languages-javascript-networking-and-data",
+          "title": "Networking and Data",
           "kind": "section",
           "sourceRepo": "sorrycc/awesome-javascript",
           "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#tips",
-          "children": [],
+          "url": "https://github.com/sorrycc/awesome-javascript#networking-and-data",
+          "children": [
+            {
+              "id": "root-programming-languages-javascript-networking-and-data-api",
+              "title": "API",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#api",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Networking and Data",
+                "API"
+              ],
+              "parentId": "root-programming-languages-javascript-networking-and-data"
+            },
+            {
+              "id": "root-programming-languages-javascript-networking-and-data-sdk",
+              "title": "SDK",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#sdk",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Networking and Data",
+                "SDK"
+              ],
+              "parentId": "root-programming-languages-javascript-networking-and-data"
+            },
+            {
+              "id": "root-programming-languages-javascript-networking-and-data-full-text-search",
+              "title": "Full Text Search",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#full-text-search",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Networking and Data",
+                "Full Text Search"
+              ],
+              "parentId": "root-programming-languages-javascript-networking-and-data"
+            },
+            {
+              "id": "root-programming-languages-javascript-networking-and-data-orm",
+              "title": "ORM",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#orm",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Networking and Data",
+                "ORM"
+              ],
+              "parentId": "root-programming-languages-javascript-networking-and-data"
+            },
+            {
+              "id": "root-programming-languages-javascript-networking-and-data-websockets",
+              "title": "WebSockets",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#websockets",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Networking and Data",
+                "WebSockets"
+              ],
+              "parentId": "root-programming-languages-javascript-networking-and-data"
+            }
+          ],
           "stars": 0,
           "forks": 0,
           "language": null,
@@ -23305,18 +23147,88 @@
           "awesome": false,
           "path": [
             "JavaScript",
-            "Tips"
+            "Networking and Data"
           ],
           "parentId": "root-programming-languages-javascript"
         },
         {
-          "id": "root-programming-languages-javascript-modals-and-popups",
-          "title": "Modals and Popups",
+          "id": "root-programming-languages-javascript-machine-learning-and-ai",
+          "title": "Machine Learning and AI",
           "kind": "section",
           "sourceRepo": "sorrycc/awesome-javascript",
           "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#modals-and-popups",
-          "children": [],
+          "url": "https://github.com/sorrycc/awesome-javascript#machine-learning-and-ai",
+          "children": [
+            {
+              "id": "root-programming-languages-javascript-machine-learning-and-ai-machine-learning",
+              "title": "Machine Learning",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#machine-learning",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Machine Learning and AI",
+                "Machine Learning"
+              ],
+              "parentId": "root-programming-languages-javascript-machine-learning-and-ai"
+            },
+            {
+              "id": "root-programming-languages-javascript-machine-learning-and-ai-vision-detection",
+              "title": "Vision Detection",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#vision-detection",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Machine Learning and AI",
+                "Vision Detection"
+              ],
+              "parentId": "root-programming-languages-javascript-machine-learning-and-ai"
+            },
+            {
+              "id": "root-programming-languages-javascript-machine-learning-and-ai-generative-ai",
+              "title": "Generative AI",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#generative-ai",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Machine Learning and AI",
+                "Generative AI"
+              ],
+              "parentId": "root-programming-languages-javascript-machine-learning-and-ai"
+            }
+          ],
           "stars": 0,
           "forks": 0,
           "language": null,
@@ -23327,18 +23239,694 @@
           "awesome": false,
           "path": [
             "JavaScript",
-            "Modals and Popups"
+            "Machine Learning and AI"
           ],
           "parentId": "root-programming-languages-javascript"
         },
         {
-          "id": "root-programming-languages-javascript-scroll",
-          "title": "Scroll",
+          "id": "root-programming-languages-javascript-ui-and-media",
+          "title": "UI and Media",
           "kind": "section",
           "sourceRepo": "sorrycc/awesome-javascript",
           "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#scroll",
-          "children": [],
+          "url": "https://github.com/sorrycc/awesome-javascript#ui-and-media",
+          "children": [
+            {
+              "id": "root-programming-languages-javascript-ui-and-media-editors",
+              "title": "Editors",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#editors",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "UI and Media",
+                "Editors"
+              ],
+              "parentId": "root-programming-languages-javascript-ui-and-media"
+            },
+            {
+              "id": "root-programming-languages-javascript-ui-and-media-code-highlighting",
+              "title": "Code Highlighting",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#code-highlighting",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "UI and Media",
+                "Code Highlighting"
+              ],
+              "parentId": "root-programming-languages-javascript-ui-and-media"
+            },
+            {
+              "id": "root-programming-languages-javascript-ui-and-media-loading-status",
+              "title": "Loading Status",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#loading-status",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "UI and Media",
+                "Loading Status"
+              ],
+              "parentId": "root-programming-languages-javascript-ui-and-media"
+            },
+            {
+              "id": "root-programming-languages-javascript-ui-and-media-validation",
+              "title": "Validation",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#validation",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "UI and Media",
+                "Validation"
+              ],
+              "parentId": "root-programming-languages-javascript-ui-and-media"
+            },
+            {
+              "id": "root-programming-languages-javascript-ui-and-media-keyboard-wrappers",
+              "title": "Keyboard Wrappers",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#keyboard-wrappers",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "UI and Media",
+                "Keyboard Wrappers"
+              ],
+              "parentId": "root-programming-languages-javascript-ui-and-media"
+            },
+            {
+              "id": "root-programming-languages-javascript-ui-and-media-gesture",
+              "title": "Gesture",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#gesture",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "UI and Media",
+                "Gesture"
+              ],
+              "parentId": "root-programming-languages-javascript-ui-and-media"
+            },
+            {
+              "id": "root-programming-languages-javascript-ui-and-media-voice-command",
+              "title": "Voice Command",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#voice-command",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "UI and Media",
+                "Voice Command"
+              ],
+              "parentId": "root-programming-languages-javascript-ui-and-media"
+            },
+            {
+              "id": "root-programming-languages-javascript-ui-and-media-tours-and-guides",
+              "title": "Tours And Guides",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#tours-and-guides",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "UI and Media",
+                "Tours And Guides"
+              ],
+              "parentId": "root-programming-languages-javascript-ui-and-media"
+            },
+            {
+              "id": "root-programming-languages-javascript-ui-and-media-notifications",
+              "title": "Notifications",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#notifications",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "UI and Media",
+                "Notifications"
+              ],
+              "parentId": "root-programming-languages-javascript-ui-and-media"
+            },
+            {
+              "id": "root-programming-languages-javascript-ui-and-media-sliders",
+              "title": "Sliders",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#sliders",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "UI and Media",
+                "Sliders"
+              ],
+              "parentId": "root-programming-languages-javascript-ui-and-media"
+            },
+            {
+              "id": "root-programming-languages-javascript-ui-and-media-range-sliders",
+              "title": "Range Sliders",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#range-sliders",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "UI and Media",
+                "Range Sliders"
+              ],
+              "parentId": "root-programming-languages-javascript-ui-and-media"
+            },
+            {
+              "id": "root-programming-languages-javascript-ui-and-media-form-widgets",
+              "title": "Form Widgets",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#form-widgets",
+              "children": [
+                {
+                  "id": "root-programming-languages-javascript-ui-and-media-form-widgets-input",
+                  "title": "Input",
+                  "kind": "section",
+                  "sourceRepo": "sorrycc/awesome-javascript",
+                  "depth": 3,
+                  "url": "https://github.com/sorrycc/awesome-javascript#input",
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "JavaScript",
+                    "UI and Media",
+                    "Form Widgets",
+                    "Input"
+                  ],
+                  "parentId": "root-programming-languages-javascript-ui-and-media-form-widgets"
+                },
+                {
+                  "id": "root-programming-languages-javascript-ui-and-media-form-widgets-calendar",
+                  "title": "Calendar",
+                  "kind": "section",
+                  "sourceRepo": "sorrycc/awesome-javascript",
+                  "depth": 3,
+                  "url": "https://github.com/sorrycc/awesome-javascript#calendar",
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "JavaScript",
+                    "UI and Media",
+                    "Form Widgets",
+                    "Calendar"
+                  ],
+                  "parentId": "root-programming-languages-javascript-ui-and-media-form-widgets"
+                },
+                {
+                  "id": "root-programming-languages-javascript-ui-and-media-form-widgets-select",
+                  "title": "Select",
+                  "kind": "section",
+                  "sourceRepo": "sorrycc/awesome-javascript",
+                  "depth": 3,
+                  "url": "https://github.com/sorrycc/awesome-javascript#select",
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "JavaScript",
+                    "UI and Media",
+                    "Form Widgets",
+                    "Select"
+                  ],
+                  "parentId": "root-programming-languages-javascript-ui-and-media-form-widgets"
+                },
+                {
+                  "id": "root-programming-languages-javascript-ui-and-media-form-widgets-file-uploader",
+                  "title": "File Uploader",
+                  "kind": "section",
+                  "sourceRepo": "sorrycc/awesome-javascript",
+                  "depth": 3,
+                  "url": "https://github.com/sorrycc/awesome-javascript#file-uploader",
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "JavaScript",
+                    "UI and Media",
+                    "Form Widgets",
+                    "File Uploader"
+                  ],
+                  "parentId": "root-programming-languages-javascript-ui-and-media-form-widgets"
+                },
+                {
+                  "id": "root-programming-languages-javascript-ui-and-media-form-widgets-other",
+                  "title": "Other",
+                  "kind": "section",
+                  "sourceRepo": "sorrycc/awesome-javascript",
+                  "depth": 3,
+                  "url": "https://github.com/sorrycc/awesome-javascript#other",
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "JavaScript",
+                    "UI and Media",
+                    "Form Widgets",
+                    "Other"
+                  ],
+                  "parentId": "root-programming-languages-javascript-ui-and-media-form-widgets"
+                }
+              ],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "UI and Media",
+                "Form Widgets"
+              ],
+              "parentId": "root-programming-languages-javascript-ui-and-media"
+            },
+            {
+              "id": "root-programming-languages-javascript-ui-and-media-tooltips",
+              "title": "Tooltips",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#tooltips",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "UI and Media",
+                "Tooltips"
+              ],
+              "parentId": "root-programming-languages-javascript-ui-and-media"
+            },
+            {
+              "id": "root-programming-languages-javascript-ui-and-media-modals-and-popups",
+              "title": "Modals and Popups",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#modals-and-popups",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "UI and Media",
+                "Modals and Popups"
+              ],
+              "parentId": "root-programming-languages-javascript-ui-and-media"
+            },
+            {
+              "id": "root-programming-languages-javascript-ui-and-media-scroll",
+              "title": "Scroll",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#scroll",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "UI and Media",
+                "Scroll"
+              ],
+              "parentId": "root-programming-languages-javascript-ui-and-media"
+            },
+            {
+              "id": "root-programming-languages-javascript-ui-and-media-menu",
+              "title": "Menu",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#menu",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "UI and Media",
+                "Menu"
+              ],
+              "parentId": "root-programming-languages-javascript-ui-and-media"
+            },
+            {
+              "id": "root-programming-languages-javascript-ui-and-media-table-grid",
+              "title": "Table/Grid",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#table-grid",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "UI and Media",
+                "Table/Grid"
+              ],
+              "parentId": "root-programming-languages-javascript-ui-and-media"
+            },
+            {
+              "id": "root-programming-languages-javascript-ui-and-media-ui-frameworks",
+              "title": "UI Frameworks",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#ui-frameworks",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "UI and Media",
+                "UI Frameworks"
+              ],
+              "parentId": "root-programming-languages-javascript-ui-and-media"
+            },
+            {
+              "id": "root-programming-languages-javascript-ui-and-media-boilerplates",
+              "title": "Boilerplates",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#boilerplates",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "UI and Media",
+                "Boilerplates"
+              ],
+              "parentId": "root-programming-languages-javascript-ui-and-media"
+            },
+            {
+              "id": "root-programming-languages-javascript-ui-and-media-images",
+              "title": "Images",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#images",
+              "children": [
+                {
+                  "id": "root-programming-languages-javascript-ui-and-media-images-image-processing",
+                  "title": "Image Processing",
+                  "kind": "section",
+                  "sourceRepo": "sorrycc/awesome-javascript",
+                  "depth": 3,
+                  "url": "https://github.com/sorrycc/awesome-javascript#image-processing",
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "JavaScript",
+                    "UI and Media",
+                    "Images",
+                    "Image Processing"
+                  ],
+                  "parentId": "root-programming-languages-javascript-ui-and-media-images"
+                }
+              ],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "UI and Media",
+                "Images"
+              ],
+              "parentId": "root-programming-languages-javascript-ui-and-media"
+            },
+            {
+              "id": "root-programming-languages-javascript-ui-and-media-video-audio",
+              "title": "Video/Audio",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#video-audio",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "UI and Media",
+                "Video/Audio"
+              ],
+              "parentId": "root-programming-languages-javascript-ui-and-media"
+            },
+            {
+              "id": "root-programming-languages-javascript-ui-and-media-typography",
+              "title": "Typography",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#typography",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "UI and Media",
+                "Typography"
+              ],
+              "parentId": "root-programming-languages-javascript-ui-and-media"
+            },
+            {
+              "id": "root-programming-languages-javascript-ui-and-media-animations",
+              "title": "Animations",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#animations",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "UI and Media",
+                "Animations"
+              ],
+              "parentId": "root-programming-languages-javascript-ui-and-media"
+            }
+          ],
           "stars": 0,
           "forks": 0,
           "language": null,
@@ -23349,403 +23937,7 @@
           "awesome": false,
           "path": [
             "JavaScript",
-            "Scroll"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-menu",
-          "title": "Menu",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#menu",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Menu"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-table-grid",
-          "title": "Table/Grid",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#table-grid",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Table/Grid"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-frameworks",
-          "title": "Frameworks",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#frameworks",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Frameworks"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-boilerplates",
-          "title": "Boilerplates",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#boilerplates",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Boilerplates"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-images",
-          "title": "Images",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#images",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Images"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-gesture",
-          "title": "Gesture",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#gesture",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Gesture"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-maps",
-          "title": "Maps",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#maps",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Maps"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-video-audio",
-          "title": "Video/Audio",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#video-audio",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Video/Audio"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-typography",
-          "title": "Typography",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#typography",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Typography"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-animations",
-          "title": "Animations",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#animations",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Animations"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-image-processing",
-          "title": "Image Processing",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#image-processing",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Image Processing"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-es6",
-          "title": "ES6",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#es6",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "ES6"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-generators",
-          "title": "Generators",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#generators",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Generators"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-sdk",
-          "title": "SDK",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#sdk",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "SDK"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-full-text-search",
-          "title": "Full Text Search",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#full-text-search",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Full Text Search"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-orm",
-          "title": "ORM",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#orm",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "ORM"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-websockets",
-          "title": "WebSockets",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#websockets",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "WebSockets"
-          ],
-          "parentId": "root-programming-languages-javascript"
-        },
-        {
-          "id": "root-programming-languages-javascript-generative-ai",
-          "title": "Generative AI",
-          "kind": "section",
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "depth": 1,
-          "url": "https://github.com/sorrycc/awesome-javascript#generative-ai",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "JavaScript",
-            "Generative AI"
+            "UI and Media"
           ],
           "parentId": "root-programming-languages-javascript"
         },
@@ -23770,15 +23962,107 @@
             "Misc"
           ],
           "parentId": "root-programming-languages-javascript"
+        },
+        {
+          "id": "root-programming-languages-javascript-learning-and-references",
+          "title": "Learning and References",
+          "kind": "section",
+          "sourceRepo": "sorrycc/awesome-javascript",
+          "depth": 1,
+          "url": "https://github.com/sorrycc/awesome-javascript#learning-and-references",
+          "children": [
+            {
+              "id": "root-programming-languages-javascript-learning-and-references-es6",
+              "title": "ES6",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#es6",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Learning and References",
+                "ES6"
+              ],
+              "parentId": "root-programming-languages-javascript-learning-and-references"
+            },
+            {
+              "id": "root-programming-languages-javascript-learning-and-references-worth-reading",
+              "title": "Worth Reading",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#worth-reading",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Learning and References",
+                "Worth Reading"
+              ],
+              "parentId": "root-programming-languages-javascript-learning-and-references"
+            },
+            {
+              "id": "root-programming-languages-javascript-learning-and-references-other-awesome-lists",
+              "title": "Other Awesome Lists",
+              "kind": "section",
+              "sourceRepo": "sorrycc/awesome-javascript",
+              "depth": 2,
+              "url": "https://github.com/sorrycc/awesome-javascript#other-awesome-lists",
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "JavaScript",
+                "Learning and References",
+                "Other Awesome Lists"
+              ],
+              "parentId": "root-programming-languages-javascript-learning-and-references"
+            }
+          ],
+          "stars": 0,
+          "forks": 0,
+          "language": null,
+          "license": null,
+          "topics": [],
+          "updated": null,
+          "pushed": null,
+          "awesome": false,
+          "path": [
+            "JavaScript",
+            "Learning and References"
+          ],
+          "parentId": "root-programming-languages-javascript"
         }
       ],
-      "stars": 35035,
-      "forks": 4611,
+      "stars": 35032,
+      "forks": 4618,
       "language": null,
       "license": null,
       "topics": [],
-      "updated": "2026-11-29T08:27:08Z",
-      "pushed": "2026-11-26T22:27:20Z",
+      "updated": "2026-12-06T09:45:43Z",
+      "pushed": "2026-12-03T21:38:29Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -23818,7 +24102,7 @@
             "swift",
             "swift-education"
           ],
-          "updated": "2026-11-26T20:13:37Z",
+          "updated": "2026-12-06T01:41:55Z",
           "pushed": "2018-07-01T21:46:06Z",
           "awesome": true,
           "readmeStatus": "empty",
@@ -24506,7 +24790,7 @@
               "parentId": "root-programming-languages-swift-playgrounds"
             }
           ],
-          "stars": 4394,
+          "stars": 4395,
           "forks": 344,
           "language": "Swift",
           "license": "NOASSERTION",
@@ -24523,7 +24807,7 @@
             "swift3",
             "swift4"
           ],
-          "updated": "2026-11-17T16:29:51Z",
+          "updated": "2026-12-05T12:11:46Z",
           "pushed": "2026-04-02T08:35:32Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -27886,8 +28170,8 @@
           "parentId": "root-programming-languages-swift"
         }
       ],
-      "stars": 26408,
-      "forks": 3161,
+      "stars": 26411,
+      "forks": 3167,
       "language": "Ruby",
       "license": "CC0-1.0",
       "topics": [
@@ -27905,7 +28189,7 @@
         "swift-language",
         "swift-library"
       ],
-      "updated": "2026-11-29T09:10:37Z",
+      "updated": "2026-12-06T08:45:23Z",
       "pushed": "2026-11-11T14:39:24Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -28190,7 +28474,7 @@
               "parentId": "root-programming-languages-python-asyncio"
             }
           ],
-          "stars": 5168,
+          "stars": 5173,
           "forks": 362,
           "language": null,
           "license": "NOASSERTION",
@@ -28203,7 +28487,7 @@
             "python",
             "python-asyncio"
           ],
-          "updated": "2026-11-29T03:04:31Z",
+          "updated": "2026-12-06T01:42:23Z",
           "pushed": "2025-12-01T14:19:00Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -28751,8 +29035,8 @@
               "parentId": "root-programming-languages-python-scientific-audio"
             }
           ],
-          "stars": 1724,
-          "forks": 193,
+          "stars": 1726,
+          "forks": 194,
           "language": null,
           "license": null,
           "topics": [
@@ -28760,7 +29044,7 @@
             "awesome-list",
             "python"
           ],
-          "updated": "2026-11-29T06:57:34Z",
+          "updated": "2026-12-02T23:01:59Z",
           "pushed": "2026-09-11T14:01:38Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -33003,7 +33287,7 @@
               "parentId": "root-programming-languages-python-circuitpython"
             }
           ],
-          "stars": 749,
+          "stars": 750,
           "forks": 76,
           "language": null,
           "license": null,
@@ -33017,7 +33301,7 @@
             "micropython",
             "python"
           ],
-          "updated": "2026-11-19T20:53:27Z",
+          "updated": "2026-12-02T23:02:03Z",
           "pushed": "2026-11-13T15:58:10Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -34238,8 +34522,8 @@
               "parentId": "root-programming-languages-python-data-science"
             }
           ],
-          "stars": 3663,
-          "forks": 468,
+          "stars": 3668,
+          "forks": 475,
           "language": null,
           "license": "CC-BY-4.0",
           "topics": [
@@ -34255,7 +34539,7 @@
             "scikit-learn",
             "statistics"
           ],
-          "updated": "2026-11-28T08:15:34Z",
+          "updated": "2026-12-05T15:42:07Z",
           "pushed": "2026-04-13T07:15:05Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -35822,34 +36106,6 @@
                       "parentId": "root-programming-languages-python-typing-tools-linters"
                     },
                     {
-                      "id": "root-programming-languages-python-typing-tools-linters-flake8-type-ignore",
-                      "title": "flake8-type-ignore",
-                      "kind": "link",
-                      "repo": "",
-                      "url": "https://gitlab.com/jonafato/flake8-type-ignore/",
-                      "description": "flake8 plugin to disallow type: ignore comments in your typed Python code.",
-                      "external": true,
-                      "sourceRepo": "typeddjango/awesome-python-typing",
-                      "depth": 4,
-                      "children": [],
-                      "stars": 0,
-                      "forks": 0,
-                      "language": null,
-                      "license": null,
-                      "topics": [],
-                      "updated": null,
-                      "pushed": null,
-                      "awesome": false,
-                      "path": [
-                        "Python",
-                        "Typing",
-                        "Tools",
-                        "Linters",
-                        "flake8-type-ignore"
-                      ],
-                      "parentId": "root-programming-languages-python-typing-tools-linters"
-                    },
-                    {
                       "id": "root-programming-languages-python-typing-tools-linters-wemake-python-styleguide",
                       "title": "wemake-python-styleguide",
                       "kind": "repo",
@@ -36208,34 +36464,6 @@
                       "parentId": "root-programming-languages-python-typing-tools-working-with-types"
                     },
                     {
-                      "id": "root-programming-languages-python-typing-tools-working-with-types-retype",
-                      "title": "retype",
-                      "kind": "repo",
-                      "repo": "ambv/retype",
-                      "url": "https://github.com/ambv/retype",
-                      "description": "Another tool to apply stubs to code.",
-                      "external": false,
-                      "sourceRepo": "typeddjango/awesome-python-typing",
-                      "depth": 4,
-                      "children": [],
-                      "stars": 0,
-                      "forks": 0,
-                      "language": null,
-                      "license": null,
-                      "topics": [],
-                      "updated": null,
-                      "pushed": null,
-                      "awesome": false,
-                      "path": [
-                        "Python",
-                        "Typing",
-                        "Tools",
-                        "Working with types",
-                        "retype"
-                      ],
-                      "parentId": "root-programming-languages-python-typing-tools-working-with-types"
-                    },
-                    {
                       "id": "root-programming-languages-python-typing-tools-working-with-types-typeforce",
                       "title": "typeforce",
                       "kind": "repo",
@@ -36316,6 +36544,34 @@
                         "Tools",
                         "Working with types",
                         "typing-inspect"
+                      ],
+                      "parentId": "root-programming-languages-python-typing-tools-working-with-types"
+                    },
+                    {
+                      "id": "root-programming-languages-python-typing-tools-working-with-types-mypyprimer",
+                      "title": "mypyprimer",
+                      "kind": "repo",
+                      "repo": "hauntsaninja/mypy_primer",
+                      "url": "https://github.com/hauntsaninja/mypy_primer",
+                      "description": "Run Python type checkers over millions of lines of code.",
+                      "external": false,
+                      "sourceRepo": "typeddjango/awesome-python-typing",
+                      "depth": 4,
+                      "children": [],
+                      "stars": 0,
+                      "forks": 0,
+                      "language": null,
+                      "license": null,
+                      "topics": [],
+                      "updated": null,
+                      "pushed": null,
+                      "awesome": false,
+                      "path": [
+                        "Python",
+                        "Typing",
+                        "Tools",
+                        "Working with types",
+                        "mypyprimer"
                       ],
                       "parentId": "root-programming-languages-python-typing-tools-working-with-types"
                     }
@@ -38136,8 +38392,8 @@
                   "sourceRepo": "typeddjango/awesome-python-typing",
                   "depth": 3,
                   "children": [],
-                  "stars": 337836,
-                  "forks": 29161,
+                  "stars": 338247,
+                  "forks": 29194,
                   "language": "Python",
                   "license": "NOASSERTION",
                   "topics": [
@@ -38148,8 +38404,8 @@
                     "python-libraries",
                     "python-tools"
                   ],
-                  "updated": "2026-11-29T09:53:38Z",
-                  "pushed": "2026-11-28T23:04:26Z",
+                  "updated": "2026-12-06T09:43:54Z",
+                  "pushed": "2026-12-05T17:10:40Z",
                   "awesome": true,
                   "path": [
                     "Python",
@@ -38230,7 +38486,7 @@
               "parentId": "root-programming-languages-python-typing"
             }
           ],
-          "stars": 1993,
+          "stars": 1992,
           "forks": 81,
           "language": null,
           "license": "CC-BY-SA-4.0",
@@ -38246,8 +38502,8 @@
             "python-stubs",
             "python-types"
           ],
-          "updated": "2026-11-28T12:56:21Z",
-          "pushed": "2026-11-27T09:29:02Z",
+          "updated": "2026-12-03T14:28:04Z",
+          "pushed": "2026-12-05T19:56:15Z",
           "awesome": true,
           "readmeStatus": "expanded",
           "path": [
@@ -41941,8 +42197,8 @@
               "parentId": "root-programming-languages-python-micropython"
             }
           ],
-          "stars": 1818,
-          "forks": 223,
+          "stars": 1819,
+          "forks": 224,
           "language": "HTML",
           "license": "CC0-1.0",
           "topics": [
@@ -41951,7 +42207,7 @@
             "collection",
             "micropython"
           ],
-          "updated": "2026-11-21T04:57:47Z",
+          "updated": "2026-12-02T23:02:20Z",
           "pushed": "2026-11-20T23:12:52Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -47057,7 +47313,7 @@
                           "sourceRepo": "vinta/awesome-python",
                           "depth": 5,
                           "children": [],
-                          "stars": 12815,
+                          "stars": 12814,
                           "forks": 1564,
                           "language": null,
                           "license": "CC0-1.0",
@@ -47068,7 +47324,7 @@
                             "flask-resources",
                             "python"
                           ],
-                          "updated": "2026-11-29T09:14:43Z",
+                          "updated": "2026-12-06T05:21:14Z",
                           "pushed": "2026-08-17T02:06:31Z",
                           "awesome": true,
                           "path": [
@@ -47121,7 +47377,7 @@
                           "sourceRepo": "vinta/awesome-python",
                           "depth": 5,
                           "children": [],
-                          "stars": 11314,
+                          "stars": 11317,
                           "forks": 1485,
                           "language": "Python",
                           "license": "CC0-1.0",
@@ -47130,7 +47386,7 @@
                             "awesome-list",
                             "django"
                           ],
-                          "updated": "2026-11-29T09:16:03Z",
+                          "updated": "2026-12-06T05:31:24Z",
                           "pushed": "2026-10-26T01:53:37Z",
                           "awesome": true,
                           "path": [
@@ -49854,8 +50110,8 @@
                           "sourceRepo": "vinta/awesome-python",
                           "depth": 5,
                           "children": [],
-                          "stars": 3073,
-                          "forks": 166,
+                          "stars": 3072,
+                          "forks": 169,
                           "language": "Python",
                           "license": null,
                           "topics": [
@@ -49868,7 +50124,7 @@
                             "rdbms",
                             "sqlalchemy"
                           ],
-                          "updated": "2026-11-28T14:17:57Z",
+                          "updated": "2026-12-06T06:29:20Z",
                           "pushed": "2026-06-08T08:36:57Z",
                           "awesome": true,
                           "path": [
@@ -54038,8 +54294,8 @@
                       "sourceRepo": "vinta/awesome-python",
                       "depth": 4,
                       "children": [],
-                      "stars": 4703,
-                      "forks": 474,
+                      "stars": 4705,
+                      "forks": 475,
                       "language": null,
                       "license": "CC-BY-SA-4.0",
                       "topics": [
@@ -54057,8 +54313,8 @@
                         "python",
                         "visualization"
                       ],
-                      "updated": "2026-11-26T00:38:43Z",
-                      "pushed": "2026-11-29T04:00:06Z",
+                      "updated": "2026-12-06T01:42:45Z",
+                      "pushed": "2026-12-06T04:20:11Z",
                       "awesome": true,
                       "path": [
                         "Python",
@@ -54522,7 +54778,7 @@
                             "python"
                           ],
                           "updated": "2026-11-25T11:34:12Z",
-                          "pushed": "2026-10-18T10:54:57Z",
+                          "pushed": "2026-12-05T18:41:02Z",
                           "awesome": true,
                           "path": [
                             "Python",
@@ -54907,7 +55163,7 @@
                           "depth": 5,
                           "children": [],
                           "stars": 582,
-                          "forks": 73,
+                          "forks": 74,
                           "language": null,
                           "license": null,
                           "topics": [
@@ -63499,7 +63755,7 @@
                           "sourceRepo": "vinta/awesome-python",
                           "depth": 5,
                           "children": [],
-                          "stars": 5168,
+                          "stars": 5173,
                           "forks": 362,
                           "language": null,
                           "license": "NOASSERTION",
@@ -63512,7 +63768,7 @@
                             "python",
                             "python-asyncio"
                           ],
-                          "updated": "2026-11-29T03:04:31Z",
+                          "updated": "2026-12-06T01:42:23Z",
                           "pushed": "2025-12-01T14:19:00Z",
                           "awesome": true,
                           "path": [
@@ -66273,8 +66529,8 @@
           "parentId": "root-programming-languages-python"
         }
       ],
-      "stars": 337836,
-      "forks": 29161,
+      "stars": 338247,
+      "forks": 29194,
       "language": "Python",
       "license": "NOASSERTION",
       "topics": [
@@ -66285,8 +66541,8 @@
         "python-libraries",
         "python-tools"
       ],
-      "updated": "2026-11-29T09:53:38Z",
-      "pushed": "2026-11-28T23:04:26Z",
+      "updated": "2026-12-06T09:43:54Z",
+      "pushed": "2026-12-05T17:10:40Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -67744,7 +68000,7 @@
               "parentId": "root-programming-languages-rust-pest"
             }
           ],
-          "stars": 158,
+          "stars": 159,
           "forks": 14,
           "language": null,
           "license": "CC0-1.0",
@@ -67758,7 +68014,7 @@
             "pest",
             "rust"
           ],
-          "updated": "2026-11-26T22:31:41Z",
+          "updated": "2026-12-05T11:57:20Z",
           "pushed": "2026-08-08T11:20:07Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -70395,16 +70651,16 @@
           "parentId": "root-programming-languages-rust"
         }
       ],
-      "stars": 60908,
-      "forks": 3859,
+      "stars": 61128,
+      "forks": 3896,
       "language": "Rust",
       "license": "CC0-1.0",
       "topics": [
         "awesome",
         "rust"
       ],
-      "updated": "2026-11-29T09:30:55Z",
-      "pushed": "2026-11-29T09:32:02Z",
+      "updated": "2026-12-06T09:46:16Z",
+      "pushed": "2026-12-06T09:40:14Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -71328,12 +71584,12 @@
           "parentId": "root-programming-languages-haskell"
         }
       ],
-      "stars": 3275,
+      "stars": 3274,
       "forks": 173,
       "language": "Python",
       "license": null,
       "topics": [],
-      "updated": "2026-11-27T12:25:08Z",
+      "updated": "2026-12-01T11:13:27Z",
       "pushed": "2026-08-03T08:39:39Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -89539,6 +89795,33 @@
                   "parentId": "root-programming-languages-go-database-database-tools"
                 },
                 {
+                  "id": "root-programming-languages-go-database-database-tools-redis-gunyu",
+                  "title": "redis-GunYu",
+                  "kind": "repo",
+                  "repo": "mgtv-tech/redis-gunyu",
+                  "url": "https://github.com/mgtv-tech/redis-gunyu",
+                  "description": "Redis data management tool for real-time synchronization, migration, backup, and RDB parsing/restore with cluster and bidirectional sync support.",
+                  "external": false,
+                  "sourceRepo": "avelino/awesome-go",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Go",
+                    "Database",
+                    "Database Tools",
+                    "redis-GunYu"
+                  ],
+                  "parentId": "root-programming-languages-go-database-database-tools"
+                },
+                {
                   "id": "root-programming-languages-go-database-database-tools-rwdb",
                   "title": "rwdb",
                   "kind": "repo",
@@ -97478,6 +97761,32 @@
               "parentId": "root-programming-languages-go-file-handling"
             },
             {
+              "id": "root-programming-languages-go-file-handling-go-ignore",
+              "title": "go-ignore",
+              "kind": "repo",
+              "repo": "sriram-pr/go-ignore",
+              "url": "https://github.com/sriram-pr/go-ignore",
+              "description": "Match paths against .gitignore rules and walk a tree the way git does, checked against git check-ignore.",
+              "external": false,
+              "sourceRepo": "avelino/awesome-go",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Go",
+                "File Handling",
+                "go-ignore"
+              ],
+              "parentId": "root-programming-languages-go-file-handling"
+            },
+            {
               "id": "root-programming-languages-go-file-handling-go-wkhtmltopdf",
               "title": "go-wkhtmltopdf",
               "kind": "repo",
@@ -99884,6 +100193,32 @@
               "parentId": "root-programming-languages-go-game-development"
             },
             {
+              "id": "root-programming-languages-go-game-development-geometry",
+              "title": "geometry",
+              "kind": "repo",
+              "repo": "gravitton/geometry",
+              "url": "https://github.com/gravitton/geometry",
+              "description": "Generic, cross-platform deterministic 2D geometry: shapes, paths, collisions and raycasts.",
+              "external": false,
+              "sourceRepo": "avelino/awesome-go",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Go",
+                "Game Development",
+                "geometry"
+              ],
+              "parentId": "root-programming-languages-go-game-development"
+            },
+            {
               "id": "root-programming-languages-go-game-development-go-astar",
               "title": "go-astar",
               "kind": "repo",
@@ -99932,6 +100267,32 @@
                 "Go",
                 "Game Development",
                 "go-sdl2"
+              ],
+              "parentId": "root-programming-languages-go-game-development"
+            },
+            {
+              "id": "root-programming-languages-go-game-development-go-sdl3",
+              "title": "go-sdl3",
+              "kind": "repo",
+              "repo": "zyko0/go-sdl3",
+              "url": "https://github.com/zyko0/go-sdl3",
+              "description": "Go bindings for SDL3.",
+              "external": false,
+              "sourceRepo": "avelino/awesome-go",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Go",
+                "Game Development",
+                "go-sdl3"
               ],
               "parentId": "root-programming-languages-go-game-development"
             },
@@ -100040,32 +100401,6 @@
               "parentId": "root-programming-languages-go-game-development"
             },
             {
-              "id": "root-programming-languages-go-game-development-gonet",
-              "title": "gonet",
-              "kind": "repo",
-              "repo": "xtaci/gonet",
-              "url": "https://github.com/xtaci/gonet",
-              "description": "Game server skeleton implemented with golang.",
-              "external": false,
-              "sourceRepo": "avelino/awesome-go",
-              "depth": 2,
-              "children": [],
-              "stars": 0,
-              "forks": 0,
-              "language": null,
-              "license": null,
-              "topics": [],
-              "updated": null,
-              "pushed": null,
-              "awesome": false,
-              "path": [
-                "Go",
-                "Game Development",
-                "gonet"
-              ],
-              "parentId": "root-programming-languages-go-game-development"
-            },
-            {
               "id": "root-programming-languages-go-game-development-goworld",
               "title": "goworld",
               "kind": "repo",
@@ -100092,6 +100427,32 @@
               "parentId": "root-programming-languages-go-game-development"
             },
             {
+              "id": "root-programming-languages-go-game-development-gravitton-grid",
+              "title": "gravitton/grid",
+              "kind": "repo",
+              "repo": "gravitton/grid",
+              "url": "https://github.com/gravitton/grid",
+              "description": "Generic 2D grids: rectangular, isometric and hexagonal, with sight and pathfinding.",
+              "external": false,
+              "sourceRepo": "avelino/awesome-go",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Go",
+                "Game Development",
+                "gravitton/grid"
+              ],
+              "parentId": "root-programming-languages-go-game-development"
+            },
+            {
               "id": "root-programming-languages-go-game-development-grid",
               "title": "grid",
               "kind": "repo",
@@ -100114,6 +100475,32 @@
                 "Go",
                 "Game Development",
                 "grid"
+              ],
+              "parentId": "root-programming-languages-go-game-development"
+            },
+            {
+              "id": "root-programming-languages-go-game-development-hexagon",
+              "title": "hexagon",
+              "kind": "repo",
+              "repo": "gravitton/hexagon",
+              "url": "https://github.com/gravitton/hexagon",
+              "description": "Hexagonal grid math: coordinates, ranges, lines and field of view.",
+              "external": false,
+              "sourceRepo": "avelino/awesome-go",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Go",
+                "Game Development",
+                "hexagon"
               ],
               "parentId": "root-programming-languages-go-game-development"
             },
@@ -125726,8 +126113,8 @@
               "id": "root-programming-languages-go-security-y509",
               "title": "y509",
               "kind": "repo",
-              "repo": "kanywst/y509",
-              "url": "https://github.com/kanywst/y509",
+              "repo": "dyokto/y509",
+              "url": "https://github.com/dyokto/y509",
               "description": "TUI for X.509 certificate chains that reports whether a chain verifies and, separately, whether a server served it correctly.",
               "external": false,
               "sourceRepo": "avelino/awesome-go",
@@ -133435,6 +133822,33 @@
                   "parentId": "root-programming-languages-go-text-processing-utility-miscellaneous"
                 },
                 {
+                  "id": "root-programming-languages-go-text-processing-utility-miscellaneous-slop-chop",
+                  "title": "slop-chop",
+                  "kind": "repo",
+                  "repo": "dcadolph/slop-chop",
+                  "url": "https://github.com/dcadolph/slop-chop",
+                  "description": "Deterministic linter that flags and strips AI writing tells such as em dashes, stock phrases, and filler words.",
+                  "external": false,
+                  "sourceRepo": "avelino/awesome-go",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Go",
+                    "Text Processing",
+                    "Utility/Miscellaneous",
+                    "slop-chop"
+                  ],
+                  "parentId": "root-programming-languages-go-text-processing-utility-miscellaneous"
+                },
+                {
                   "id": "root-programming-languages-go-text-processing-utility-miscellaneous-tysug",
                   "title": "TySug",
                   "kind": "repo",
@@ -139766,6 +140180,32 @@
               "parentId": "root-programming-languages-go-utilities"
             },
             {
+              "id": "root-programming-languages-go-utilities-miro-cli",
+              "title": "miro-cli",
+              "kind": "repo",
+              "repo": "olgasafonova/miro-cli",
+              "url": "https://github.com/olgasafonova/miro-cli",
+              "description": "CLI for the Miro REST API with JSON output, dry-run mode, and a local SQLite mirror for offline board search.",
+              "external": false,
+              "sourceRepo": "avelino/awesome-go",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Go",
+                "Utilities",
+                "miro-cli"
+              ],
+              "parentId": "root-programming-languages-go-utilities"
+            },
+            {
               "id": "root-programming-languages-go-utilities-moldova",
               "title": "moldova",
               "kind": "repo",
@@ -144689,6 +145129,62 @@
                         "Middlewares",
                         "Actual middlewares",
                         "go-fault"
+                      ],
+                      "parentId": "root-programming-languages-go-web-frameworks-middlewares-actual-middlewares"
+                    },
+                    {
+                      "id": "root-programming-languages-go-web-frameworks-middlewares-actual-middlewares-gorl",
+                      "title": "gorl",
+                      "kind": "repo",
+                      "repo": "alirizaaynaci/gorl",
+                      "url": "https://github.com/alirizaaynaci/gorl",
+                      "description": "Modular rate limiter with in-memory and atomic Redis Lua backends, four algorithms, and HTTP/Gin/Fiber/Echo middleware.",
+                      "external": false,
+                      "sourceRepo": "avelino/awesome-go",
+                      "depth": 4,
+                      "children": [],
+                      "stars": 0,
+                      "forks": 0,
+                      "language": null,
+                      "license": null,
+                      "topics": [],
+                      "updated": null,
+                      "pushed": null,
+                      "awesome": false,
+                      "path": [
+                        "Go",
+                        "Web Frameworks",
+                        "Middlewares",
+                        "Actual middlewares",
+                        "gorl"
+                      ],
+                      "parentId": "root-programming-languages-go-web-frameworks-middlewares-actual-middlewares"
+                    },
+                    {
+                      "id": "root-programming-languages-go-web-frameworks-middlewares-actual-middlewares-kazrl",
+                      "title": "kazrl",
+                      "kind": "repo",
+                      "repo": "makennsky/kazrl",
+                      "url": "https://github.com/makennsky/kazrl",
+                      "description": "Zero-dependency rate limiter with token bucket, leaky bucket and sliding window algorithms, middleware for net/http, Chi, Gin, Echo and Fiber, and an optional Redis backend.",
+                      "external": false,
+                      "sourceRepo": "avelino/awesome-go",
+                      "depth": 4,
+                      "children": [],
+                      "stars": 0,
+                      "forks": 0,
+                      "language": null,
+                      "license": null,
+                      "topics": [],
+                      "updated": null,
+                      "pushed": null,
+                      "awesome": false,
+                      "path": [
+                        "Go",
+                        "Web Frameworks",
+                        "Middlewares",
+                        "Actual middlewares",
+                        "kazrl"
                       ],
                       "parentId": "root-programming-languages-go-web-frameworks-middlewares-actual-middlewares"
                     },
@@ -152166,6 +152662,33 @@
                   "parentId": "root-programming-languages-go-software-packages-devops-tools"
                 },
                 {
+                  "id": "root-programming-languages-go-software-packages-devops-tools-sgh-cli",
+                  "title": "sgh-cli",
+                  "kind": "repo",
+                  "repo": "pradyb/sgh-cli",
+                  "url": "https://github.com/pradyb/sgh-cli",
+                  "description": "CLI for bulk GitHub operations (branches, tags, pull requests, workflow runs, branch protection) across an entire organization.",
+                  "external": false,
+                  "sourceRepo": "avelino/awesome-go",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Go",
+                    "Software Packages",
+                    "DevOps Tools",
+                    "sgh-cli"
+                  ],
+                  "parentId": "root-programming-languages-go-software-packages-devops-tools"
+                },
+                {
                   "id": "root-programming-languages-go-software-packages-devops-tools-sigma",
                   "title": "sigma",
                   "kind": "repo",
@@ -154319,6 +154842,33 @@
                     "Software Packages",
                     "Other Software",
                     "nes"
+                  ],
+                  "parentId": "root-programming-languages-go-software-packages-other-software"
+                },
+                {
+                  "id": "root-programming-languages-go-software-packages-other-software-network-doctor",
+                  "title": "network-doctor",
+                  "kind": "repo",
+                  "repo": "heymaikol/network-doctor",
+                  "url": "https://github.com/heymaikol/network-doctor",
+                  "description": "Cross-platform terminal application for diagnosing DNS, TCP, TLS, HTTP, proxy, and path-MTU failures.",
+                  "external": false,
+                  "sourceRepo": "avelino/awesome-go",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Go",
+                    "Software Packages",
+                    "Other Software",
+                    "network-doctor"
                   ],
                   "parentId": "root-programming-languages-go-software-packages-other-software"
                 },
@@ -159591,7 +160141,7 @@
               "depth": 2,
               "children": [],
               "stars": 524,
-              "forks": 27,
+              "forks": 29,
               "language": null,
               "license": "MIT",
               "topics": [],
@@ -159616,8 +160166,8 @@
               "sourceRepo": "avelino/awesome-go",
               "depth": 2,
               "children": [],
-              "stars": 51325,
-              "forks": 5021,
+              "stars": 51596,
+              "forks": 5068,
               "language": null,
               "license": null,
               "topics": [
@@ -159625,7 +160175,7 @@
                 "awesome-list",
                 "list"
               ],
-              "updated": "2026-11-29T09:42:09Z",
+              "updated": "2026-12-06T09:45:39Z",
               "pushed": "2026-09-21T15:00:51Z",
               "awesome": true,
               "path": [
@@ -159646,12 +160196,12 @@
               "sourceRepo": "avelino/awesome-go",
               "depth": 2,
               "children": [],
-              "stars": 33814,
-              "forks": 3595,
+              "stars": 33827,
+              "forks": 3594,
               "language": "Ruby",
               "license": null,
               "topics": [],
-              "updated": "2026-11-29T09:42:46Z",
+              "updated": "2026-12-05T11:23:49Z",
               "pushed": "2024-06-02T22:46:41Z",
               "awesome": true,
               "path": [
@@ -161046,6 +161596,33 @@
                   "parentId": "root-programming-languages-go-websites-tutorials"
                 },
                 {
+                  "id": "root-programming-languages-go-websites-tutorials-golang-bootcamp",
+                  "title": "golang-bootcamp",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://academy.vivasoftltd.com/en/course-overview/golang-bootcamp",
+                  "description": "Free, self-paced Go course in English with practice problems and a REST API project.",
+                  "external": true,
+                  "sourceRepo": "avelino/awesome-go",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Go",
+                    "Websites",
+                    "Tutorials",
+                    "golang-bootcamp"
+                  ],
+                  "parentId": "root-programming-languages-go-websites-tutorials"
+                },
+                {
                   "id": "root-programming-languages-go-websites-tutorials-golang-examples",
                   "title": "golang-examples",
                   "kind": "repo",
@@ -161857,8 +162434,8 @@
           "parentId": "root-programming-languages-go"
         }
       ],
-      "stars": 196611,
-      "forks": 13783,
+      "stars": 197788,
+      "forks": 13823,
       "language": "Go",
       "license": "MIT",
       "topics": [
@@ -161869,8 +162446,8 @@
         "golang-library",
         "hacktoberfest"
       ],
-      "updated": "2026-11-29T09:53:33Z",
-      "pushed": "2026-11-28T11:51:08Z",
+      "updated": "2026-12-06T09:44:52Z",
+      "pushed": "2026-12-04T12:39:21Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -163345,7 +163922,7 @@
           "parentId": "root-programming-languages-scala"
         }
       ],
-      "stars": 9269,
+      "stars": 9272,
       "forks": 1254,
       "language": "Python",
       "license": "Apache-2.0",
@@ -163356,7 +163933,7 @@
         "scala-library",
         "scalajs"
       ],
-      "updated": "2026-11-29T00:16:47Z",
+      "updated": "2026-12-06T01:39:35Z",
       "pushed": "2024-09-20T08:21:10Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -165885,8 +166462,8 @@
           "parentId": "root-programming-languages-ruby"
         }
       ],
-      "stars": 14192,
-      "forks": 1763,
+      "stars": 14194,
+      "forks": 1765,
       "language": null,
       "license": null,
       "topics": [
@@ -165897,8 +166474,8 @@
         "ruby",
         "ruby-libraries"
       ],
-      "updated": "2026-11-29T09:13:52Z",
-      "pushed": "2026-11-17T08:46:42Z",
+      "updated": "2026-12-06T05:18:37Z",
+      "pushed": "2026-12-03T11:38:07Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -167152,7 +167729,7 @@
           "parentId": "root-programming-languages-clojure"
         }
       ],
-      "stars": 2854,
+      "stars": 2855,
       "forks": 216,
       "language": "Clojure",
       "license": null,
@@ -167161,7 +167738,7 @@
         "clojure",
         "hacktoberfest"
       ],
-      "updated": "2026-11-24T14:09:50Z",
+      "updated": "2026-12-05T21:32:19Z",
       "pushed": "2026-11-27T09:13:01Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -174003,12 +174580,12 @@
           "parentId": "root-programming-languages-elixir"
         }
       ],
-      "stars": 13165,
-      "forks": 1192,
+      "stars": 13162,
+      "forks": 1194,
       "language": "Elixir",
       "license": "MIT",
       "topics": [],
-      "updated": "2026-11-26T21:39:11Z",
+      "updated": "2026-12-05T14:23:44Z",
       "pushed": "2025-10-12T18:06:13Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -175111,8 +175688,8 @@
           "parentId": "root-programming-languages-elm"
         }
       ],
-      "stars": 3698,
-      "forks": 219,
+      "stars": 3697,
+      "forks": 220,
       "language": null,
       "license": null,
       "topics": [
@@ -175125,7 +175702,7 @@
         "elm-tutorial",
         "elm-videos"
       ],
-      "updated": "2026-11-26T01:56:39Z",
+      "updated": "2026-11-29T18:18:19Z",
       "pushed": "2026-07-21T04:46:24Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -178510,7 +179087,7 @@
                       "sourceRepo": "lewisjellis/awesome-lua",
                       "depth": 4,
                       "children": [],
-                      "stars": 4576,
+                      "stars": 4579,
                       "forks": 249,
                       "language": "PowerShell",
                       "license": "CC0-1.0",
@@ -178521,7 +179098,7 @@
                         "love2d",
                         "lua"
                       ],
-                      "updated": "2026-11-28T08:50:37Z",
+                      "updated": "2026-12-06T01:43:18Z",
                       "pushed": "2026-09-26T21:02:34Z",
                       "awesome": true,
                       "path": [
@@ -179323,12 +179900,12 @@
                   "sourceRepo": "lewisjellis/awesome-lua",
                   "depth": 3,
                   "children": [],
-                  "stars": 2478,
+                  "stars": 2479,
                   "forks": 261,
                   "language": null,
                   "license": null,
                   "topics": [],
-                  "updated": "2026-11-16T13:15:53Z",
+                  "updated": "2026-11-30T07:34:05Z",
                   "pushed": "2026-05-26T11:49:23Z",
                   "awesome": true,
                   "path": [
@@ -183251,12 +183828,12 @@
           "parentId": "root-programming-languages-lua"
         }
       ],
-      "stars": 4598,
-      "forks": 350,
+      "stars": 4600,
+      "forks": 349,
       "language": null,
       "license": null,
       "topics": [],
-      "updated": "2026-11-26T08:17:06Z",
+      "updated": "2026-12-05T00:28:00Z",
       "pushed": "2024-08-11T17:32:00Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -184861,8 +185438,8 @@
           "parentId": "root-programming-languages-c-c"
         }
       ],
-      "stars": 74681,
-      "forks": 8366,
+      "stars": 74794,
+      "forks": 8370,
       "language": null,
       "license": "MIT",
       "topics": [
@@ -184879,8 +185456,8 @@
         "programming-tutorial",
         "resources"
       ],
-      "updated": "2026-11-29T09:07:30Z",
-      "pushed": "2026-11-20T04:55:36Z",
+      "updated": "2026-12-06T04:53:01Z",
+      "pushed": "2026-12-06T02:07:24Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -185454,8 +186031,8 @@
                       "sourceRepo": "iamericfletcher/awesome-r-learning-resources",
                       "depth": 4,
                       "children": [],
-                      "stars": 876,
-                      "forks": 146,
+                      "stars": 874,
+                      "forks": 145,
                       "language": "R",
                       "license": "CC0-1.0",
                       "topics": [
@@ -185465,7 +186042,7 @@
                         "rstudio",
                         "shiny"
                       ],
-                      "updated": "2026-11-21T19:07:38Z",
+                      "updated": "2026-12-04T08:21:27Z",
                       "pushed": "2022-10-07T09:07:26Z",
                       "awesome": true,
                       "path": [
@@ -185846,7 +186423,7 @@
                       "sourceRepo": "iamericfletcher/awesome-r-learning-resources",
                       "depth": 4,
                       "children": [],
-                      "stars": 1763,
+                      "stars": 1762,
                       "forks": 179,
                       "language": null,
                       "license": null,
@@ -185857,7 +186434,7 @@
                         "ggplot2-themes",
                         "scales"
                       ],
-                      "updated": "2026-11-21T13:25:37Z",
+                      "updated": "2026-12-06T06:38:32Z",
                       "pushed": "2026-11-12T14:08:13Z",
                       "awesome": true,
                       "path": [
@@ -189179,7 +189756,7 @@
               "parentId": "root-programming-languages-r-learning"
             }
           ],
-          "stars": 669,
+          "stars": 668,
           "forks": 106,
           "language": null,
           "license": "CC0-1.0",
@@ -189191,7 +189768,7 @@
             "r",
             "resources"
           ],
-          "updated": "2026-11-19T21:55:41Z",
+          "updated": "2026-12-06T06:27:27Z",
           "pushed": "2026-11-18T17:49:51Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -190178,7 +190755,7 @@
           "parentId": "root-programming-languages-r"
         }
       ],
-      "stars": 6546,
+      "stars": 6547,
       "forks": 1509,
       "language": "R",
       "license": null,
@@ -190191,7 +190768,7 @@
         "r",
         "rstats"
       ],
-      "updated": "2026-11-25T19:10:16Z",
+      "updated": "2026-12-06T06:24:34Z",
       "pushed": "2025-09-18T16:46:19Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -191294,14 +191871,14 @@
           "parentId": "root-programming-languages-d"
         }
       ],
-      "stars": 770,
+      "stars": 771,
       "forks": 100,
       "language": "D",
       "license": null,
       "topics": [
         "dlang"
       ],
-      "updated": "2026-11-19T19:17:00Z",
+      "updated": "2026-12-02T10:07:05Z",
       "pushed": "2026-11-05T18:22:45Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -193520,7 +194097,7 @@
               "parentId": "root-programming-languages-common-lisp-learning"
             }
           ],
-          "stars": 248,
+          "stars": 251,
           "forks": 14,
           "language": null,
           "license": "CC-BY-4.0",
@@ -193529,7 +194106,7 @@
             "awesome-list",
             "common-lisp"
           ],
-          "updated": "2026-11-13T06:00:53Z",
+          "updated": "2026-12-06T08:13:04Z",
           "pushed": "2023-10-04T12:25:11Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -193570,6 +194147,32 @@
                 "Common Lisp",
                 "Agents",
                 "https://autolith.rocks/"
+              ],
+              "parentId": "root-programming-languages-common-lisp-agents"
+            },
+            {
+              "id": "root-programming-languages-common-lisp-agents-https-nodecode-ai",
+              "title": "https://nodecode.ai/",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "codyreichert/awesome-cl",
+              "depth": 3,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Common Lisp",
+                "Agents",
+                "https://nodecode.ai/"
               ],
               "parentId": "root-programming-languages-common-lisp-agents"
             }
@@ -194751,6 +195354,32 @@
                 "Common Lisp",
                 "Tree-sitter grammars",
                 "for differences with specialization-store and fast-generic-functions, see its README."
+              ],
+              "parentId": "root-programming-languages-common-lisp-tree-sitter-grammars"
+            },
+            {
+              "id": "root-programming-languages-common-lisp-tree-sitter-grammars-loop-continue",
+              "title": "loop-continue",
+              "kind": "repo",
+              "repo": "gleefre/loop-continue",
+              "url": "https://github.com/gleefre/loop-continue",
+              "description": "the well known \"continue\" keyword for loop, as well as tag and go. Supports multiple implementations. Apache2.0.",
+              "external": false,
+              "sourceRepo": "codyreichert/awesome-cl",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Common Lisp",
+                "Tree-sitter grammars",
+                "loop-continue"
               ],
               "parentId": "root-programming-languages-common-lisp-tree-sitter-grammars"
             }
@@ -197461,8 +198090,8 @@
         "lisp",
         "quicklisp"
       ],
-      "updated": "2026-11-28T12:39:20Z",
-      "pushed": "2026-11-24T14:33:00Z",
+      "updated": "2026-12-05T13:37:44Z",
+      "pushed": "2026-12-05T17:35:27Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -198703,12 +199332,12 @@
           "parentId": "root-programming-languages-perl"
         }
       ],
-      "stars": 713,
+      "stars": 714,
       "forks": 105,
       "language": "Perl",
       "license": "MIT",
       "topics": [],
-      "updated": "2026-11-22T17:08:05Z",
+      "updated": "2026-12-02T13:16:00Z",
       "pushed": "2024-08-07T13:32:26Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -199303,7 +199932,7 @@
           "parentId": "root-programming-languages-groovy"
         }
       ],
-      "stars": 744,
+      "stars": 745,
       "forks": 101,
       "language": "Groovy",
       "license": "MIT",
@@ -199313,7 +199942,7 @@
         "language",
         "list"
       ],
-      "updated": "2026-11-02T11:12:08Z",
+      "updated": "2026-11-29T18:31:47Z",
       "pushed": "2024-10-26T11:25:42Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -199885,7 +200514,7 @@
         }
       ],
       "stars": 2506,
-      "forks": 236,
+      "forks": 240,
       "language": null,
       "license": null,
       "topics": [
@@ -199937,8 +200566,8 @@
               "sourceRepo": "sindresorhus/awesome",
               "depth": 3,
               "children": [],
-              "stars": 444,
-              "forks": 18,
+              "stars": 447,
+              "forks": 17,
               "language": "Java",
               "license": "CC0-1.0",
               "topics": [
@@ -199963,7 +200592,7 @@
                 "samsung",
                 "symbian"
               ],
-              "updated": "2026-11-21T22:32:00Z",
+              "updated": "2026-12-01T08:01:22Z",
               "pushed": "2026-11-15T13:22:15Z",
               "awesome": true,
               "path": [
@@ -200479,15 +201108,15 @@
           "parentId": "root-programming-languages-java"
         }
       ],
-      "stars": 49672,
-      "forks": 7757,
+      "stars": 49711,
+      "forks": 7769,
       "language": null,
       "license": "CC-BY-SA-4.0",
       "topics": [
         "awesome",
         "awesome-list"
       ],
-      "updated": "2026-11-29T09:08:31Z",
+      "updated": "2026-12-06T05:02:22Z",
       "pushed": "2026-09-23T10:50:49Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -212056,7 +212685,7 @@
           "parentId": "root-programming-languages-ocaml"
         }
       ],
-      "stars": 3138,
+      "stars": 3141,
       "forks": 176,
       "language": null,
       "license": null,
@@ -212066,7 +212695,7 @@
         "programming-language",
         "resources"
       ],
-      "updated": "2026-11-26T15:51:37Z",
+      "updated": "2026-12-02T07:23:43Z",
       "pushed": "2026-10-23T13:51:53Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -219926,8 +220555,8 @@
           "parentId": "root-programming-languages-php"
         }
       ],
-      "stars": 32818,
-      "forks": 5120,
+      "stars": 32823,
+      "forks": 5117,
       "language": null,
       "license": "WTFPL",
       "topics": [
@@ -219939,7 +220568,7 @@
         "php-installation",
         "php-library"
       ],
-      "updated": "2026-11-29T09:09:22Z",
+      "updated": "2026-12-06T05:07:07Z",
       "pushed": "2026-10-30T20:46:41Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -222081,8 +222710,8 @@
           "parentId": "root-programming-languages-pascal"
         }
       ],
-      "stars": 2101,
-      "forks": 412,
+      "stars": 2105,
+      "forks": 413,
       "language": "Pascal",
       "license": "CC0-1.0",
       "topics": [
@@ -222094,7 +222723,7 @@
         "list",
         "pascal-language"
       ],
-      "updated": "2026-11-25T06:14:20Z",
+      "updated": "2026-12-05T21:51:57Z",
       "pushed": "2026-02-27T16:04:57Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -223457,12 +224086,12 @@
           "parentId": "root-programming-languages-autohotkey"
         }
       ],
-      "stars": 3126,
+      "stars": 3128,
       "forks": 290,
       "language": null,
       "license": null,
       "topics": [],
-      "updated": "2026-11-28T23:36:26Z",
+      "updated": "2026-12-02T15:16:47Z",
       "pushed": "2026-10-15T08:27:06Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -232247,7 +232876,7 @@
           "parentId": "root-programming-languages-autoit"
         }
       ],
-      "stars": 928,
+      "stars": 926,
       "forks": 166,
       "language": null,
       "license": null,
@@ -232261,7 +232890,7 @@
         "scripting-language",
         "udf"
       ],
-      "updated": "2026-11-19T19:41:52Z",
+      "updated": "2026-12-04T21:09:53Z",
       "pushed": "2022-08-21T12:04:57Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -233602,8 +234231,8 @@
           "parentId": "root-programming-languages-crystal"
         }
       ],
-      "stars": 3576,
-      "forks": 333,
+      "stars": 3575,
+      "forks": 332,
       "language": "Crystal",
       "license": "MIT",
       "topics": [
@@ -233613,7 +234242,7 @@
         "list",
         "shards"
       ],
-      "updated": "2026-11-23T12:04:50Z",
+      "updated": "2026-12-05T03:15:32Z",
       "pushed": "2026-11-23T07:52:15Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -233810,8 +234439,8 @@
           "parentId": "root-programming-languages-cmake"
         }
       ],
-      "stars": 5454,
-      "forks": 488,
+      "stars": 5456,
+      "forks": 489,
       "language": null,
       "license": "NOASSERTION",
       "topics": [
@@ -233825,7 +234454,7 @@
         "cmake-toolchains",
         "list"
       ],
-      "updated": "2026-11-28T11:52:30Z",
+      "updated": "2026-12-06T01:42:08Z",
       "pushed": "2026-08-13T12:16:11Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -250227,7 +250856,7 @@
           "parentId": "root-programming-languages-ada-spark"
         }
       ],
-      "stars": 879,
+      "stars": 883,
       "forks": 90,
       "language": null,
       "license": "CC0-1.0",
@@ -250244,7 +250873,7 @@
         "spark",
         "spark-ada"
       ],
-      "updated": "2026-11-25T23:22:16Z",
+      "updated": "2026-12-05T07:29:20Z",
       "pushed": "2026-11-14T21:52:01Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -262880,6 +263509,33 @@
               "url": "https://github.com/vlang/awesome-v#command-line",
               "children": [
                 {
+                  "id": "root-programming-languages-v-applications-command-line-amber",
+                  "title": "amber",
+                  "kind": "repo",
+                  "repo": "elliotchance/amber",
+                  "url": "https://github.com/elliotchance/amber",
+                  "description": "A deduplicating, versioned backup tool that compresses, verifies and restores every file to any moment in time.",
+                  "external": false,
+                  "sourceRepo": "vlang/awesome-v",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "V",
+                    "Applications",
+                    "Command-line",
+                    "amber"
+                  ],
+                  "parentId": "root-programming-languages-v-applications-command-line"
+                },
+                {
                   "id": "root-programming-languages-v-applications-command-line-crepl",
                   "title": "crepl",
                   "kind": "repo",
@@ -266046,6 +266702,33 @@
                     "Libraries",
                     "Command line interface (CLI) / Terminal / Shell",
                     "lol"
+                  ],
+                  "parentId": "root-programming-languages-v-libraries-command-line-interface-cli-terminal-shell"
+                },
+                {
+                  "id": "root-programming-languages-v-libraries-command-line-interface-cli-terminal-shell-libghostty-v",
+                  "title": "libghostty-v",
+                  "kind": "repo",
+                  "repo": "delta456/libghostty-v",
+                  "url": "https://github.com/delta456/libghostty-v",
+                  "description": "V bindings for libghostty-vt.",
+                  "external": false,
+                  "sourceRepo": "vlang/awesome-v",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "V",
+                    "Libraries",
+                    "Command line interface (CLI) / Terminal / Shell",
+                    "libghostty-v"
                   ],
                   "parentId": "root-programming-languages-v-libraries-command-line-interface-cli-terminal-shell"
                 },
@@ -271858,7 +272541,7 @@
           "parentId": "root-programming-languages-v"
         }
       ],
-      "stars": 2126,
+      "stars": 2130,
       "forks": 146,
       "language": null,
       "license": "CC0-1.0",
@@ -271867,8 +272550,8 @@
         "awesome-list",
         "v"
       ],
-      "updated": "2026-11-25T18:16:48Z",
-      "pushed": "2026-11-13T06:27:44Z",
+      "updated": "2026-12-06T02:28:56Z",
+      "pushed": "2026-12-01T20:21:34Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -276733,8 +277416,8 @@
           "parentId": "root-programming-languages-esolangs"
         }
       ],
-      "stars": 607,
-      "forks": 48,
+      "stars": 608,
+      "forks": 49,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -276744,7 +277427,7 @@
         "esoteric",
         "list"
       ],
-      "updated": "2026-11-03T11:43:24Z",
+      "updated": "2026-12-02T09:06:15Z",
       "pushed": "2026-09-29T16:06:08Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -283728,8 +284411,8 @@
           "parentId": "root-programming-languages-vba"
         }
       ],
-      "stars": 653,
-      "forks": 73,
+      "stars": 650,
+      "forks": 74,
       "language": null,
       "license": "NOASSERTION",
       "topics": [
@@ -283740,7 +284423,7 @@
         "visual-basic-6",
         "visual-basic-for-applications"
       ],
-      "updated": "2026-11-24T18:19:56Z",
+      "updated": "2026-12-03T10:30:33Z",
       "pushed": "2026-11-25T12:01:18Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -289472,8 +290155,8 @@
                   "sourceRepo": "fsprojects/awesome-fsharp",
                   "depth": 3,
                   "children": [],
-                  "stars": 21742,
-                  "forks": 2995,
+                  "stars": 21755,
+                  "forks": 3000,
                   "language": null,
                   "license": "CC0-1.0",
                   "topics": [
@@ -289484,7 +290167,7 @@
                     "dotnet",
                     "fsharp"
                   ],
-                  "updated": "2026-11-29T09:11:10Z",
+                  "updated": "2026-12-06T05:13:02Z",
                   "pushed": "2026-03-26T05:16:53Z",
                   "awesome": true,
                   "path": [
@@ -290112,8 +290795,8 @@
           "parentId": "root-programming-languages-f"
         }
       ],
-      "stars": 1441,
-      "forks": 104,
+      "stars": 1443,
+      "forks": 105,
       "language": "F#",
       "license": "CC0-1.0",
       "topics": [
@@ -290122,7 +290805,7 @@
         "dotnet",
         "fsharp"
       ],
-      "updated": "2026-11-21T01:05:56Z",
+      "updated": "2026-12-02T05:29:24Z",
       "pushed": "2026-11-07T15:40:11Z",
       "awesome": true,
       "readmeStatus": "expanded",

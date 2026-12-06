@@ -311,8 +311,8 @@
           "parentId": "root-media-fonts"
         }
       ],
-      "stars": 2115,
-      "forks": 1046,
+      "stars": 2119,
+      "forks": 1050,
       "language": null,
       "license": null,
       "topics": [
@@ -325,8 +325,8 @@
         "list",
         "programming-fonts"
       ],
-      "updated": "2026-11-27T12:37:40Z",
-      "pushed": "2026-11-29T08:32:45Z",
+      "updated": "2026-12-05T17:44:48Z",
+      "pushed": "2026-12-02T10:33:39Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -885,8 +885,8 @@
           "parentId": "root-media-stock-resources"
         }
       ],
-      "stars": 14894,
-      "forks": 844,
+      "stars": 14914,
+      "forks": 846,
       "language": "Ruby",
       "license": "CC0-1.0",
       "topics": [
@@ -905,7 +905,7 @@
         "templates",
         "weather-icons"
       ],
-      "updated": "2026-11-29T09:13:15Z",
+      "updated": "2026-12-06T05:17:10Z",
       "pushed": "2026-02-11T22:01:53Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -2829,8 +2829,8 @@
           "parentId": "root-media-gif"
         }
       ],
-      "stars": 703,
-      "forks": 74,
+      "stars": 704,
+      "forks": 75,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -2838,7 +2838,7 @@
         "awesome-list",
         "gif"
       ],
-      "updated": "2026-11-25T10:25:06Z",
+      "updated": "2026-11-29T22:25:39Z",
       "pushed": "2026-10-19T09:47:56Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -4274,12 +4274,12 @@
           "parentId": "root-media-open-source-documents"
         }
       ],
-      "stars": 2381,
+      "stars": 2384,
       "forks": 165,
       "language": null,
       "license": "NOASSERTION",
       "topics": [],
-      "updated": "2026-11-27T12:40:39Z",
+      "updated": "2026-12-04T19:15:08Z",
       "pushed": "2026-09-19T03:08:38Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -9677,12 +9677,12 @@
           "parentId": "root-media-audio-visualization"
         }
       ],
-      "stars": 5119,
-      "forks": 367,
+      "stars": 5121,
+      "forks": 373,
       "language": "Shell",
       "license": null,
       "topics": [],
-      "updated": "2026-11-28T20:10:18Z",
+      "updated": "2026-12-05T21:10:08Z",
       "pushed": "2026-08-13T14:34:10Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -10319,7 +10319,7 @@
           "parentId": "root-media-broadcasting"
         }
       ],
-      "stars": 1805,
+      "stars": 1808,
       "forks": 237,
       "language": null,
       "license": "NOASSERTION",
@@ -10328,7 +10328,7 @@
         "broadcast",
         "broadcasting"
       ],
-      "updated": "2026-11-27T06:14:08Z",
+      "updated": "2026-12-06T03:46:34Z",
       "pushed": "2026-09-30T08:39:41Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -11941,6 +11941,60 @@
                     "Tessarium"
                   ],
                   "parentId": "root-media-pixel-art-tools-editors"
+                },
+                {
+                  "id": "root-media-pixel-art-tools-editors-gribble",
+                  "title": "Gribble",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://gribble.app",
+                  "description": "Free with cloud upgrades. Cross-platform on web, Android and iOS with sync, pixel UI and community features.",
+                  "external": true,
+                  "sourceRepo": "siilwyn/awesome-pixel-art",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Pixel Art",
+                    "Tools",
+                    "Editors",
+                    "Gribble"
+                  ],
+                  "parentId": "root-media-pixel-art-tools-editors"
+                },
+                {
+                  "id": "root-media-pixel-art-tools-editors-pixlove",
+                  "title": "Pixlove",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://pixlove.org/",
+                  "description": "Free, works in the browser and as an offline PWA. Layers, animation and text layers, plus a community gallery and challenges.",
+                  "external": true,
+                  "sourceRepo": "siilwyn/awesome-pixel-art",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Pixel Art",
+                    "Tools",
+                    "Editors",
+                    "Pixlove"
+                  ],
+                  "parentId": "root-media-pixel-art-tools-editors"
                 }
               ],
               "stars": 0,
@@ -12106,8 +12160,8 @@
           "parentId": "root-media-pixel-art"
         }
       ],
-      "stars": 1296,
-      "forks": 71,
+      "stars": 1301,
+      "forks": 76,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -12115,8 +12169,8 @@
         "hacktoberfest",
         "pixel-art"
       ],
-      "updated": "2026-11-29T06:12:19Z",
-      "pushed": "2026-10-01T15:51:50Z",
+      "updated": "2026-12-06T01:35:11Z",
+      "pushed": "2026-12-03T10:55:06Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -12685,6 +12739,32 @@
                 "lottie-render"
               ],
               "parentId": "root-media-ffmpeg-javascript"
+            },
+            {
+              "id": "root-media-ffmpeg-javascript-hyperframes",
+              "title": "HyperFrames",
+              "kind": "repo",
+              "repo": "heygen-com/hyperframes",
+              "url": "https://github.com/heygen-com/hyperframes",
+              "description": "Open-source AI video editor and framework that renders HTML, CSS and JavaScript animations to MP4 by seeking each frame in headless Chrome and encoding with FFmpeg.",
+              "external": false,
+              "sourceRepo": "transitive-bullshit/awesome-ffmpeg",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "FFmpeg",
+                "JavaScript",
+                "HyperFrames"
+              ],
+              "parentId": "root-media-ffmpeg-javascript"
             }
           ],
           "stars": 0,
@@ -13129,7 +13209,7 @@
         }
       ],
       "stars": 1202,
-      "forks": 101,
+      "forks": 104,
       "language": null,
       "license": null,
       "topics": [
@@ -13138,8 +13218,8 @@
         "ffmpeg",
         "fluent-ffmpeg"
       ],
-      "updated": "2026-11-25T10:24:42Z",
-      "pushed": "2026-09-18T02:53:31Z",
+      "updated": "2026-12-04T08:27:28Z",
+      "pushed": "2026-12-01T06:16:11Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -13463,8 +13543,8 @@
               "sourceRepo": "notlmn/awesome-icons",
               "depth": 2,
               "children": [],
-              "stars": 77062,
-              "forks": 12140,
+              "stars": 77075,
+              "forks": 12132,
               "language": "JavaScript",
               "license": "NOASSERTION",
               "topics": [
@@ -13476,7 +13556,7 @@
                 "svg-sprites",
                 "webfont"
               ],
-              "updated": "2026-11-29T05:14:56Z",
+              "updated": "2026-12-06T09:10:49Z",
               "pushed": "2026-07-15T18:15:53Z",
               "awesome": true,
               "path": [
@@ -14587,8 +14667,8 @@
           "parentId": "root-media-icons"
         }
       ],
-      "stars": 1035,
-      "forks": 79,
+      "stars": 1037,
+      "forks": 84,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -14599,7 +14679,7 @@
         "icons",
         "logo"
       ],
-      "updated": "2026-11-28T00:39:55Z",
+      "updated": "2026-12-03T18:06:19Z",
       "pushed": "2026-10-12T14:22:49Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -16455,7 +16535,7 @@
               "sourceRepo": "stingalleman/awesome-audiovisual",
               "depth": 2,
               "children": [],
-              "stars": 1808,
+              "stars": 1810,
               "forks": 106,
               "language": "Makefile",
               "license": "NOASSERTION",
@@ -16472,8 +16552,8 @@
                 "video",
                 "vst"
               ],
-              "updated": "2026-11-25T23:21:02Z",
-              "pushed": "2026-11-28T12:21:26Z",
+              "updated": "2026-12-04T09:29:01Z",
+              "pushed": "2026-11-29T22:58:56Z",
               "awesome": true,
               "path": [
                 "Audiovisual",
@@ -16855,8 +16935,8 @@
           "parentId": "root-media-audiovisual"
         }
       ],
-      "stars": 277,
-      "forks": 33,
+      "stars": 278,
+      "forks": 34,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -16867,7 +16947,7 @@
         "dmx",
         "video-processing"
       ],
-      "updated": "2026-11-25T10:26:05Z",
+      "updated": "2026-12-01T12:13:19Z",
       "pushed": "2026-07-21T21:01:32Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -18346,7 +18426,7 @@
           "parentId": "root-media-vlc"
         }
       ],
-      "stars": 315,
+      "stars": 316,
       "forks": 12,
       "language": null,
       "license": "CC0-1.0",
@@ -18358,7 +18438,7 @@
         "videolan",
         "vlc"
       ],
-      "updated": "2026-11-27T16:41:54Z",
+      "updated": "2026-11-30T02:25:58Z",
       "pushed": "2026-11-12T08:30:39Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -19248,7 +19328,7 @@
           "parentId": "root-media-audio-over-ip"
         }
       ],
-      "stars": 164,
+      "stars": 165,
       "forks": 11,
       "language": null,
       "license": "CC0-1.0",
@@ -19263,7 +19343,7 @@
         "network",
         "smpte-2110"
       ],
-      "updated": "2026-11-28T10:14:55Z",
+      "updated": "2026-12-01T14:20:45Z",
       "pushed": "2026-10-02T14:31:08Z",
       "awesome": true,
       "readmeStatus": "expanded",

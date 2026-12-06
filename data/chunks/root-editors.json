@@ -2231,6 +2231,32 @@
               "parentId": "root-editors-neovim-lsp"
             },
             {
+              "id": "root-editors-neovim-lsp-sontungexpt-mason-scout",
+              "title": "sontungexpt/mason-scout",
+              "kind": "repo",
+              "repo": "sontungexpt/mason-scout",
+              "url": "https://github.com/sontungexpt/mason-scout",
+              "description": "Discover and get recommendations for Mason packages based on your development workflow.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "LSP",
+                "sontungexpt/mason-scout"
+              ],
+              "parentId": "root-editors-neovim-lsp"
+            },
+            {
               "id": "root-editors-neovim-lsp-senal-d-a-gunaratna-swapson-nvim",
               "title": "Senal-D-A-Gunaratna/swapson.nvim",
               "kind": "repo",
@@ -11865,6 +11891,32 @@
                 "Dev-Addict/FloatingFile.nvim"
               ],
               "parentId": "root-editors-neovim-file-explorer"
+            },
+            {
+              "id": "root-editors-neovim-file-explorer-987poiuytrewq-direct-nvim",
+              "title": "987poiuytrewq/direct.nvim",
+              "kind": "repo",
+              "repo": "987poiuytrewq/direct.nvim",
+              "url": "https://github.com/987poiuytrewq/direct.nvim",
+              "description": "Edit directory listings as text, with inline trees, on-disk undo/redo and built-in Git integration.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "File Explorer",
+                "987poiuytrewq/direct.nvim"
+              ],
+              "parentId": "root-editors-neovim-file-explorer"
             }
           ],
           "stars": 0,
@@ -18723,6 +18775,33 @@
                     "Erl-koenig/theme-hub.nvim"
                   ],
                   "parentId": "root-editors-neovim-colorscheme-colorscheme-switchers"
+                },
+                {
+                  "id": "root-editors-neovim-colorscheme-colorscheme-switchers-christian-sc26-rex-theme-nvim",
+                  "title": "Christian-SC26/rex-theme.nvim",
+                  "kind": "repo",
+                  "repo": "christian-sc26/rex-theme.nvim",
+                  "url": "https://github.com/christian-sc26/rex-theme.nvim",
+                  "description": "Two-way colorscheme sync with the Rex terminal on macOS, with separate dark and light themes and every Rex theme available as a colorscheme.",
+                  "external": false,
+                  "sourceRepo": "rockerboo/awesome-neovim",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Neovim",
+                    "Colorscheme",
+                    "Colorscheme Switchers",
+                    "Christian-SC26/rex-theme.nvim"
+                  ],
+                  "parentId": "root-editors-neovim-colorscheme-colorscheme-switchers"
                 }
               ],
               "stars": 0,
@@ -23873,6 +23952,32 @@
               "parentId": "root-editors-neovim-utility"
             },
             {
+              "id": "root-editors-neovim-utility-tariksucu-converter-studio-nvim",
+              "title": "tariksucu/converter-studio.nvim",
+              "kind": "repo",
+              "repo": "tariksucu/converter-studio.nvim",
+              "url": "https://github.com/tariksucu/converter-studio.nvim",
+              "description": "Convert the current file to another format with your locally installed tools or through the Converter Studio desktop app or cloud.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "Utility",
+                "tariksucu/converter-studio.nvim"
+              ],
+              "parentId": "root-editors-neovim-utility"
+            },
+            {
               "id": "root-editors-neovim-utility-csv-files",
               "title": "CSV Files",
               "kind": "section",
@@ -23985,6 +24090,33 @@
                     "Utility",
                     "CSV Files",
                     "hat0uma/csvview.nvim"
+                  ],
+                  "parentId": "root-editors-neovim-utility-csv-files"
+                },
+                {
+                  "id": "root-editors-neovim-utility-csv-files-ga2631-csvsql-nvim",
+                  "title": "ga2631/csvsql.nvim",
+                  "kind": "repo",
+                  "repo": "ga2631/csvsql.nvim",
+                  "url": "https://github.com/ga2631/csvsql.nvim",
+                  "description": "Read-only, live-updating CSV/TSV table viewer with full SQL querying powered by DuckDB.",
+                  "external": false,
+                  "sourceRepo": "rockerboo/awesome-neovim",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Neovim",
+                    "Utility",
+                    "CSV Files",
+                    "ga2631/csvsql.nvim"
                   ],
                   "parentId": "root-editors-neovim-utility-csv-files"
                 }
@@ -29723,6 +29855,32 @@
                 "Neovim",
                 "Git",
                 "ryutaro-asada/partial-diff.nvim"
+              ],
+              "parentId": "root-editors-neovim-git"
+            },
+            {
+              "id": "root-editors-neovim-git-gautambatra-perforated-nvim",
+              "title": "gautambatra/perforated.nvim",
+              "kind": "repo",
+              "repo": "gautambatra/perforated.nvim",
+              "url": "https://github.com/gautambatra/perforated.nvim",
+              "description": "Perforce integration that provides most p4 actions and P4V-like features such as diffing and time-lapse views.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "Git",
+                "gautambatra/perforated.nvim"
               ],
               "parentId": "root-editors-neovim-git"
             },
@@ -38596,6 +38754,32 @@
               "parentId": "root-editors-neovim-workflow"
             },
             {
+              "id": "root-editors-neovim-workflow-monroedean-vimcoach",
+              "title": "monroedean/vimcoach",
+              "kind": "repo",
+              "repo": "monroedean/vimcoach",
+              "url": "https://github.com/monroedean/vimcoach",
+              "description": "Buffer-aware Vim motion and editing coach.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "Workflow",
+                "monroedean/vimcoach"
+              ],
+              "parentId": "root-editors-neovim-workflow"
+            },
+            {
               "id": "root-editors-neovim-workflow-saxon1964-neovim-tips",
               "title": "saxon1964/neovim-tips",
               "kind": "repo",
@@ -40765,7 +40949,7 @@
                     "nix-flake"
                   ],
                   "updated": "2026-11-13T01:21:44Z",
-                  "pushed": "2026-11-28T22:57:27Z",
+                  "pushed": "2026-12-05T23:16:38Z",
                   "awesome": true,
                   "path": [
                     "Neovim",
@@ -41469,7 +41653,7 @@
               "depth": 2,
               "children": [],
               "stars": 2134,
-              "forks": 147,
+              "forks": 148,
               "language": null,
               "license": "MIT",
               "topics": [
@@ -41736,8 +41920,8 @@
           "parentId": "root-editors-neovim"
         }
       ],
-      "stars": 21619,
-      "forks": 1104,
+      "stars": 21643,
+      "forks": 1110,
       "language": "Shell",
       "license": "CC0-1.0",
       "topics": [
@@ -41747,8 +41931,8 @@
         "neovim-plugins",
         "nvim-lua"
       ],
-      "updated": "2026-11-29T09:11:13Z",
-      "pushed": "2026-11-29T08:18:34Z",
+      "updated": "2026-12-06T05:13:34Z",
+      "pushed": "2026-12-05T20:27:25Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -41767,7 +41951,7 @@
       "sourceRepo": "sindresorhus/awesome",
       "depth": 1,
       "children": [],
-      "stars": 9427,
+      "stars": 9435,
       "forks": 602,
       "language": null,
       "license": "Unlicense",
@@ -41775,7 +41959,7 @@
         "awesome-list",
         "emacs"
       ],
-      "updated": "2026-11-28T23:31:52Z",
+      "updated": "2026-12-05T14:07:53Z",
       "pushed": "2026-09-02T15:57:43Z",
       "awesome": true,
       "readmeStatus": "empty",
@@ -48246,8 +48430,8 @@
           "parentId": "root-editors-visual-studio-code"
         }
       ],
-      "stars": 29280,
-      "forks": 1461,
+      "stars": 29289,
+      "forks": 1466,
       "language": "JavaScript",
       "license": "CC0-1.0",
       "topics": [
@@ -48263,7 +48447,7 @@
         "vscode-extension",
         "vscode-theme"
       ],
-      "updated": "2026-11-29T09:09:51Z",
+      "updated": "2026-12-06T09:12:38Z",
       "pushed": "2026-06-21T09:36:55Z",
       "awesome": true,
       "readmeStatus": "expanded",

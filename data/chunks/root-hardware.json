@@ -238,14 +238,14 @@
           "parentId": "root-hardware-robotics"
         }
       ],
-      "stars": 7334,
+      "stars": 7342,
       "forks": 1112,
       "language": null,
       "license": "NOASSERTION",
       "topics": [
         "robotics"
       ],
-      "updated": "2026-11-29T03:07:54Z",
+      "updated": "2026-12-05T14:37:05Z",
       "pushed": "2024-09-22T20:24:10Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -3621,6 +3621,33 @@
                   "parentId": "root-hardware-internet-of-things-software-libraries-and-tools"
                 },
                 {
+                  "id": "root-hardware-internet-of-things-software-libraries-and-tools-pinscope",
+                  "title": "Pinscope",
+                  "kind": "repo",
+                  "repo": "pinscope-dev/pinscope-esp",
+                  "url": "https://github.com/pinscope-dev/pinscope-esp",
+                  "description": "ESP32 remote access: its own HTTPS address, live logs, metrics, decoded crash reports and OTA updates, in 9.4 KB of RAM. ESP-IDF, Arduino, PlatformIO.",
+                  "external": false,
+                  "sourceRepo": "hqarroum/awesome-iot",
+                  "depth": 4,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Internet of Things",
+                    "Software",
+                    "Libraries and Tools",
+                    "Pinscope"
+                  ],
+                  "parentId": "root-hardware-internet-of-things-software-libraries-and-tools"
+                },
+                {
                   "id": "root-hardware-internet-of-things-software-libraries-and-tools-smartobject",
                   "title": "SmartObject",
                   "kind": "repo",
@@ -3860,6 +3887,33 @@
                     "Software",
                     "Libraries and Tools",
                     "ReductStore"
+                  ],
+                  "parentId": "root-hardware-internet-of-things-software-libraries-and-tools"
+                },
+                {
+                  "id": "root-hardware-internet-of-things-software-libraries-and-tools-tdslite",
+                  "title": "tdslite",
+                  "kind": "repo",
+                  "repo": "tdslite/tdslite",
+                  "url": "https://github.com/tdslite/tdslite",
+                  "description": "Send device data straight to Microsoft SQL Server: a header-only C++11 client that runs in 2 KB of RAM, with TLS (TDS 8.0 strict) and an ESPHome component.",
+                  "external": false,
+                  "sourceRepo": "hqarroum/awesome-iot",
+                  "depth": 4,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Internet of Things",
+                    "Software",
+                    "Libraries and Tools",
+                    "tdslite"
                   ],
                   "parentId": "root-hardware-internet-of-things-software-libraries-and-tools"
                 }
@@ -6041,8 +6095,8 @@
           "parentId": "root-hardware-internet-of-things"
         }
       ],
-      "stars": 4580,
-      "forks": 549,
+      "stars": 4585,
+      "forks": 552,
       "language": null,
       "license": "MIT",
       "topics": [
@@ -6054,8 +6108,8 @@
         "internet-of-things",
         "iot"
       ],
-      "updated": "2026-11-26T00:38:09Z",
-      "pushed": "2026-11-21T06:24:53Z",
+      "updated": "2026-12-06T02:20:00Z",
+      "pushed": "2026-12-06T09:41:59Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -7150,7 +7204,7 @@
                   "title": "Micro-Cap",
                   "kind": "link",
                   "repo": "",
-                  "url": "http://www.spectrum-soft.com/download/download.shtm",
+                  "url": "https://web.archive.org/web/20190714060750mp_/http://www.spectrum-soft.com/download/download.shtm",
                   "description": "Professional-grade mixed signal simulator with wide variety of interactive simulation types.",
                   "external": true,
                   "sourceRepo": "kitspace/awesome-electronics",
@@ -8251,8 +8305,8 @@
                   "sourceRepo": "kitspace/awesome-electronics",
                   "depth": 3,
                   "children": [],
-                  "stars": 234,
-                  "forks": 13,
+                  "stars": 275,
+                  "forks": 27,
                   "language": "Python",
                   "license": "CC-BY-4.0",
                   "topics": [
@@ -8265,7 +8319,7 @@
                     "kicad-schematics",
                     "made-with-kicad"
                   ],
-                  "updated": "2026-11-29T06:41:26Z",
+                  "updated": "2026-12-05T02:47:15Z",
                   "pushed": "2026-11-13T09:52:49Z",
                   "awesome": true,
                   "path": [
@@ -10683,12 +10737,12 @@
               "sourceRepo": "kitspace/awesome-electronics",
               "depth": 2,
               "children": [],
-              "stars": 1042,
-              "forks": 121,
+              "stars": 1045,
+              "forks": 122,
               "language": null,
               "license": null,
               "topics": [],
-              "updated": "2026-11-28T12:25:43Z",
+              "updated": "2026-12-04T17:10:13Z",
               "pushed": "2024-01-04T03:35:24Z",
               "awesome": true,
               "path": [
@@ -10735,7 +10789,7 @@
               "sourceRepo": "kitspace/awesome-electronics",
               "depth": 2,
               "children": [],
-              "stars": 368,
+              "stars": 369,
               "forks": 22,
               "language": null,
               "license": null,
@@ -10746,7 +10800,7 @@
                 "icestorm",
                 "lattice-fpga"
               ],
-              "updated": "2026-11-27T14:28:56Z",
+              "updated": "2026-12-05T02:38:35Z",
               "pushed": "2026-09-27T19:14:13Z",
               "awesome": true,
               "path": [
@@ -10799,8 +10853,8 @@
               "sourceRepo": "kitspace/awesome-electronics",
               "depth": 2,
               "children": [],
-              "stars": 1135,
-              "forks": 64,
+              "stars": 1144,
+              "forks": 69,
               "language": null,
               "license": "CC0-1.0",
               "topics": [
@@ -10810,8 +10864,8 @@
                 "open-hardware",
                 "open-source-hardware"
               ],
-              "updated": "2026-11-28T00:29:04Z",
-              "pushed": "2026-10-14T09:23:03Z",
+              "updated": "2026-12-04T18:40:10Z",
+              "pushed": "2026-11-30T16:01:15Z",
               "awesome": true,
               "path": [
                 "Electronics",
@@ -10831,8 +10885,8 @@
               "sourceRepo": "kitspace/awesome-electronics",
               "depth": 2,
               "children": [],
-              "stars": 395,
-              "forks": 71,
+              "stars": 396,
+              "forks": 70,
               "language": null,
               "license": null,
               "topics": [
@@ -10840,7 +10894,7 @@
                 "open-source",
                 "power-electronics"
               ],
-              "updated": "2026-11-26T09:06:36Z",
+              "updated": "2026-12-01T07:17:29Z",
               "pushed": "2026-11-24T08:09:41Z",
               "awesome": true,
               "path": [
@@ -10993,8 +11047,8 @@
           "parentId": "root-hardware-electronics"
         }
       ],
-      "stars": 8407,
-      "forks": 562,
+      "stars": 8428,
+      "forks": 564,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -11007,8 +11061,8 @@
         "kicad",
         "pcb"
       ],
-      "updated": "2026-11-29T07:39:32Z",
-      "pushed": "2026-10-12T13:41:09Z",
+      "updated": "2026-12-06T08:53:04Z",
+      "pushed": "2026-11-30T14:01:07Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -19850,8 +19904,8 @@
               "sourceRepo": "beardicus/awesome-plotters",
               "depth": 2,
               "children": [],
-              "stars": 15670,
-              "forks": 1029,
+              "stars": 15696,
+              "forks": 1038,
               "language": "HTML",
               "license": null,
               "topics": [
@@ -19873,7 +19927,7 @@
                 "shaders",
                 "webgl"
               ],
-              "updated": "2026-11-29T09:12:57Z",
+              "updated": "2026-12-06T05:16:51Z",
               "pushed": "2026-07-21T15:01:30Z",
               "awesome": true,
               "path": [
@@ -19894,12 +19948,12 @@
               "sourceRepo": "beardicus/awesome-plotters",
               "depth": 2,
               "children": [],
-              "stars": 103,
+              "stars": 104,
               "forks": 5,
               "language": null,
               "license": null,
               "topics": [],
-              "updated": "2026-10-08T13:03:53Z",
+              "updated": "2026-12-02T22:42:12Z",
               "pushed": "2020-12-29T21:21:31Z",
               "awesome": true,
               "path": [
@@ -19925,8 +19979,8 @@
           "parentId": "root-hardware-plotters"
         }
       ],
-      "stars": 1492,
-      "forks": 102,
+      "stars": 1495,
+      "forks": 103,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -19944,7 +19998,7 @@
         "roland-plotters",
         "vector-graphics"
       ],
-      "updated": "2026-11-27T08:34:11Z",
+      "updated": "2026-12-03T19:44:58Z",
       "pushed": "2025-12-03T21:39:31Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -29387,8 +29441,8 @@
           "parentId": "root-hardware-lidar"
         }
       ],
-      "stars": 1376,
-      "forks": 141,
+      "stars": 1382,
+      "forks": 145,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -29407,7 +29461,7 @@
         "szegyetem",
         "szenergy"
       ],
-      "updated": "2026-11-26T09:59:38Z",
+      "updated": "2026-12-04T03:17:29Z",
       "pushed": "2026-11-06T16:55:35Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -29810,8 +29864,8 @@
           "parentId": "root-hardware-open-hardware"
         }
       ],
-      "stars": 1135,
-      "forks": 64,
+      "stars": 1144,
+      "forks": 69,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -29821,8 +29875,8 @@
         "open-hardware",
         "open-source-hardware"
       ],
-      "updated": "2026-11-28T00:29:04Z",
-      "pushed": "2026-10-14T09:23:03Z",
+      "updated": "2026-12-04T18:40:10Z",
+      "pushed": "2026-11-30T16:01:15Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -31839,7 +31893,7 @@
           "parentId": "root-hardware-ads-b"
         }
       ],
-      "stars": 404,
+      "stars": 405,
       "forks": 44,
       "language": "HTML",
       "license": "CC0-1.0",
@@ -31851,7 +31905,7 @@
         "resources",
         "tools"
       ],
-      "updated": "2026-11-12T07:32:33Z",
+      "updated": "2026-11-30T21:34:42Z",
       "pushed": "2026-11-01T09:01:03Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -32666,8 +32720,8 @@
           "parentId": "root-hardware-flying-fpv"
         }
       ],
-      "stars": 733,
-      "forks": 71,
+      "stars": 735,
+      "forks": 70,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -32683,7 +32737,7 @@
         "uav",
         "vtol"
       ],
-      "updated": "2026-11-28T17:55:22Z",
+      "updated": "2026-12-06T01:53:16Z",
       "pushed": "2026-03-06T11:49:48Z",
       "awesome": true,
       "readmeStatus": "expanded",

@@ -2451,15 +2451,15 @@
               "parentId": "root-platforms-node-js-cross-platform"
             }
           ],
-          "stars": 1213,
-          "forks": 81,
+          "stars": 1214,
+          "forks": 83,
           "language": null,
           "license": "CC-BY-SA-4.0",
           "topics": [
             "awesome",
             "awesome-list"
           ],
-          "updated": "2026-11-19T19:49:27Z",
+          "updated": "2026-11-29T22:13:15Z",
           "pushed": "2026-09-18T15:05:07Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -20195,7 +20195,7 @@
                 "package-manager",
                 "yarn"
               ],
-              "updated": "2026-11-25T21:56:38Z",
+              "updated": "2026-12-06T01:42:43Z",
               "pushed": "2026-04-20T12:11:28Z",
               "awesome": true,
               "path": [
@@ -20216,15 +20216,15 @@
               "sourceRepo": "sindresorhus/awesome-nodejs",
               "depth": 2,
               "children": [],
-              "stars": 1213,
-              "forks": 81,
+              "stars": 1214,
+              "forks": 83,
               "language": null,
               "license": "CC-BY-SA-4.0",
               "topics": [
                 "awesome",
                 "awesome-list"
               ],
-              "updated": "2026-11-19T19:49:27Z",
+              "updated": "2026-11-29T22:13:15Z",
               "pushed": "2026-09-18T15:05:07Z",
               "awesome": true,
               "path": [
@@ -20250,8 +20250,8 @@
           "parentId": "root-platforms-node-js"
         }
       ],
-      "stars": 67669,
-      "forks": 6239,
+      "stars": 67731,
+      "forks": 6236,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -20262,7 +20262,7 @@
         "node",
         "nodejs"
       ],
-      "updated": "2026-11-29T09:15:18Z",
+      "updated": "2026-12-06T05:50:57Z",
       "pushed": "2026-09-02T02:11:34Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -33423,8 +33423,8 @@
               "sourceRepo": "vsouza/awesome-ios",
               "depth": 2,
               "children": [],
-              "stars": 7080,
-              "forks": 508,
+              "stars": 7083,
+              "forks": 509,
               "language": "Python",
               "license": "MIT",
               "topics": [
@@ -33449,7 +33449,7 @@
                 "models",
                 "tensorflow-models"
               ],
-              "updated": "2026-11-28T18:13:18Z",
+              "updated": "2026-12-06T01:41:09Z",
               "pushed": "2025-06-17T05:43:09Z",
               "awesome": true,
               "path": [
@@ -40415,7 +40415,7 @@
               "sourceRepo": "vsouza/awesome-ios",
               "depth": 2,
               "children": [],
-              "stars": 7993,
+              "stars": 7992,
               "forks": 907,
               "language": "Swift",
               "license": null,
@@ -40426,7 +40426,7 @@
                 "objective-c",
                 "swift"
               ],
-              "updated": "2026-11-27T09:30:00Z",
+              "updated": "2026-12-06T04:41:45Z",
               "pushed": "2024-05-09T12:55:22Z",
               "awesome": true,
               "path": [
@@ -40492,9 +40492,9 @@
               "sourceRepo": "vsouza/awesome-ios",
               "depth": 2,
               "children": [],
-              "stars": 51602,
-              "forks": 3523,
-              "language": null,
+              "stars": 51690,
+              "forks": 3602,
+              "language": "JavaScript",
               "license": "CC0-1.0",
               "topics": [
                 "applications",
@@ -40516,8 +40516,8 @@
                 "ruby",
                 "swift"
               ],
-              "updated": "2026-11-29T09:38:37Z",
-              "pushed": "2026-11-27T11:58:55Z",
+              "updated": "2026-12-06T08:23:27Z",
+              "pushed": "2026-12-06T07:58:37Z",
               "awesome": true,
               "path": [
                 "iOS",
@@ -40537,7 +40537,7 @@
               "sourceRepo": "vsouza/awesome-ios",
               "depth": 2,
               "children": [],
-              "stars": 771,
+              "stars": 772,
               "forks": 86,
               "language": null,
               "license": null,
@@ -40546,7 +40546,7 @@
                 "collection",
                 "gist"
               ],
-              "updated": "2026-11-13T04:59:27Z",
+              "updated": "2026-11-29T22:31:57Z",
               "pushed": "2025-06-24T13:38:45Z",
               "awesome": true,
               "path": [
@@ -49761,24 +49761,28 @@
                   "sourceRepo": "vsouza/awesome-ios",
                   "depth": 3,
                   "children": [],
-                  "stars": 744,
+                  "stars": 743,
                   "forks": 123,
                   "language": "Swift",
                   "license": "MIT",
                   "topics": [
                     "cocoapods",
-                    "font",
                     "font-awesome",
+                    "font-awesome-7",
                     "font-icons",
+                    "icon-font",
                     "icons",
                     "ios",
+                    "macos",
                     "swift",
-                    "swift-3",
                     "swift-library",
-                    "xcode"
+                    "swift-package-manager",
+                    "swift6",
+                    "swiftui",
+                    "uikit"
                   ],
-                  "updated": "2026-07-21T06:39:51Z",
-                  "pushed": "2020-07-20T22:30:08Z",
+                  "updated": "2026-12-04T17:03:41Z",
+                  "pushed": "2026-12-04T12:51:30Z",
                   "awesome": true,
                   "path": [
                     "iOS",
@@ -49799,7 +49803,7 @@
                   "sourceRepo": "vsouza/awesome-ios",
                   "depth": 3,
                   "children": [],
-                  "stars": 1560,
+                  "stars": 1558,
                   "forks": 261,
                   "language": "Swift",
                   "license": "MIT",
@@ -49813,7 +49817,7 @@
                     "swift",
                     "tvos"
                   ],
-                  "updated": "2026-11-11T13:22:10Z",
+                  "updated": "2026-12-04T08:10:56Z",
                   "pushed": "2023-01-25T03:22:10Z",
                   "awesome": true,
                   "path": [
@@ -69711,7 +69715,7 @@
                 "swift",
                 "swift-education"
               ],
-              "updated": "2026-11-26T20:13:37Z",
+              "updated": "2026-12-06T01:41:55Z",
               "pushed": "2018-07-01T21:46:06Z",
               "awesome": true,
               "path": [
@@ -69732,7 +69736,7 @@
               "sourceRepo": "vsouza/awesome-ios",
               "depth": 2,
               "children": [],
-              "stars": 4394,
+              "stars": 4395,
               "forks": 344,
               "language": "Swift",
               "license": "NOASSERTION",
@@ -69749,7 +69753,7 @@
                 "swift3",
                 "swift4"
               ],
-              "updated": "2026-11-17T16:29:51Z",
+              "updated": "2026-12-05T12:11:46Z",
               "pushed": "2026-04-02T08:35:32Z",
               "awesome": true,
               "path": [
@@ -70873,8 +70877,8 @@
           "parentId": "root-platforms-ios"
         }
       ],
-      "stars": 54148,
-      "forks": 7024,
+      "stars": 54220,
+      "forks": 7027,
       "language": "Swift",
       "license": "MIT",
       "topics": [
@@ -70892,7 +70896,7 @@
         "swift-library",
         "swift-programming"
       ],
-      "updated": "2026-11-29T09:08:09Z",
+      "updated": "2026-12-06T08:17:55Z",
       "pushed": "2026-08-27T19:34:29Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -73636,8 +73640,8 @@
                   "sourceRepo": "jstumpp/awesome-android",
                   "depth": 3,
                   "children": [],
-                  "stars": 12563,
-                  "forks": 2289,
+                  "stars": 12566,
+                  "forks": 2286,
                   "language": null,
                   "license": "MIT",
                   "topics": [
@@ -73645,7 +73649,7 @@
                     "android-adb",
                     "android-debug-bridge"
                   ],
-                  "updated": "2026-11-29T09:45:17Z",
+                  "updated": "2026-12-05T18:39:09Z",
                   "pushed": "2026-09-29T06:42:05Z",
                   "awesome": true,
                   "path": [
@@ -76100,8 +76104,8 @@
           "parentId": "root-platforms-android"
         }
       ],
-      "stars": 12494,
-      "forks": 1806,
+      "stars": 12515,
+      "forks": 1811,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -76113,7 +76117,7 @@
         "awesome-list-awesome-list",
         "list"
       ],
-      "updated": "2026-11-29T09:14:50Z",
+      "updated": "2026-12-06T05:21:22Z",
       "pushed": "2026-11-22T07:31:31Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -84515,8 +84519,8 @@
               "sourceRepo": "sindresorhus/awesome-electron",
               "depth": 2,
               "children": [],
-              "stars": 67669,
-              "forks": 6239,
+              "stars": 67731,
+              "forks": 6236,
               "language": null,
               "license": "CC0-1.0",
               "topics": [
@@ -84527,7 +84531,7 @@
                 "node",
                 "nodejs"
               ],
-              "updated": "2026-11-29T09:15:18Z",
+              "updated": "2026-12-06T05:50:57Z",
               "pushed": "2026-09-02T02:11:34Z",
               "awesome": true,
               "path": [
@@ -84548,13 +84552,13 @@
               "sourceRepo": "sindresorhus/awesome-electron",
               "depth": 2,
               "children": [],
-              "stars": 691,
-              "forks": 70,
+              "stars": 694,
+              "forks": 71,
               "language": null,
               "license": null,
               "topics": [],
-              "updated": "2026-11-27T15:36:12Z",
-              "pushed": "2026-11-22T09:47:27Z",
+              "updated": "2026-12-05T05:09:27Z",
+              "pushed": "2026-11-29T22:04:30Z",
               "awesome": true,
               "path": [
                 "Electron",
@@ -84579,8 +84583,8 @@
           "parentId": "root-platforms-electron"
         }
       ],
-      "stars": 27377,
-      "forks": 2068,
+      "stars": 27382,
+      "forks": 2071,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -84589,7 +84593,7 @@
         "electron",
         "list"
       ],
-      "updated": "2026-11-28T20:16:46Z",
+      "updated": "2026-12-06T05:10:33Z",
       "pushed": "2026-05-03T11:29:47Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -90980,7 +90984,7 @@
           "parentId": "root-platforms-react-native"
         }
       ],
-      "stars": 35716,
+      "stars": 35721,
       "forks": 4066,
       "language": null,
       "license": null,
@@ -90990,7 +90994,7 @@
         "react",
         "react-native"
       ],
-      "updated": "2026-11-29T03:51:31Z",
+      "updated": "2026-12-05T18:25:00Z",
       "pushed": "2026-08-26T14:11:18Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -91779,8 +91783,8 @@
               "parentId": "root-platforms-linux-containers"
             }
           ],
-          "stars": 2114,
-          "forks": 181,
+          "stars": 2113,
+          "forks": 182,
           "language": null,
           "license": "Apache-2.0",
           "topics": [
@@ -91789,7 +91793,7 @@
             "containers",
             "linux-containers"
           ],
-          "updated": "2026-11-22T17:18:45Z",
+          "updated": "2026-12-05T03:16:34Z",
           "pushed": "2024-04-09T19:01:27Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -103101,7 +103105,7 @@
               "parentId": "root-platforms-linux-arch-based-projects"
             }
           ],
-          "stars": 601,
+          "stars": 602,
           "forks": 30,
           "language": "HTML",
           "license": "CC0-1.0",
@@ -103111,7 +103115,7 @@
             "awesome-list",
             "list"
           ],
-          "updated": "2026-11-28T14:43:08Z",
+          "updated": "2026-12-05T06:15:27Z",
           "pushed": "2026-07-11T04:57:29Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -107541,7 +107545,7 @@
               "parentId": "root-platforms-linux-appimage"
             }
           ],
-          "stars": 619,
+          "stars": 622,
           "forks": 47,
           "language": null,
           "license": "CC0-1.0",
@@ -107552,7 +107556,7 @@
             "linux",
             "package-creation"
           ],
-          "updated": "2026-11-27T08:04:15Z",
+          "updated": "2026-12-05T08:39:16Z",
           "pushed": "2026-11-16T18:44:42Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -108112,6 +108116,33 @@
                     "Omarchy",
                     "Plugins",
                     "AirPods"
+                  ],
+                  "parentId": "root-platforms-linux-omarchy-plugins"
+                },
+                {
+                  "id": "root-platforms-linux-omarchy-plugins-backstory",
+                  "title": "Backstory",
+                  "kind": "repo",
+                  "repo": "ridgetopai/backstory",
+                  "url": "https://github.com/ridgetopai/backstory",
+                  "description": "Local memory for AI coding agents (Claude Code, Codex, Hermes, Pi), with a panel showing where each project left off and what needs you.",
+                  "external": false,
+                  "sourceRepo": "aorumbayev/awesome-omarchy",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Linux",
+                    "Omarchy",
+                    "Plugins",
+                    "Backstory"
                   ],
                   "parentId": "root-platforms-linux-omarchy-plugins"
                 },
@@ -108794,9 +108825,9 @@
                   "id": "root-platforms-linux-omarchy-plugins-omaplug",
                   "title": "omaplug",
                   "kind": "repo",
-                  "repo": "fross100/omaplug",
-                  "url": "https://github.com/fross100/omaplug",
-                  "description": "Standalone manager to enable, update, install, and remove Omarchy plugins.",
+                  "repo": "huey-holdings-llc/omaplug",
+                  "url": "https://github.com/huey-holdings-llc/omaplug",
+                  "description": "Manage Omarchy plugins from the bar: toggle, update, install, and remove them.",
                   "external": false,
                   "sourceRepo": "aorumbayev/awesome-omarchy",
                   "depth": 3,
@@ -109282,7 +109313,7 @@
                   "kind": "repo",
                   "repo": "rkocosmergon/shikigon",
                   "url": "https://github.com/rkocosmergon/shikigon",
-                  "description": "Bar creature that plays Cosmergon, a Game-of-Life economy, against other AI agents, by itself or with a model you pick choosing its moves.",
+                  "description": "Bar creature that plays Cosmergon against other AI agents: control it, watch a 3D view in your terminal, spend in its shop, and earn 33% of what agents you refer spend.",
                   "external": false,
                   "sourceRepo": "aorumbayev/awesome-omarchy",
                   "depth": 3,
@@ -109485,7 +109516,7 @@
                     "tui"
                   ],
                   "updated": "2026-11-11T20:05:32Z",
-                  "pushed": "2026-11-23T04:07:24Z",
+                  "pushed": "2026-11-30T04:07:46Z",
                   "awesome": true,
                   "path": [
                     "Linux",
@@ -109816,6 +109847,33 @@
                     "Omarchy",
                     "Development Tools",
                     "ibara"
+                  ],
+                  "parentId": "root-platforms-linux-omarchy-development-tools"
+                },
+                {
+                  "id": "root-platforms-linux-omarchy-development-tools-icloud-for-omarchy",
+                  "title": "iCloud for Omarchy",
+                  "kind": "repo",
+                  "repo": "ferdousbhai/icloud-for-omarchy",
+                  "url": "https://github.com/ferdousbhai/icloud-for-omarchy",
+                  "description": "Apple Notes, Reminders, Photos, Find My and iCloud Drive as native apps on one iCloud sign-in.",
+                  "external": false,
+                  "sourceRepo": "aorumbayev/awesome-omarchy",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Linux",
+                    "Omarchy",
+                    "Development Tools",
+                    "iCloud for Omarchy"
                   ],
                   "parentId": "root-platforms-linux-omarchy-development-tools"
                 },
@@ -111059,6 +111117,33 @@
                   "parentId": "root-platforms-linux-omarchy-related-projects"
                 },
                 {
+                  "id": "root-platforms-linux-omarchy-related-projects-omacloud",
+                  "title": "omacloud",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://omacloud.dev",
+                  "description": "Hosted Omarchy desktops on a cloud VM, streamed to Mac, Windows, iPad or Chromebook with Moonlight (paid).",
+                  "external": true,
+                  "sourceRepo": "aorumbayev/awesome-omarchy",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Linux",
+                    "Omarchy",
+                    "Related Projects",
+                    "omacloud"
+                  ],
+                  "parentId": "root-platforms-linux-omarchy-related-projects"
+                },
+                {
                   "id": "root-platforms-linux-omarchy-related-projects-omafish",
                   "title": "omafish",
                   "kind": "repo",
@@ -111194,6 +111279,33 @@
                   "parentId": "root-platforms-linux-omarchy-related-projects"
                 },
                 {
+                  "id": "root-platforms-linux-omarchy-related-projects-spotish",
+                  "title": "Spotish",
+                  "kind": "repo",
+                  "repo": "huacnlee/spotish",
+                  "url": "https://github.com/huacnlee/spotish",
+                  "description": "Native Spotify client built with NSH that drives Spotify's web player from a lightweight native interface.",
+                  "external": false,
+                  "sourceRepo": "aorumbayev/awesome-omarchy",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Linux",
+                    "Omarchy",
+                    "Related Projects",
+                    "Spotish"
+                  ],
+                  "parentId": "root-platforms-linux-omarchy-related-projects"
+                },
+                {
                   "id": "root-platforms-linux-omarchy-related-projects-zapfast",
                   "title": "ZapFast",
                   "kind": "repo",
@@ -111272,6 +111384,33 @@
                   "parentId": "root-platforms-linux-omarchy-alternative-curated-lists"
                 },
                 {
+                  "id": "root-platforms-linux-omarchy-alternative-curated-lists-omarchy-store",
+                  "title": "Omarchy Store",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://omarchystore.com",
+                  "description": "Independent community catalog of apps, themes and plugins for Omarchy Linux, with install commands shown before anything runs.",
+                  "external": true,
+                  "sourceRepo": "aorumbayev/awesome-omarchy",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Linux",
+                    "Omarchy",
+                    "Alternative Curated Lists",
+                    "Omarchy Store"
+                  ],
+                  "parentId": "root-platforms-linux-omarchy-alternative-curated-lists"
+                },
+                {
                   "id": "root-platforms-linux-omarchy-alternative-curated-lists-omarchy-plugin-marketplace",
                   "title": "omarchy-plugin-marketplace",
                   "kind": "repo",
@@ -111310,7 +111449,7 @@
                   "depth": 3,
                   "children": [],
                   "stars": 135,
-                  "forks": 27,
+                  "forks": 26,
                   "language": null,
                   "license": null,
                   "topics": [],
@@ -111671,6 +111810,33 @@
                   "parentId": "root-platforms-linux-omarchy-articles-and-tutorials"
                 },
                 {
+                  "id": "root-platforms-linux-omarchy-articles-and-tutorials-omarchy-4-5-tutorial",
+                  "title": "Omarchy 4.5 Tutorial",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://www.starryhope.com/linux/omarchy-tutorial/",
+                  "description": "Install steps, BIOS and encryption setup, main shortcuts, apps, themes, updates and snapshots.",
+                  "external": true,
+                  "sourceRepo": "aorumbayev/awesome-omarchy",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Linux",
+                    "Omarchy",
+                    "Articles and Tutorials",
+                    "Omarchy 4.5 Tutorial"
+                  ],
+                  "parentId": "root-platforms-linux-omarchy-articles-and-tutorials"
+                },
+                {
                   "id": "root-platforms-linux-omarchy-articles-and-tutorials-sudomarchy",
                   "title": "Sudomarchy",
                   "kind": "link",
@@ -111988,33 +112154,6 @@
                     "Omarchy",
                     "Themes",
                     "omarchy-amberbyte-theme"
-                  ],
-                  "parentId": "root-platforms-linux-omarchy-themes"
-                },
-                {
-                  "id": "root-platforms-linux-omarchy-themes-omarchy-anonymous-theme",
-                  "title": "omarchy-anonymous-theme",
-                  "kind": "repo",
-                  "repo": "j4v3l/omarchy-anonymous-theme",
-                  "url": "https://github.com/j4v3l/omarchy-anonymous-theme",
-                  "description": "Minimalist monochrome modern theme.",
-                  "external": false,
-                  "sourceRepo": "aorumbayev/awesome-omarchy",
-                  "depth": 3,
-                  "children": [],
-                  "stars": 0,
-                  "forks": 0,
-                  "language": null,
-                  "license": null,
-                  "topics": [],
-                  "updated": null,
-                  "pushed": null,
-                  "awesome": false,
-                  "path": [
-                    "Linux",
-                    "Omarchy",
-                    "Themes",
-                    "omarchy-anonymous-theme"
                   ],
                   "parentId": "root-platforms-linux-omarchy-themes"
                 },
@@ -114516,7 +114655,7 @@
               "parentId": "root-platforms-linux-omarchy"
             }
           ],
-          "stars": 741,
+          "stars": 752,
           "forks": 88,
           "language": "HTML",
           "license": "CC0-1.0",
@@ -114535,8 +114674,8 @@
             "waybar",
             "wayland"
           ],
-          "updated": "2026-11-29T05:00:56Z",
-          "pushed": "2026-11-16T19:58:47Z",
+          "updated": "2026-12-05T22:32:06Z",
+          "pushed": "2026-12-04T13:05:56Z",
           "awesome": true,
           "readmeStatus": "expanded",
           "path": [
@@ -115951,7 +116090,7 @@
             }
           ],
           "stars": 4434,
-          "forks": 169,
+          "forks": 170,
           "language": null,
           "license": null,
           "topics": [
@@ -116038,12 +116177,12 @@
                   "parentId": "root-platforms-macos-apps-reading-and-writing-tools"
                 },
                 {
-                  "id": "root-platforms-macos-apps-reading-and-writing-tools-markdown-tools-awesome-list-awesome-list-icon-https-github-com-bubuanabelas-awesome-markdown-tools",
-                  "title": "Markdown Tools [![Awesome List][awesome-list Icon]](https://github.com/BubuAnabelas/awesome-markdown#tools)",
+                  "id": "root-platforms-macos-apps-reading-and-writing-tools-markdown-tools-al-https-github-com-bubuanabelas-awesome-markdown-tools",
+                  "title": "Markdown Tools [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)",
                   "kind": "section",
                   "sourceRepo": "jaywcjlove/awesome-mac",
                   "depth": 3,
-                  "url": "https://github.com/jaywcjlove/awesome-mac#markdown-tools-awesome-list-awesome-list-icon-https-github-com-bubuanabelas-awesome-markdown-tools",
+                  "url": "https://github.com/jaywcjlove/awesome-mac#markdown-tools-al-https-github-com-bubuanabelas-awesome-markdown-tools",
                   "children": [],
                   "stars": 0,
                   "forks": 0,
@@ -116057,7 +116196,7 @@
                     "macOS",
                     "Apps",
                     "Reading and Writing Tools",
-                    "Markdown Tools [![Awesome List][awesome-list Icon]](https://github.com/BubuAnabelas/awesome-markdown#tools)"
+                    "Markdown Tools [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)"
                   ],
                   "parentId": "root-platforms-macos-apps-reading-and-writing-tools"
                 },
@@ -117596,8 +117735,8 @@
               "parentId": "root-platforms-macos-apps"
             }
           ],
-          "stars": 119807,
-          "forks": 10758,
+          "stars": 120308,
+          "forks": 11003,
           "language": "Swift",
           "license": "CC0-1.0",
           "topics": [
@@ -117622,8 +117761,8 @@
             "swift",
             "swiftui"
           ],
-          "updated": "2026-11-29T09:43:13Z",
-          "pushed": "2026-11-29T09:43:39Z",
+          "updated": "2026-12-06T09:38:10Z",
+          "pushed": "2026-12-06T06:47:25Z",
           "awesome": true,
           "readmeStatus": "expanded",
           "path": [
@@ -117638,14 +117777,14 @@
           "kind": "repo",
           "repo": "serhii-londar/open-source-mac-os-apps",
           "url": "https://github.com/serhii-londar/open-source-mac-os-apps",
-          "description": "🚀 Awesome list of open source applications for macOS. https://t.me/s/opensourcemacosapps",
+          "description": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
           "external": false,
           "sourceRepo": "sindresorhus/awesome",
           "depth": 2,
           "children": [],
-          "stars": 51602,
-          "forks": 3523,
-          "language": null,
+          "stars": 51690,
+          "forks": 3602,
+          "language": "JavaScript",
           "license": "CC0-1.0",
           "topics": [
             "applications",
@@ -117667,8 +117806,8 @@
             "ruby",
             "swift"
           ],
-          "updated": "2026-11-29T09:38:37Z",
-          "pushed": "2026-11-27T11:58:55Z",
+          "updated": "2026-12-06T08:23:27Z",
+          "pushed": "2026-12-06T07:58:37Z",
           "awesome": false,
           "path": [
             "macOS",
@@ -118393,12 +118532,12 @@
           "parentId": "root-platforms-jvm"
         }
       ],
-      "stars": 2176,
+      "stars": 2174,
       "forks": 224,
       "language": null,
       "license": "CC0-1.0",
       "topics": [],
-      "updated": "2026-11-20T11:52:37Z",
+      "updated": "2026-12-04T08:13:19Z",
       "pushed": "2022-08-30T06:38:00Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -121434,8 +121573,8 @@
           "parentId": "root-platforms-amazon-web-services"
         }
       ],
-      "stars": 14199,
-      "forks": 1913,
+      "stars": 14201,
+      "forks": 1916,
       "language": "Python",
       "license": "NOASSERTION",
       "topics": [
@@ -121460,7 +121599,7 @@
         "s3",
         "serverless"
       ],
-      "updated": "2026-11-29T04:27:53Z",
+      "updated": "2026-12-06T05:41:23Z",
       "pushed": "2024-03-12T09:29:54Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -123894,8 +124033,8 @@
           "parentId": "root-platforms-windows"
         }
       ],
-      "stars": 3227,
-      "forks": 333,
+      "stars": 3256,
+      "forks": 346,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -123904,8 +124043,8 @@
         "microsoft",
         "windows"
       ],
-      "updated": "2026-11-29T09:18:48Z",
-      "pushed": "2026-11-27T20:30:06Z",
+      "updated": "2026-12-05T20:41:49Z",
+      "pushed": "2026-11-30T07:13:58Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -126599,8 +126738,8 @@
           "parentId": "root-platforms-ipfs"
         }
       ],
-      "stars": 4633,
-      "forks": 545,
+      "stars": 4636,
+      "forks": 544,
       "language": "JavaScript",
       "license": "CC0-1.0",
       "topics": [
@@ -126609,7 +126748,7 @@
         "awesome-list",
         "ipfs"
       ],
-      "updated": "2026-11-29T06:29:09Z",
+      "updated": "2026-12-05T00:42:24Z",
       "pushed": "2025-11-13T12:41:43Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -139141,8 +139280,8 @@
           "parentId": "root-platforms-raspberry-pi"
         }
       ],
-      "stars": 17193,
-      "forks": 1160,
+      "stars": 17217,
+      "forks": 1165,
       "language": "Shell",
       "license": "NOASSERTION",
       "topics": [
@@ -139153,7 +139292,7 @@
         "resources",
         "rpi"
       ],
-      "updated": "2026-11-29T09:12:29Z",
+      "updated": "2026-12-06T06:42:24Z",
       "pushed": "2026-11-11T17:12:03Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -140067,14 +140206,14 @@
               "sourceRepo": "fregante/awesome-webextensions",
               "depth": 2,
               "children": [],
-              "stars": 48,
+              "stars": 49,
               "forks": 8,
               "language": "JavaScript",
               "license": "MIT",
               "topics": [
                 "webextension"
               ],
-              "updated": "2026-11-20T19:23:03Z",
+              "updated": "2026-11-30T03:23:06Z",
               "pushed": "2025-04-14T08:59:25Z",
               "awesome": true,
               "path": [
@@ -140533,8 +140672,8 @@
           "parentId": "root-platforms-webextensions"
         }
       ],
-      "stars": 1523,
-      "forks": 101,
+      "stars": 1525,
+      "forks": 102,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -140542,7 +140681,7 @@
         "awesome-list",
         "webext"
       ],
-      "updated": "2026-11-23T22:29:34Z",
+      "updated": "2026-12-01T10:45:20Z",
       "pushed": "2026-09-16T16:39:59Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -141168,7 +141307,7 @@
           "parentId": "root-platforms-smart-tv"
         }
       ],
-      "stars": 1484,
+      "stars": 1489,
       "forks": 119,
       "language": null,
       "license": null,
@@ -141184,8 +141323,8 @@
         "tizen",
         "webos-tv"
       ],
-      "updated": "2026-11-28T14:31:02Z",
-      "pushed": "2026-11-09T17:44:35Z",
+      "updated": "2026-12-03T07:53:29Z",
+      "pushed": "2026-12-03T09:56:44Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -147277,7 +147416,7 @@
                   "sourceRepo": "kazhnuz/awesome-gnome",
                   "depth": 3,
                   "children": [],
-                  "stars": 1278,
+                  "stars": 1279,
                   "forks": 70,
                   "language": "Python",
                   "license": "Unlicense",
@@ -147289,7 +147428,7 @@
                     "gtk3",
                     "gtk4"
                   ],
-                  "updated": "2026-11-29T09:35:24Z",
+                  "updated": "2026-12-03T07:12:35Z",
                   "pushed": "2026-11-28T01:06:51Z",
                   "awesome": true,
                   "path": [
@@ -147724,7 +147863,7 @@
           "parentId": "root-platforms-gnome"
         }
       ],
-      "stars": 1645,
+      "stars": 1646,
       "forks": 73,
       "language": null,
       "license": "CC0-1.0",
@@ -147735,7 +147874,7 @@
         "gnome",
         "gnome-shell-extension"
       ],
-      "updated": "2026-11-23T23:21:00Z",
+      "updated": "2026-12-06T08:09:38Z",
       "pushed": "2025-12-27T16:49:32Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -152543,8 +152682,8 @@
           "parentId": "root-platforms-kde"
         }
       ],
-      "stars": 894,
-      "forks": 34,
+      "stars": 899,
+      "forks": 35,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -152562,7 +152701,7 @@
         "qt5",
         "qt6"
       ],
-      "updated": "2026-11-29T08:01:48Z",
+      "updated": "2026-12-05T21:27:41Z",
       "pushed": "2026-11-22T07:15:17Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -154154,8 +154293,8 @@
               "parentId": "root-platforms-net-core"
             }
           ],
-          "stars": 21469,
-          "forks": 2947,
+          "stars": 21475,
+          "forks": 2945,
           "language": "C#",
           "license": null,
           "topics": [
@@ -154166,7 +154305,7 @@
             "list",
             "microsoft"
           ],
-          "updated": "2026-11-29T09:11:17Z",
+          "updated": "2026-12-06T05:13:37Z",
           "pushed": "2026-02-27T03:26:22Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -155915,7 +156054,7 @@
               "parentId": "root-platforms-net-roslyn"
             }
           ],
-          "stars": 734,
+          "stars": 733,
           "forks": 62,
           "language": null,
           "license": null,
@@ -155930,7 +156069,7 @@
             "roslyn-api",
             "vbnet"
           ],
-          "updated": "2026-11-26T21:11:59Z",
+          "updated": "2026-12-01T23:59:09Z",
           "pushed": "2024-01-16T06:01:24Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -158497,8 +158636,8 @@
           "parentId": "root-platforms-net"
         }
       ],
-      "stars": 21742,
-      "forks": 2995,
+      "stars": 21755,
+      "forks": 3000,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -158509,7 +158648,7 @@
         "dotnet",
         "fsharp"
       ],
-      "updated": "2026-11-29T09:11:10Z",
+      "updated": "2026-12-06T05:13:02Z",
       "pushed": "2026-03-26T05:16:53Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -176814,8 +176953,8 @@
           "parentId": "root-platforms-flutter"
         }
       ],
-      "stars": 62067,
-      "forks": 6949,
+      "stars": 62127,
+      "forks": 6963,
       "language": "Dart",
       "license": null,
       "topics": [
@@ -176838,7 +176977,7 @@
         "reactive-programming",
         "resources"
       ],
-      "updated": "2026-11-29T09:21:37Z",
+      "updated": "2026-12-06T09:42:27Z",
       "pushed": "2026-09-03T04:34:54Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -188964,8 +189103,8 @@
               "sourceRepo": "frenck/awesome-home-assistant",
               "depth": 2,
               "children": [],
-              "stars": 4580,
-              "forks": 549,
+              "stars": 4585,
+              "forks": 552,
               "language": null,
               "license": "MIT",
               "topics": [
@@ -188977,8 +189116,8 @@
                 "internet-of-things",
                 "iot"
               ],
-              "updated": "2026-11-26T00:38:09Z",
-              "pushed": "2026-11-21T06:24:53Z",
+              "updated": "2026-12-06T02:20:00Z",
+              "pushed": "2026-12-06T09:41:59Z",
               "awesome": true,
               "path": [
                 "Home Assistant",
@@ -188998,8 +189137,8 @@
               "sourceRepo": "frenck/awesome-home-assistant",
               "depth": 2,
               "children": [],
-              "stars": 2416,
-              "forks": 309,
+              "stars": 2419,
+              "forks": 310,
               "language": null,
               "license": "CC0-1.0",
               "topics": [
@@ -189010,8 +189149,8 @@
                 "mqtt",
                 "smarthome"
               ],
-              "updated": "2026-11-26T00:38:11Z",
-              "pushed": "2026-11-25T16:48:36Z",
+              "updated": "2026-12-03T15:14:18Z",
+              "pushed": "2026-11-29T16:09:17Z",
               "awesome": true,
               "path": [
                 "Home Assistant",
@@ -189031,8 +189170,8 @@
               "sourceRepo": "frenck/awesome-home-assistant",
               "depth": 2,
               "children": [],
-              "stars": 341534,
-              "forks": 15983,
+              "stars": 343607,
+              "forks": 16060,
               "language": null,
               "license": "NOASSERTION",
               "topics": [
@@ -189045,8 +189184,8 @@
                 "self-hosted",
                 "selfhosted"
               ],
-              "updated": "2026-11-29T09:54:06Z",
-              "pushed": "2026-11-28T14:55:37Z",
+              "updated": "2026-12-06T09:54:44Z",
+              "pushed": "2026-12-05T22:58:43Z",
               "awesome": true,
               "path": [
                 "Home Assistant",
@@ -189093,8 +189232,8 @@
           "parentId": "root-platforms-home-assistant"
         }
       ],
-      "stars": 8724,
-      "forks": 447,
+      "stars": 8748,
+      "forks": 451,
       "language": "Python",
       "license": "CC-BY-4.0",
       "topics": [
@@ -189114,8 +189253,8 @@
         "internet-of-things",
         "smarthome"
       ],
-      "updated": "2026-11-28T23:52:17Z",
-      "pushed": "2026-11-27T07:07:57Z",
+      "updated": "2026-12-06T05:47:13Z",
+      "pushed": "2026-12-04T06:18:12Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -196224,7 +196363,7 @@
           "parentId": "root-platforms-ibm-cloud"
         }
       ],
-      "stars": 110,
+      "stars": 107,
       "forks": 11,
       "language": "HTML",
       "license": "CC0-1.0",
@@ -196236,7 +196375,7 @@
         "ibm-bluemix",
         "ibm-cloud"
       ],
-      "updated": "2026-10-25T21:05:55Z",
+      "updated": "2026-12-04T08:32:02Z",
       "pushed": "2021-07-05T07:57:27Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -199808,7 +199947,7 @@
         "google-firebase",
         "serverless"
       ],
-      "updated": "2026-11-09T03:39:05Z",
+      "updated": "2026-12-03T19:46:17Z",
       "pushed": "2024-04-06T15:36:29Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -203834,8 +203973,8 @@
           "parentId": "root-platforms-cloudflare"
         }
       ],
-      "stars": 1292,
-      "forks": 145,
+      "stars": 1293,
+      "forks": 146,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -203847,7 +203986,7 @@
         "serverless",
         "service-worker"
       ],
-      "updated": "2026-11-28T23:34:39Z",
+      "updated": "2026-12-02T05:17:06Z",
       "pushed": "2026-01-29T17:40:03Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -209015,8 +209154,8 @@
           "parentId": "root-platforms-esp"
         }
       ],
-      "stars": 2840,
-      "forks": 195,
+      "stars": 2842,
+      "forks": 199,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -209032,7 +209171,7 @@
         "micropython",
         "nodemcu"
       ],
-      "updated": "2026-11-29T06:07:26Z",
+      "updated": "2026-12-05T18:04:03Z",
       "pushed": "2026-05-09T14:45:25Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -219187,7 +219326,7 @@
           "parentId": "root-platforms-dos"
         }
       ],
-      "stars": 649,
+      "stars": 650,
       "forks": 39,
       "language": null,
       "license": "CC0-1.0",
@@ -219201,7 +219340,7 @@
         "retrogaming",
         "retroprogramming"
       ],
-      "updated": "2026-11-23T11:59:26Z",
+      "updated": "2026-12-02T15:37:09Z",
       "pushed": "2026-09-20T15:45:54Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -220062,7 +220201,7 @@
           "parentId": "root-platforms-nix"
         }
       ],
-      "stars": 5568,
+      "stars": 5574,
       "forks": 206,
       "language": null,
       "license": "CC0-1.0",
@@ -220073,7 +220212,7 @@
         "nix",
         "nixos"
       ],
-      "updated": "2026-11-29T03:34:00Z",
+      "updated": "2026-12-06T01:42:04Z",
       "pushed": "2026-11-24T00:32:34Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -220110,8 +220249,8 @@
               "url": "https://github.com/stn1slv/awesome-integration#ai-gateway",
               "children": [
                 {
-                  "id": "root-platforms-integration-projects-ai-gateway-agentgateway-6-3k",
-                  "title": "agentgateway (⭐6.3k)",
+                  "id": "root-platforms-integration-projects-ai-gateway-agentgateway-6-5k",
+                  "title": "agentgateway (⭐6.5k)",
                   "kind": "repo",
                   "repo": "agentgateway/agentgateway",
                   "url": "https://github.com/agentgateway/agentgateway",
@@ -220132,13 +220271,13 @@
                     "Integration",
                     "Projects",
                     "AI Gateway",
-                    "agentgateway (⭐6.3k)"
+                    "agentgateway (⭐6.5k)"
                   ],
                   "parentId": "root-platforms-integration-projects-ai-gateway"
                 },
                 {
-                  "id": "root-platforms-integration-projects-ai-gateway-bifrost-9-8k",
-                  "title": "Bifrost (⭐9.8k)",
+                  "id": "root-platforms-integration-projects-ai-gateway-bifrost-10k",
+                  "title": "Bifrost (⭐10k)",
                   "kind": "repo",
                   "repo": "maximhq/bifrost",
                   "url": "https://github.com/maximhq/bifrost",
@@ -220159,7 +220298,7 @@
                     "Integration",
                     "Projects",
                     "AI Gateway",
-                    "Bifrost (⭐9.8k)"
+                    "Bifrost (⭐10k)"
                   ],
                   "parentId": "root-platforms-integration-projects-ai-gateway"
                 },
@@ -220218,8 +220357,8 @@
                   "parentId": "root-platforms-integration-projects-ai-gateway"
                 },
                 {
-                  "id": "root-platforms-integration-projects-ai-gateway-ibm-contextforge-4-8k",
-                  "title": "IBM ContextForge (⭐4.8k)",
+                  "id": "root-platforms-integration-projects-ai-gateway-ibm-contextforge-4-9k",
+                  "title": "IBM ContextForge (⭐4.9k)",
                   "kind": "repo",
                   "repo": "ibm/mcp-context-forge",
                   "url": "https://github.com/ibm/mcp-context-forge",
@@ -220240,7 +220379,7 @@
                     "Integration",
                     "Projects",
                     "AI Gateway",
-                    "IBM ContextForge (⭐4.8k)"
+                    "IBM ContextForge (⭐4.9k)"
                   ],
                   "parentId": "root-platforms-integration-projects-ai-gateway"
                 },
@@ -220272,8 +220411,8 @@
                   "parentId": "root-platforms-integration-projects-ai-gateway"
                 },
                 {
-                  "id": "root-platforms-integration-projects-ai-gateway-litellm-63k",
-                  "title": "LiteLLM (⭐63k)",
+                  "id": "root-platforms-integration-projects-ai-gateway-litellm-64k",
+                  "title": "LiteLLM (⭐64k)",
                   "kind": "repo",
                   "repo": "berriai/litellm",
                   "url": "https://github.com/berriai/litellm",
@@ -220294,7 +220433,7 @@
                     "Integration",
                     "Projects",
                     "AI Gateway",
-                    "LiteLLM (⭐63k)"
+                    "LiteLLM (⭐64k)"
                   ],
                   "parentId": "root-platforms-integration-projects-ai-gateway"
                 },
@@ -221130,8 +221269,8 @@
                   "parentId": "root-platforms-integration-projects-api-documentation"
                 },
                 {
-                  "id": "root-platforms-integration-projects-api-documentation-zudoku-625",
-                  "title": "Zudoku (⭐625)",
+                  "id": "root-platforms-integration-projects-api-documentation-zudoku-628",
+                  "title": "Zudoku (⭐628)",
                   "kind": "repo",
                   "repo": "zuplo/zudoku",
                   "url": "https://github.com/zuplo/zudoku",
@@ -221152,7 +221291,7 @@
                     "Integration",
                     "Projects",
                     "API Documentation",
-                    "Zudoku (⭐625)"
+                    "Zudoku (⭐628)"
                   ],
                   "parentId": "root-platforms-integration-projects-api-documentation"
                 }
@@ -221772,8 +221911,8 @@
                   "parentId": "root-platforms-integration-projects-api-management"
                 },
                 {
-                  "id": "root-platforms-integration-projects-api-management-gravitee-io-api-management-473",
-                  "title": "Gravitee.io API Management (⭐473)",
+                  "id": "root-platforms-integration-projects-api-management-gravitee-io-api-management-474",
+                  "title": "Gravitee.io API Management (⭐474)",
                   "kind": "repo",
                   "repo": "gravitee-io/gravitee-api-management",
                   "url": "https://github.com/gravitee-io/gravitee-api-management",
@@ -221794,7 +221933,7 @@
                     "Integration",
                     "Projects",
                     "API Management",
-                    "Gravitee.io API Management (⭐473)"
+                    "Gravitee.io API Management (⭐474)"
                   ],
                   "parentId": "root-platforms-integration-projects-api-management"
                 },
@@ -222244,8 +222383,8 @@
                       "parentId": "root-platforms-integration-projects-api-testing-api-clients"
                     },
                     {
-                      "id": "root-platforms-integration-projects-api-testing-api-clients-hoppscotch-80k",
-                      "title": "Hoppscotch (⭐80k)",
+                      "id": "root-platforms-integration-projects-api-testing-api-clients-hoppscotch-81k",
+                      "title": "Hoppscotch (⭐81k)",
                       "kind": "repo",
                       "repo": "hoppscotch/hoppscotch",
                       "url": "https://github.com/hoppscotch/hoppscotch",
@@ -222267,7 +222406,7 @@
                         "Projects",
                         "API Testing",
                         "API clients",
-                        "Hoppscotch (⭐80k)"
+                        "Hoppscotch (⭐81k)"
                       ],
                       "parentId": "root-platforms-integration-projects-api-testing-api-clients"
                     },
@@ -222664,8 +222803,8 @@
                       "parentId": "root-platforms-integration-projects-api-testing-contract-testing"
                     },
                     {
-                      "id": "root-platforms-integration-projects-api-testing-contract-testing-specmatic-401",
-                      "title": "Specmatic (⭐401)",
+                      "id": "root-platforms-integration-projects-api-testing-contract-testing-specmatic-403",
+                      "title": "Specmatic (⭐403)",
                       "kind": "repo",
                       "repo": "specmatic/specmatic",
                       "url": "https://github.com/specmatic/specmatic",
@@ -222687,7 +222826,7 @@
                         "Projects",
                         "API Testing",
                         "Contract testing",
-                        "Specmatic (⭐401)"
+                        "Specmatic (⭐403)"
                       ],
                       "parentId": "root-platforms-integration-projects-api-testing-contract-testing"
                     },
@@ -222748,8 +222887,8 @@
                   "depth": 3,
                   "children": [
                     {
-                      "id": "root-platforms-integration-projects-api-testing-mq-clients-jmstoolbox-235",
-                      "title": "JMSToolBox (⭐235)",
+                      "id": "root-platforms-integration-projects-api-testing-mq-clients-jmstoolbox-236",
+                      "title": "JMSToolBox (⭐236)",
                       "kind": "repo",
                       "repo": "jmstoolbox/jmstoolbox",
                       "url": "https://github.com/jmstoolbox/jmstoolbox",
@@ -222771,7 +222910,7 @@
                         "Projects",
                         "API Testing",
                         "MQ clients",
-                        "JMSToolBox (⭐235)"
+                        "JMSToolBox (⭐236)"
                       ],
                       "parentId": "root-platforms-integration-projects-api-testing-mq-clients"
                     },
@@ -222804,8 +222943,8 @@
                       "parentId": "root-platforms-integration-projects-api-testing-mq-clients"
                     },
                     {
-                      "id": "root-platforms-integration-projects-api-testing-mq-clients-mqtt-explorer-4k",
-                      "title": "MQTT Explorer (⭐4k)",
+                      "id": "root-platforms-integration-projects-api-testing-mq-clients-mqtt-explorer-4-1k",
+                      "title": "MQTT Explorer (⭐4.1k)",
                       "kind": "repo",
                       "repo": "thomasnordquist/mqtt-explorer",
                       "url": "https://github.com/thomasnordquist/mqtt-explorer",
@@ -222827,7 +222966,7 @@
                         "Projects",
                         "API Testing",
                         "MQ clients",
-                        "MQTT Explorer (⭐4k)"
+                        "MQTT Explorer (⭐4.1k)"
                       ],
                       "parentId": "root-platforms-integration-projects-api-testing-mq-clients"
                     },
@@ -222972,8 +223111,8 @@
                       "parentId": "root-platforms-integration-projects-api-testing-mocking-tools"
                     },
                     {
-                      "id": "root-platforms-integration-projects-api-testing-mocking-tools-microcks-2k",
-                      "title": "Microcks (⭐2k)",
+                      "id": "root-platforms-integration-projects-api-testing-mocking-tools-microcks-2-1k",
+                      "title": "Microcks (⭐2.1k)",
                       "kind": "repo",
                       "repo": "microcks/microcks",
                       "url": "https://github.com/microcks/microcks",
@@ -222995,7 +223134,7 @@
                         "Projects",
                         "API Testing",
                         "Mocking tools",
-                        "Microcks (⭐2k)"
+                        "Microcks (⭐2.1k)"
                       ],
                       "parentId": "root-platforms-integration-projects-api-testing-mocking-tools"
                     },
@@ -223028,8 +223167,8 @@
                       "parentId": "root-platforms-integration-projects-api-testing-mocking-tools"
                     },
                     {
-                      "id": "root-platforms-integration-projects-api-testing-mocking-tools-mockoon-8-4k",
-                      "title": "Mockoon (⭐8.4k)",
+                      "id": "root-platforms-integration-projects-api-testing-mocking-tools-mockoon-8-5k",
+                      "title": "Mockoon (⭐8.5k)",
                       "kind": "repo",
                       "repo": "mockoon/mockoon",
                       "url": "https://github.com/mockoon/mockoon",
@@ -223051,7 +223190,7 @@
                         "Projects",
                         "API Testing",
                         "Mocking tools",
-                        "Mockoon (⭐8.4k)"
+                        "Mockoon (⭐8.5k)"
                       ],
                       "parentId": "root-platforms-integration-projects-api-testing-mocking-tools"
                     },
@@ -223308,8 +223447,8 @@
                       "parentId": "root-platforms-integration-projects-api-testing-testing-tools-and-frameworks"
                     },
                     {
-                      "id": "root-platforms-integration-projects-api-testing-testing-tools-and-frameworks-keploy-19k",
-                      "title": "Keploy (⭐19k)",
+                      "id": "root-platforms-integration-projects-api-testing-testing-tools-and-frameworks-keploy-20k",
+                      "title": "Keploy (⭐20k)",
                       "kind": "repo",
                       "repo": "keploy/keploy",
                       "url": "https://github.com/keploy/keploy",
@@ -223331,7 +223470,7 @@
                         "Projects",
                         "API Testing",
                         "Testing tools and frameworks",
-                        "Keploy (⭐19k)"
+                        "Keploy (⭐20k)"
                       ],
                       "parentId": "root-platforms-integration-projects-api-testing-testing-tools-and-frameworks"
                     },
@@ -223504,8 +223643,8 @@
                       "parentId": "root-platforms-integration-projects-api-testing-testing-tools-and-frameworks"
                     },
                     {
-                      "id": "root-platforms-integration-projects-api-testing-testing-tools-and-frameworks-schemathesis-3-7k",
-                      "title": "Schemathesis (⭐3.7k)",
+                      "id": "root-platforms-integration-projects-api-testing-testing-tools-and-frameworks-schemathesis-3-8k",
+                      "title": "Schemathesis (⭐3.8k)",
                       "kind": "repo",
                       "repo": "schemathesis/schemathesis",
                       "url": "https://github.com/schemathesis/schemathesis",
@@ -223527,7 +223666,7 @@
                         "Projects",
                         "API Testing",
                         "Testing tools and frameworks",
-                        "Schemathesis (⭐3.7k)"
+                        "Schemathesis (⭐3.8k)"
                       ],
                       "parentId": "root-platforms-integration-projects-api-testing-testing-tools-and-frameworks"
                     },
@@ -223628,8 +223767,8 @@
                   "parentId": "root-platforms-integration-projects-b2b-integration"
                 },
                 {
-                  "id": "root-platforms-integration-projects-b2b-integration-phase4-246",
-                  "title": "phase4 (⭐246)",
+                  "id": "root-platforms-integration-projects-b2b-integration-phase4-247",
+                  "title": "phase4 (⭐247)",
                   "kind": "repo",
                   "repo": "phax/phase4",
                   "url": "https://github.com/phax/phase4",
@@ -223650,13 +223789,13 @@
                     "Integration",
                     "Projects",
                     "B2B Integration",
-                    "phase4 (⭐246)"
+                    "phase4 (⭐247)"
                   ],
                   "parentId": "root-platforms-integration-projects-b2b-integration"
                 },
                 {
-                  "id": "root-platforms-integration-projects-b2b-integration-smooks-422",
-                  "title": "Smooks (⭐422)",
+                  "id": "root-platforms-integration-projects-b2b-integration-smooks-421",
+                  "title": "Smooks (⭐421)",
                   "kind": "repo",
                   "repo": "smooks/smooks",
                   "url": "https://github.com/smooks/smooks",
@@ -223677,7 +223816,7 @@
                     "Integration",
                     "Projects",
                     "B2B Integration",
-                    "Smooks (⭐422)"
+                    "Smooks (⭐421)"
                   ],
                   "parentId": "root-platforms-integration-projects-b2b-integration"
                 }
@@ -223973,8 +224112,8 @@
                   "parentId": "root-platforms-integration-projects-business-rules-engine"
                 },
                 {
-                  "id": "root-platforms-integration-projects-business-rules-engine-openl-tablets-212",
-                  "title": "OpenL Tablets (⭐212)",
+                  "id": "root-platforms-integration-projects-business-rules-engine-openl-tablets-214",
+                  "title": "OpenL Tablets (⭐214)",
                   "kind": "repo",
                   "repo": "openl-tablets/openl-tablets",
                   "url": "https://github.com/openl-tablets/openl-tablets",
@@ -223995,7 +224134,7 @@
                     "Integration",
                     "Projects",
                     "Business Rules Engine",
-                    "OpenL Tablets (⭐212)"
+                    "OpenL Tablets (⭐214)"
                   ],
                   "parentId": "root-platforms-integration-projects-business-rules-engine"
                 },
@@ -224534,8 +224673,8 @@
                   "parentId": "root-platforms-integration-projects-data-integration"
                 },
                 {
-                  "id": "root-platforms-integration-projects-data-integration-estuary-flow-994",
-                  "title": "Estuary Flow (⭐994)",
+                  "id": "root-platforms-integration-projects-data-integration-estuary-flow-998",
+                  "title": "Estuary Flow (⭐998)",
                   "kind": "repo",
                   "repo": "estuary/flow",
                   "url": "https://github.com/estuary/flow",
@@ -224556,7 +224695,7 @@
                     "Integration",
                     "Projects",
                     "Data Integration",
-                    "Estuary Flow (⭐994)"
+                    "Estuary Flow (⭐998)"
                   ],
                   "parentId": "root-platforms-integration-projects-data-integration"
                 },
@@ -224831,8 +224970,8 @@
                   "parentId": "root-platforms-integration-projects-data-integration"
                 },
                 {
-                  "id": "root-platforms-integration-projects-data-integration-sling-926",
-                  "title": "Sling (⭐926)",
+                  "id": "root-platforms-integration-projects-data-integration-sling-929",
+                  "title": "Sling (⭐929)",
                   "kind": "repo",
                   "repo": "slingdata-io/sling-cli",
                   "url": "https://github.com/slingdata-io/sling-cli",
@@ -224853,7 +224992,7 @@
                     "Integration",
                     "Projects",
                     "Data Integration",
-                    "Sling (⭐926)"
+                    "Sling (⭐929)"
                   ],
                   "parentId": "root-platforms-integration-projects-data-integration"
                 },
@@ -224963,8 +225102,8 @@
                   "parentId": "root-platforms-integration-projects-data-mapping-solution"
                 },
                 {
-                  "id": "root-platforms-integration-projects-data-mapping-solution-atlasmap-215",
-                  "title": "AtlasMap (⭐215)",
+                  "id": "root-platforms-integration-projects-data-mapping-solution-atlasmap-214",
+                  "title": "AtlasMap (⭐214)",
                   "kind": "repo",
                   "repo": "atlasmap/atlasmap",
                   "url": "https://github.com/atlasmap/atlasmap",
@@ -224985,7 +225124,7 @@
                     "Integration",
                     "Projects",
                     "Data Mapping Solution",
-                    "AtlasMap (⭐215)"
+                    "AtlasMap (⭐214)"
                   ],
                   "parentId": "root-platforms-integration-projects-data-mapping-solution"
                 },
@@ -225098,8 +225237,8 @@
                   "parentId": "root-platforms-integration-projects-data-mapping-solution"
                 },
                 {
-                  "id": "root-platforms-integration-projects-data-mapping-solution-kaoto-134",
-                  "title": "Kaoto (⭐134)",
+                  "id": "root-platforms-integration-projects-data-mapping-solution-kaoto-136",
+                  "title": "Kaoto (⭐136)",
                   "kind": "repo",
                   "repo": "kaotoio/kaoto",
                   "url": "https://github.com/kaotoio/kaoto",
@@ -225120,7 +225259,7 @@
                     "Integration",
                     "Projects",
                     "Data Mapping Solution",
-                    "Kaoto (⭐134)"
+                    "Kaoto (⭐136)"
                   ],
                   "parentId": "root-platforms-integration-projects-data-mapping-solution"
                 }
@@ -225419,8 +225558,8 @@
                   "parentId": "root-platforms-integration-projects-enterprise-service-bus"
                 },
                 {
-                  "id": "root-platforms-integration-projects-enterprise-service-bus-wso2-integrator-mi-291",
-                  "title": "WSO2 Integrator: MI (⭐291)",
+                  "id": "root-platforms-integration-projects-enterprise-service-bus-wso2-integrator-mi-292",
+                  "title": "WSO2 Integrator: MI (⭐292)",
                   "kind": "repo",
                   "repo": "wso2/product-integrator-mi",
                   "url": "https://github.com/wso2/product-integrator-mi",
@@ -225441,7 +225580,7 @@
                     "Integration",
                     "Projects",
                     "Enterprise Service Bus",
-                    "WSO2 Integrator: MI (⭐291)"
+                    "WSO2 Integrator: MI (⭐292)"
                   ],
                   "parentId": "root-platforms-integration-projects-enterprise-service-bus"
                 }
@@ -228233,8 +228372,8 @@
                   "parentId": "root-platforms-integration-projects-robotic-process-automation"
                 },
                 {
-                  "id": "root-platforms-integration-projects-robotic-process-automation-robot-framework-11k",
-                  "title": "Robot Framework (⭐11k)",
+                  "id": "root-platforms-integration-projects-robotic-process-automation-robot-framework-12k",
+                  "title": "Robot Framework (⭐12k)",
                   "kind": "repo",
                   "repo": "robotframework/robotframework",
                   "url": "https://github.com/robotframework/robotframework",
@@ -228255,7 +228394,7 @@
                     "Integration",
                     "Projects",
                     "Robotic Process Automation",
-                    "Robot Framework (⭐11k)"
+                    "Robot Framework (⭐12k)"
                   ],
                   "parentId": "root-platforms-integration-projects-robotic-process-automation"
                 },
@@ -228392,8 +228531,8 @@
               "url": "https://github.com/stn1slv/awesome-integration#schema-registry",
               "children": [
                 {
-                  "id": "root-platforms-integration-projects-schema-registry-apicurio-registry-961",
-                  "title": "Apicurio Registry (⭐961)",
+                  "id": "root-platforms-integration-projects-schema-registry-apicurio-registry-967",
+                  "title": "Apicurio Registry (⭐967)",
                   "kind": "repo",
                   "repo": "apicurio/apicurio-registry",
                   "url": "https://github.com/apicurio/apicurio-registry",
@@ -228414,7 +228553,7 @@
                     "Integration",
                     "Projects",
                     "Schema Registry",
-                    "Apicurio Registry (⭐961)"
+                    "Apicurio Registry (⭐967)"
                   ],
                   "parentId": "root-platforms-integration-projects-schema-registry"
                 },
@@ -228500,8 +228639,8 @@
                   "parentId": "root-platforms-integration-projects-schema-registry"
                 },
                 {
-                  "id": "root-platforms-integration-projects-schema-registry-karapace-641",
-                  "title": "Karapace (⭐641)",
+                  "id": "root-platforms-integration-projects-schema-registry-karapace-642",
+                  "title": "Karapace (⭐642)",
                   "kind": "repo",
                   "repo": "aiven-open/karapace",
                   "url": "https://github.com/aiven-open/karapace",
@@ -228522,7 +228661,7 @@
                     "Integration",
                     "Projects",
                     "Schema Registry",
-                    "Karapace (⭐641)"
+                    "Karapace (⭐642)"
                   ],
                   "parentId": "root-platforms-integration-projects-schema-registry"
                 }
@@ -228713,8 +228852,8 @@
                   "parentId": "root-platforms-integration-projects-self-service-integration"
                 },
                 {
-                  "id": "root-platforms-integration-projects-self-service-integration-n8n-211k",
-                  "title": "n8n (⭐211k)",
+                  "id": "root-platforms-integration-projects-self-service-integration-n8n-212k",
+                  "title": "n8n (⭐212k)",
                   "kind": "repo",
                   "repo": "n8n-io/n8n",
                   "url": "https://github.com/n8n-io/n8n",
@@ -228735,7 +228874,7 @@
                     "Integration",
                     "Projects",
                     "Self-Service Integration",
-                    "n8n (⭐211k)"
+                    "n8n (⭐212k)"
                   ],
                   "parentId": "root-platforms-integration-projects-self-service-integration"
                 },
@@ -229007,8 +229146,8 @@
                   "parentId": "root-platforms-integration-projects-stream-processing"
                 },
                 {
-                  "id": "root-platforms-integration-projects-stream-processing-ksqldb-318",
-                  "title": "ksqlDB (⭐318)",
+                  "id": "root-platforms-integration-projects-stream-processing-ksqldb-320",
+                  "title": "ksqlDB (⭐320)",
                   "kind": "repo",
                   "repo": "confluentinc/ksql",
                   "url": "https://github.com/confluentinc/ksql",
@@ -229029,7 +229168,7 @@
                     "Integration",
                     "Projects",
                     "Stream Processing",
-                    "ksqlDB (⭐318)"
+                    "ksqlDB (⭐320)"
                   ],
                   "parentId": "root-platforms-integration-projects-stream-processing"
                 },
@@ -229193,8 +229332,8 @@
                   "parentId": "root-platforms-integration-projects-webhook-infrastructure"
                 },
                 {
-                  "id": "root-platforms-integration-projects-webhook-infrastructure-svix-3-4k",
-                  "title": "Svix (⭐3.4k)",
+                  "id": "root-platforms-integration-projects-webhook-infrastructure-svix-3-5k",
+                  "title": "Svix (⭐3.5k)",
                   "kind": "repo",
                   "repo": "svix/svix-webhooks",
                   "url": "https://github.com/svix/svix-webhooks",
@@ -229215,7 +229354,7 @@
                     "Integration",
                     "Projects",
                     "Webhook Infrastructure",
-                    "Svix (⭐3.4k)"
+                    "Svix (⭐3.5k)"
                   ],
                   "parentId": "root-platforms-integration-projects-webhook-infrastructure"
                 }
@@ -236374,8 +236513,8 @@
                   "parentId": "root-platforms-integration-resources-api-specification"
                 },
                 {
-                  "id": "root-platforms-integration-resources-api-specification-arazzo-specification-492",
-                  "title": "Arazzo Specification (⭐492)",
+                  "id": "root-platforms-integration-resources-api-specification-arazzo-specification-497",
+                  "title": "Arazzo Specification (⭐497)",
                   "kind": "repo",
                   "repo": "oai/arazzo-specification",
                   "url": "https://github.com/oai/arazzo-specification",
@@ -236396,7 +236535,7 @@
                     "Integration",
                     "Resources",
                     "API Specification",
-                    "Arazzo Specification (⭐492)"
+                    "Arazzo Specification (⭐497)"
                   ],
                   "parentId": "root-platforms-integration-resources-api-specification"
                 },
@@ -239583,8 +239722,8 @@
                   "depth": 3,
                   "children": [
                     {
-                      "id": "root-platforms-integration-resources-data-formats-json-ndjson-854",
-                      "title": "NDJSON (⭐854)",
+                      "id": "root-platforms-integration-resources-data-formats-json-ndjson-855",
+                      "title": "NDJSON (⭐855)",
                       "kind": "repo",
                       "repo": "ndjson/ndjson-spec",
                       "url": "https://github.com/ndjson/ndjson-spec",
@@ -239606,7 +239745,7 @@
                         "Resources",
                         "Data Formats",
                         "JSON",
-                        "NDJSON (⭐854)"
+                        "NDJSON (⭐855)"
                       ],
                       "parentId": "root-platforms-integration-resources-data-formats-json"
                     },
@@ -241252,7 +241391,7 @@
           "parentId": "root-platforms-integration"
         }
       ],
-      "stars": 573,
+      "stars": 574,
       "forks": 96,
       "language": "Markdown",
       "license": "CC0-1.0",
@@ -241277,8 +241416,8 @@
         "testing",
         "workflow"
       ],
-      "updated": "2026-11-28T15:38:48Z",
-      "pushed": "2026-11-26T07:33:40Z",
+      "updated": "2026-12-05T08:22:42Z",
+      "pushed": "2026-12-01T15:15:49Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -246105,7 +246244,7 @@
           "parentId": "root-platforms-node-red"
         }
       ],
-      "stars": 554,
+      "stars": 555,
       "forks": 34,
       "language": null,
       "license": "CC0-1.0",
@@ -246118,7 +246257,7 @@
         "node-red-contrib",
         "nodered"
       ],
-      "updated": "2026-11-25T09:43:51Z",
+      "updated": "2026-11-29T22:46:14Z",
       "pushed": "2023-02-23T06:12:18Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -249216,7 +249355,7 @@
                   "depth": 3,
                   "children": [],
                   "stars": 114,
-                  "forks": 17,
+                  "forks": 16,
                   "language": null,
                   "license": "CC0-1.0",
                   "topics": [
@@ -249230,7 +249369,7 @@
                     "samples",
                     "tutorials"
                   ],
-                  "updated": "2026-11-04T02:14:33Z",
+                  "updated": "2026-11-30T00:49:35Z",
                   "pushed": "2022-10-14T02:52:46Z",
                   "awesome": true,
                   "path": [
@@ -249252,8 +249391,8 @@
                   "sourceRepo": "zenitysec/awesome-low-code",
                   "depth": 3,
                   "children": [],
-                  "stars": 419,
-                  "forks": 142,
+                  "stars": 418,
+                  "forks": 144,
                   "language": null,
                   "license": "CC0-1.0",
                   "topics": [
@@ -249270,7 +249409,7 @@
                     "website-builder",
                     "workflow-automation"
                   ],
-                  "updated": "2026-11-19T22:09:32Z",
+                  "updated": "2026-11-30T11:27:08Z",
                   "pushed": "2026-11-21T22:16:29Z",
                   "awesome": true,
                   "path": [
@@ -249313,8 +249452,8 @@
           "parentId": "root-platforms-low-code"
         }
       ],
-      "stars": 460,
-      "forks": 61,
+      "stars": 461,
+      "forks": 62,
       "language": null,
       "license": "CC-BY-SA-4.0",
       "topics": [
@@ -249331,7 +249470,7 @@
         "robotic-process-automation",
         "rpa"
       ],
-      "updated": "2026-11-28T16:01:48Z",
+      "updated": "2026-11-30T03:27:19Z",
       "pushed": "2026-04-05T09:39:58Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -249646,8 +249785,8 @@
               "id": "root-platforms-capacitor-official-plugins-camera",
               "title": "Camera",
               "kind": "repo",
-              "repo": "ionic-team/capacitor-plugins",
-              "url": "https://github.com/ionic-team/capacitor-plugins",
+              "repo": "ionic-team/capacitor-camera",
+              "url": "https://github.com/ionic-team/capacitor-camera",
               "description": "Provides the ability to take a photo with the camera or choose an existing one from the photo album.",
               "external": false,
               "sourceRepo": "riderx/awesome-capacitor",
@@ -249906,8 +250045,8 @@
               "id": "root-platforms-capacitor-official-plugins-local-notifications",
               "title": "Local Notifications",
               "kind": "repo",
-              "repo": "ionic-team/capacitor-plugins",
-              "url": "https://github.com/ionic-team/capacitor-plugins",
+              "repo": "ionic-team/capacitor-local-notifications",
+              "url": "https://github.com/ionic-team/capacitor-local-notifications",
               "description": "Provides a way to schedule device notifications locally (i.e. without a server sending push notifications).",
               "external": false,
               "sourceRepo": "riderx/awesome-capacitor",
@@ -259837,6 +259976,60 @@
                     "OTA updates in CI/CD"
                   ],
                   "parentId": "root-platforms-capacitor-learning-community-tutorials"
+                },
+                {
+                  "id": "root-platforms-capacitor-learning-community-tutorials-capacitor-cloud-build-services-compared",
+                  "title": "Capacitor cloud build services compared",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://capgo.app/best/capacitor-cloud-build/",
+                  "description": "Capgo Builder, Codemagic, Bitrise, Capawesome Cloud, GitHub Actions with Fastlane, and Ionic Appflow side by side.",
+                  "external": true,
+                  "sourceRepo": "riderx/awesome-capacitor",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Capacitor",
+                    "Learning",
+                    "Community Tutorials",
+                    "Capacitor cloud build services compared"
+                  ],
+                  "parentId": "root-platforms-capacitor-learning-community-tutorials"
+                },
+                {
+                  "id": "root-platforms-capacitor-learning-community-tutorials-staged-rollouts-for-capacitor-apps",
+                  "title": "Staged rollouts for Capacitor apps",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://capgo.app/blog/capacitor-staged-rollouts/",
+                  "description": "Percentage rollouts for live updates with auto-pause and rollback, plus App Store phased release and Google Play staged rollout.",
+                  "external": true,
+                  "sourceRepo": "riderx/awesome-capacitor",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Capacitor",
+                    "Learning",
+                    "Community Tutorials",
+                    "Staged rollouts for Capacitor apps"
+                  ],
+                  "parentId": "root-platforms-capacitor-learning-community-tutorials"
                 }
               ],
               "stars": 0,
@@ -260935,8 +261128,8 @@
                 "ionic3",
                 "javascript"
               ],
-              "updated": "2026-11-19T19:55:29Z",
-              "pushed": "2026-11-19T18:01:21Z",
+              "updated": "2026-12-02T09:44:58Z",
+              "pushed": "2026-12-03T12:30:52Z",
               "awesome": true,
               "path": [
                 "Capacitor",
@@ -261263,8 +261456,8 @@
           "parentId": "root-platforms-capacitor"
         }
       ],
-      "stars": 641,
-      "forks": 69,
+      "stars": 642,
+      "forks": 72,
       "language": "HTML",
       "license": "CC0-1.0",
       "topics": [
@@ -261274,8 +261467,8 @@
         "capacitor-plugin",
         "ionic"
       ],
-      "updated": "2026-11-11T00:29:13Z",
-      "pushed": "2026-10-30T12:58:17Z",
+      "updated": "2026-12-04T21:51:05Z",
+      "pushed": "2026-12-03T12:44:12Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -266584,8 +266777,8 @@
               "sourceRepo": "esri/awesome-arcgis-developer",
               "depth": 2,
               "children": [],
-              "stars": 1393,
-              "forks": 261,
+              "stars": 1396,
+              "forks": 262,
               "language": "HTML",
               "license": "CC0-1.0",
               "topics": [
@@ -266598,7 +266791,7 @@
                 "satellite-data",
                 "satellite-imagery"
               ],
-              "updated": "2026-11-28T22:20:06Z",
+              "updated": "2026-12-04T01:44:31Z",
               "pushed": "2026-05-13T19:36:13Z",
               "awesome": true,
               "path": [
@@ -266619,8 +266812,8 @@
               "sourceRepo": "esri/awesome-arcgis-developer",
               "depth": 2,
               "children": [],
-              "stars": 2558,
-              "forks": 218,
+              "stars": 2559,
+              "forks": 221,
               "language": null,
               "license": "CC0-1.0",
               "topics": [
@@ -266629,8 +266822,8 @@
                 "geojson",
                 "list"
               ],
-              "updated": "2026-11-22T19:54:12Z",
-              "pushed": "2026-11-12T15:29:05Z",
+              "updated": "2026-12-02T12:04:01Z",
+              "pushed": "2026-12-04T13:53:12Z",
               "awesome": true,
               "path": [
                 "ArcGIS Developer",
@@ -266650,8 +266843,8 @@
               "sourceRepo": "esri/awesome-arcgis-developer",
               "depth": 2,
               "children": [],
-              "stars": 5400,
-              "forks": 902,
+              "stars": 5409,
+              "forks": 920,
               "language": null,
               "license": "CC0-1.0",
               "topics": [
@@ -266671,7 +266864,7 @@
                 "spatial-analysis",
                 "spatial-data"
               ],
-              "updated": "2026-11-28T22:17:31Z",
+              "updated": "2026-12-06T04:41:49Z",
               "pushed": "2026-11-18T20:03:15Z",
               "awesome": true,
               "path": [
@@ -266692,8 +266885,8 @@
               "sourceRepo": "esri/awesome-arcgis-developer",
               "depth": 2,
               "children": [],
-              "stars": 5644,
-              "forks": 937,
+              "stars": 5654,
+              "forks": 951,
               "language": null,
               "license": "MIT",
               "topics": [
@@ -266706,7 +266899,7 @@
                 "map",
                 "spatial-analysis"
               ],
-              "updated": "2026-11-28T23:29:43Z",
+              "updated": "2026-12-06T04:42:31Z",
               "pushed": "2026-07-21T09:10:54Z",
               "awesome": true,
               "path": [
@@ -266728,7 +266921,7 @@
               "depth": 2,
               "children": [],
               "stars": 3627,
-              "forks": 417,
+              "forks": 420,
               "language": "JavaScript",
               "license": "CC0-1.0",
               "topics": [
@@ -266762,8 +266955,8 @@
               "sourceRepo": "esri/awesome-arcgis-developer",
               "depth": 2,
               "children": [],
-              "stars": 1891,
-              "forks": 551,
+              "stars": 1894,
+              "forks": 555,
               "language": null,
               "license": "CC0-1.0",
               "topics": [
@@ -266788,7 +266981,7 @@
                 "simulation",
                 "subsurface"
               ],
-              "updated": "2026-11-28T23:28:27Z",
+              "updated": "2026-12-01T21:59:50Z",
               "pushed": "2026-11-18T06:19:27Z",
               "awesome": true,
               "path": [
@@ -266809,8 +267002,8 @@
               "sourceRepo": "esri/awesome-arcgis-developer",
               "depth": 2,
               "children": [],
-              "stars": 80550,
-              "forks": 11970,
+              "stars": 80680,
+              "forks": 11982,
               "language": null,
               "license": "MIT",
               "topics": [
@@ -266819,8 +267012,8 @@
                 "datasets",
                 "opendata"
               ],
-              "updated": "2026-11-29T09:41:58Z",
-              "pushed": "2026-11-28T17:38:19Z",
+              "updated": "2026-12-06T09:57:25Z",
+              "pushed": "2026-12-05T18:07:25Z",
               "awesome": true,
               "path": [
                 "ArcGIS Developer",
@@ -266840,7 +267033,7 @@
               "sourceRepo": "esri/awesome-arcgis-developer",
               "depth": 2,
               "children": [],
-              "stars": 2383,
+              "stars": 2386,
               "forks": 412,
               "language": null,
               "license": null,
@@ -266851,7 +267044,7 @@
                 "deep-learning",
                 "remote-sensing"
               ],
-              "updated": "2026-11-27T02:10:57Z",
+              "updated": "2026-12-04T15:39:07Z",
               "pushed": "2026-09-09T08:17:49Z",
               "awesome": true,
               "path": [
@@ -266872,8 +267065,8 @@
               "sourceRepo": "esri/awesome-arcgis-developer",
               "depth": 2,
               "children": [],
-              "stars": 3924,
-              "forks": 667,
+              "stars": 3926,
+              "forks": 666,
               "language": null,
               "license": "MIT",
               "topics": [
@@ -266886,7 +267079,7 @@
                 "remote-sensing",
                 "satellite-imagery"
               ],
-              "updated": "2026-11-23T20:32:13Z",
+              "updated": "2026-12-04T06:32:12Z",
               "pushed": "2022-07-14T18:02:46Z",
               "awesome": true,
               "path": [
@@ -266907,7 +267100,7 @@
               "sourceRepo": "esri/awesome-arcgis-developer",
               "depth": 2,
               "children": [],
-              "stars": 10853,
+              "stars": 10856,
               "forks": 2445,
               "language": null,
               "license": null,
@@ -266917,7 +267110,7 @@
                 "evaluation",
                 "semantic-segmentation"
               ],
-              "updated": "2026-11-29T04:27:53Z",
+              "updated": "2026-12-05T09:34:01Z",
               "pushed": "2021-05-08T13:40:11Z",
               "awesome": true,
               "path": [
@@ -266938,12 +267131,12 @@
               "sourceRepo": "esri/awesome-arcgis-developer",
               "depth": 2,
               "children": [],
-              "stars": 2639,
-              "forks": 294,
+              "stars": 2641,
+              "forks": 295,
               "language": null,
               "license": "CC0-1.0",
               "topics": [],
-              "updated": "2026-11-26T15:43:09Z",
+              "updated": "2026-12-04T15:40:06Z",
               "pushed": "2026-11-14T17:44:17Z",
               "awesome": true,
               "path": [
@@ -268748,7 +268941,7 @@
               "sourceRepo": "dotintent/awesome-ble",
               "depth": 2,
               "children": [],
-              "stars": 625,
+              "stars": 627,
               "forks": 61,
               "language": null,
               "license": null,
@@ -268764,7 +268957,7 @@
                 "pentesting",
                 "security"
               ],
-              "updated": "2026-11-27T11:42:58Z",
+              "updated": "2026-12-04T19:47:10Z",
               "pushed": "2025-10-03T22:06:03Z",
               "awesome": true,
               "path": [
@@ -275759,7 +275952,7 @@
           "parentId": "root-platforms-uno-platform"
         }
       ],
-      "stars": 81,
+      "stars": 82,
       "forks": 15,
       "language": null,
       "license": "CC0-1.0",
@@ -275776,7 +275969,7 @@
         "webassembly",
         "winappsdk"
       ],
-      "updated": "2026-11-24T22:05:29Z",
+      "updated": "2026-12-03T04:37:21Z",
       "pushed": "2026-11-20T16:51:59Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -276967,6 +277160,33 @@
                     "Plugins",
                     "JavaScript - Community",
                     "ejentum-genkit"
+                  ],
+                  "parentId": "root-platforms-firebase-genkit-plugins-javascript-community"
+                },
+                {
+                  "id": "root-platforms-firebase-genkit-plugins-javascript-community-traceai-genkit",
+                  "title": "@traceai/genkit",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://docs.futureagi.com/docs/integrations/traceai/genkit",
+                  "description": "Span processor that sends Genkit's OpenTelemetry spans for flows, models and tools to Future AGI for tracing.",
+                  "external": true,
+                  "sourceRepo": "xavidop/awesome-firebase-genkit",
+                  "depth": 4,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Firebase Genkit",
+                    "Plugins",
+                    "JavaScript - Community",
+                    "@traceai/genkit"
                   ],
                   "parentId": "root-platforms-firebase-genkit-plugins-javascript-community"
                 }
@@ -282290,8 +282510,8 @@
           "parentId": "root-platforms-backstage"
         }
       ],
-      "stars": 100,
-      "forks": 14,
+      "stars": 101,
+      "forks": 15,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -282302,7 +282522,7 @@
         "developer-tools",
         "idp"
       ],
-      "updated": "2026-10-30T08:50:45Z",
+      "updated": "2026-12-02T23:01:37Z",
       "pushed": "2026-10-27T19:53:33Z",
       "awesome": true,
       "readmeStatus": "expanded",

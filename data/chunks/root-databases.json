@@ -243,12 +243,12 @@
           "parentId": "root-databases-database"
         }
       ],
-      "stars": 1377,
+      "stars": 1379,
       "forks": 186,
       "language": null,
       "license": null,
       "topics": [],
-      "updated": "2026-11-19T19:18:26Z",
+      "updated": "2026-12-05T03:10:18Z",
       "pushed": "2024-03-04T12:40:15Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -3570,6 +3570,32 @@
           "url": "https://github.com/shlomi-noach/awesome-mysql#incubating",
           "children": [
             {
+              "id": "root-databases-mysql-incubating-innodump",
+              "title": "InnoDump",
+              "kind": "repo",
+              "repo": "przemekmalkowski/innodump",
+              "url": "https://github.com/przemekmalkowski/innodump",
+              "description": "Offline dump utility for InnoDB, MyISAM and MyRocks.",
+              "external": false,
+              "sourceRepo": "shlomi-noach/awesome-mysql",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "MySQL",
+                "Incubating",
+                "InnoDump"
+              ],
+              "parentId": "root-databases-mysql-incubating"
+            },
+            {
               "id": "root-databases-mysql-incubating-masume",
               "title": "masume",
               "kind": "repo",
@@ -3638,12 +3664,12 @@
         }
       ],
       "stars": 2619,
-      "forks": 433,
+      "forks": 436,
       "language": "Python",
       "license": "NOASSERTION",
       "topics": [],
-      "updated": "2026-11-17T20:17:12Z",
-      "pushed": "2026-11-24T13:27:17Z",
+      "updated": "2026-12-05T02:40:20Z",
+      "pushed": "2026-12-01T15:48:30Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -3662,8 +3688,8 @@
       "sourceRepo": "sindresorhus/awesome",
       "depth": 1,
       "children": [],
-      "stars": 3073,
-      "forks": 166,
+      "stars": 3072,
+      "forks": 169,
       "language": "Python",
       "license": null,
       "topics": [
@@ -3676,7 +3702,7 @@
         "rdbms",
         "sqlalchemy"
       ],
-      "updated": "2026-11-28T14:17:57Z",
+      "updated": "2026-12-06T06:29:20Z",
       "pushed": "2026-06-08T08:36:57Z",
       "awesome": true,
       "readmeStatus": "empty",
@@ -11568,8 +11594,8 @@
           "parentId": "root-databases-mongodb"
         }
       ],
-      "stars": 2684,
-      "forks": 380,
+      "stars": 2685,
+      "forks": 385,
       "language": null,
       "license": null,
       "topics": [
@@ -11579,7 +11605,7 @@
         "mongodb",
         "mongodb-resources"
       ],
-      "updated": "2026-11-28T18:08:50Z",
+      "updated": "2026-12-05T09:35:40Z",
       "pushed": "2026-11-06T16:11:13Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -16260,8 +16286,8 @@
           "parentId": "root-databases-postgresql"
         }
       ],
-      "stars": 12198,
-      "forks": 1113,
+      "stars": 12204,
+      "forks": 1123,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -16269,8 +16295,8 @@
         "postgres",
         "postgresql"
       ],
-      "updated": "2026-11-29T09:26:47Z",
-      "pushed": "2026-11-05T17:24:35Z",
+      "updated": "2026-12-05T18:15:18Z",
+      "pushed": "2026-12-01T08:35:14Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -30033,8 +30059,8 @@
           "parentId": "root-databases-database-tools"
         }
       ],
-      "stars": 5373,
-      "forks": 525,
+      "stars": 5377,
+      "forks": 530,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -30048,7 +30074,7 @@
         "sql-client",
         "visualization"
       ],
-      "updated": "2026-11-29T00:18:49Z",
+      "updated": "2026-12-06T01:42:11Z",
       "pushed": "2026-10-03T22:23:45Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -31991,7 +32017,7 @@
         }
       ],
       "stars": 489,
-      "forks": 94,
+      "forks": 101,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -32464,32 +32490,6 @@
               "parentId": "root-databases-pocketbase-top-pocketbase-specific-projects-100-stars"
             },
             {
-              "id": "root-databases-pocketbase-top-pocketbase-specific-projects-100-stars-refine-pocketbase",
-              "title": "refine-pocketbase",
-              "kind": "repo",
-              "repo": "kruschid/refine-pocketbase",
-              "url": "https://github.com/kruschid/refine-pocketbase",
-              "description": "Data, auth and live providers for building refine apps on PocketBase.",
-              "external": false,
-              "sourceRepo": "benallfree/awesome-pocketbase",
-              "depth": 2,
-              "children": [],
-              "stars": 0,
-              "forks": 0,
-              "language": null,
-              "license": null,
-              "topics": [],
-              "updated": null,
-              "pushed": null,
-              "awesome": false,
-              "path": [
-                "PocketBase",
-                "Top PocketBase-specific Projects (>100 stars)",
-                "refine-pocketbase"
-              ],
-              "parentId": "root-databases-pocketbase-top-pocketbase-specific-projects-100-stars"
-            },
-            {
               "id": "root-databases-pocketbase-top-pocketbase-specific-projects-100-stars-pocketblocks",
               "title": "PocketBlocks",
               "kind": "repo",
@@ -32512,6 +32512,32 @@
                 "PocketBase",
                 "Top PocketBase-specific Projects (>100 stars)",
                 "PocketBlocks"
+              ],
+              "parentId": "root-databases-pocketbase-top-pocketbase-specific-projects-100-stars"
+            },
+            {
+              "id": "root-databases-pocketbase-top-pocketbase-specific-projects-100-stars-refine-pocketbase",
+              "title": "refine-pocketbase",
+              "kind": "repo",
+              "repo": "kruschid/refine-pocketbase",
+              "url": "https://github.com/kruschid/refine-pocketbase",
+              "description": "Data, auth and live providers for building refine apps on PocketBase.",
+              "external": false,
+              "sourceRepo": "benallfree/awesome-pocketbase",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "PocketBase",
+                "Top PocketBase-specific Projects (>100 stars)",
+                "refine-pocketbase"
               ],
               "parentId": "root-databases-pocketbase-top-pocketbase-specific-projects-100-stars"
             }
@@ -35402,7 +35428,7 @@
         }
       ],
       "stars": 1213,
-      "forks": 67,
+      "forks": 68,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -35411,8 +35437,8 @@
         "golang",
         "pocketbase"
       ],
-      "updated": "2026-11-29T09:19:12Z",
-      "pushed": "2026-11-26T19:00:33Z",
+      "updated": "2026-12-03T01:43:45Z",
+      "pushed": "2026-12-03T11:36:58Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
