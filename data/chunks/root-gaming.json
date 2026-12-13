@@ -13479,12 +13479,12 @@
               "sourceRepo": "godotengine/awesome-godot",
               "depth": 2,
               "children": [],
-              "stars": 37,
-              "forks": 4,
+              "stars": 36,
+              "forks": 3,
               "language": null,
               "license": "CC0-1.0",
               "topics": [],
-              "updated": "2026-11-24T16:28:10Z",
+              "updated": "2026-12-12T05:17:02Z",
               "pushed": "2025-02-21T00:00:53Z",
               "awesome": true,
               "path": [
@@ -26112,7 +26112,7 @@
           "parentId": "root-gaming-open-source-games"
         }
       ],
-      "stars": 3471,
+      "stars": 3492,
       "forks": 333,
       "language": null,
       "license": "CC0-1.0",
@@ -26122,7 +26122,7 @@
         "games",
         "opensource"
       ],
-      "updated": "2026-12-05T13:34:48Z",
+      "updated": "2026-12-13T01:29:04Z",
       "pushed": "2026-11-16T14:24:01Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -26762,8 +26762,8 @@
           "parentId": "root-gaming-l-ve"
         }
       ],
-      "stars": 4579,
-      "forks": 249,
+      "stars": 4583,
+      "forks": 248,
       "language": "PowerShell",
       "license": "CC0-1.0",
       "topics": [
@@ -26773,7 +26773,7 @@
         "love2d",
         "lua"
       ],
-      "updated": "2026-12-06T01:43:18Z",
+      "updated": "2026-12-13T15:37:06Z",
       "pushed": "2026-09-26T21:02:34Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -29616,8 +29616,8 @@
           "parentId": "root-gaming-pico-8"
         }
       ],
-      "stars": 3097,
-      "forks": 104,
+      "stars": 3101,
+      "forks": 103,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -29635,7 +29635,7 @@
         "pico-8",
         "pico8"
       ],
-      "updated": "2026-12-05T17:03:54Z",
+      "updated": "2026-12-11T21:50:27Z",
       "pushed": "2026-11-28T18:01:47Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -32601,6 +32601,33 @@
                     "wla-dx"
                   ],
                   "parentId": "root-gaming-game-boy-development-software-development-assemblers"
+                },
+                {
+                  "id": "root-gaming-game-boy-development-software-development-assemblers-vasm",
+                  "title": "vasm",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://sun.hasenbraten.de/vasm/",
+                  "description": "A portable and retargetable assembler, with source code available by email.",
+                  "external": true,
+                  "sourceRepo": "gbdev/awesome-gbdev",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Game Boy Development",
+                    "Software Development",
+                    "Assemblers",
+                    "vasm"
+                  ],
+                  "parentId": "root-gaming-game-boy-development-software-development-assemblers"
                 }
               ],
               "stars": 0,
@@ -32789,6 +32816,33 @@
                     "Software Development",
                     "Compilers",
                     "LLVM-Z80 †"
+                  ],
+                  "parentId": "root-gaming-game-boy-development-software-development-compilers"
+                },
+                {
+                  "id": "root-gaming-game-boy-development-software-development-compilers-z88dk",
+                  "title": "Z88DK",
+                  "kind": "repo",
+                  "repo": "z88dk/z88dk",
+                  "url": "https://github.com/z88dk/z88dk",
+                  "description": "A development kit (C compiler, assembler, linker, libraries) for Z80 family machines including the Game Boy SM83.",
+                  "external": false,
+                  "sourceRepo": "gbdev/awesome-gbdev",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Game Boy Development",
+                    "Software Development",
+                    "Compilers",
+                    "Z88DK"
                   ],
                   "parentId": "root-gaming-game-boy-development-software-development-compilers"
                 },
@@ -33335,6 +33389,60 @@
                     "Emulicious"
                   ],
                   "parentId": "root-gaming-game-boy-development-software-development-emulators"
+                },
+                {
+                  "id": "root-gaming-game-boy-development-software-development-emulators-bsnes",
+                  "title": "bsnes",
+                  "kind": "repo",
+                  "repo": "bsnes-emu/bsnes",
+                  "url": "https://github.com/bsnes-emu/bsnes",
+                  "description": "A multi-platform emulator Super Nintendo (Super Famicom) emulator with true Super Game Boy emulation (using the SameBoy core).",
+                  "external": false,
+                  "sourceRepo": "gbdev/awesome-gbdev",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Game Boy Development",
+                    "Software Development",
+                    "Emulators",
+                    "bsnes"
+                  ],
+                  "parentId": "root-gaming-game-boy-development-software-development-emulators"
+                },
+                {
+                  "id": "root-gaming-game-boy-development-software-development-emulators-higan",
+                  "title": "higan",
+                  "kind": "repo",
+                  "repo": "higan-emu/higan",
+                  "url": "https://github.com/higan-emu/higan",
+                  "description": "A multi-system emulator that includes proper Super Game Boy emulation.",
+                  "external": false,
+                  "sourceRepo": "gbdev/awesome-gbdev",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Game Boy Development",
+                    "Software Development",
+                    "Emulators",
+                    "higan"
+                  ],
+                  "parentId": "root-gaming-game-boy-development-software-development-emulators"
                 }
               ],
               "stars": 0,
@@ -33590,6 +33698,34 @@
                       "parentId": "root-gaming-game-boy-development-software-development-tools-development-tools"
                     },
                     {
+                      "id": "root-gaming-game-boy-development-software-development-tools-development-tools-gb-rom-layout-explorer",
+                      "title": "GB ROM layout explorer",
+                      "kind": "link",
+                      "repo": "",
+                      "url": "https://codeberg.org/ISSOtm/gb-rom-layout-explorer",
+                      "description": "A Rust program that lets you explore your RGBDS ROM's layout interactively.",
+                      "external": true,
+                      "sourceRepo": "gbdev/awesome-gbdev",
+                      "depth": 4,
+                      "children": [],
+                      "stars": 0,
+                      "forks": 0,
+                      "language": null,
+                      "license": null,
+                      "topics": [],
+                      "updated": null,
+                      "pushed": null,
+                      "awesome": false,
+                      "path": [
+                        "Game Boy Development",
+                        "Software Development",
+                        "Tools",
+                        "Development tools",
+                        "GB ROM layout explorer"
+                      ],
+                      "parentId": "root-gaming-game-boy-development-software-development-tools-development-tools"
+                    },
+                    {
                       "id": "root-gaming-game-boy-development-software-development-tools-development-tools-awake",
                       "title": "awake",
                       "kind": "repo",
@@ -33707,7 +33843,7 @@
                       "kind": "repo",
                       "repo": "rondnelson99/opcode_count",
                       "url": "https://github.com/rondnelson99/opcode_count",
-                      "description": "Generates statistics on which CPU instructions are run the most often using Python and Emulicious",
+                      "description": "Generates statistics on which CPU instructions are run the most often using Python and Emulicious.",
                       "external": false,
                       "sourceRepo": "gbdev/awesome-gbdev",
                       "depth": 4,
@@ -33726,6 +33862,62 @@
                         "Tools",
                         "Development tools",
                         "opcodecount"
+                      ],
+                      "parentId": "root-gaming-game-boy-development-software-development-tools-development-tools"
+                    },
+                    {
+                      "id": "root-gaming-game-boy-development-software-development-tools-development-tools-rgbenv",
+                      "title": "rgbenv",
+                      "kind": "repo",
+                      "repo": "gbdev/rgbenv",
+                      "url": "https://github.com/gbdev/rgbenv",
+                      "description": "A version manager for RGBDS. Lets you switch between multiple versions of RGBDS to suit different projects.",
+                      "external": false,
+                      "sourceRepo": "gbdev/awesome-gbdev",
+                      "depth": 4,
+                      "children": [],
+                      "stars": 0,
+                      "forks": 0,
+                      "language": null,
+                      "license": null,
+                      "topics": [],
+                      "updated": null,
+                      "pushed": null,
+                      "awesome": false,
+                      "path": [
+                        "Game Boy Development",
+                        "Software Development",
+                        "Tools",
+                        "Development tools",
+                        "rgbenv"
+                      ],
+                      "parentId": "root-gaming-game-boy-development-software-development-tools-development-tools"
+                    },
+                    {
+                      "id": "root-gaming-game-boy-development-software-development-tools-development-tools-rgbobj",
+                      "title": "rgbobj",
+                      "kind": "repo",
+                      "repo": "gbdev/rgbobj",
+                      "url": "https://github.com/gbdev/rgbobj",
+                      "description": "A Rust program that allows examining RGBDS object files (\"RGB objects\") in a human-friendly manner.",
+                      "external": false,
+                      "sourceRepo": "gbdev/awesome-gbdev",
+                      "depth": 4,
+                      "children": [],
+                      "stars": 0,
+                      "forks": 0,
+                      "language": null,
+                      "license": null,
+                      "topics": [],
+                      "updated": null,
+                      "pushed": null,
+                      "awesome": false,
+                      "path": [
+                        "Game Boy Development",
+                        "Software Development",
+                        "Tools",
+                        "Development tools",
+                        "rgbobj"
                       ],
                       "parentId": "root-gaming-game-boy-development-software-development-tools-development-tools"
                     }
@@ -40858,8 +41050,8 @@
           "parentId": "root-gaming-game-boy-development"
         }
       ],
-      "stars": 4560,
-      "forks": 198,
+      "stars": 4563,
+      "forks": 200,
       "language": "JavaScript",
       "license": "GPL-3.0",
       "topics": [
@@ -40883,8 +41075,8 @@
         "retrogaming",
         "tools"
       ],
-      "updated": "2026-12-04T19:18:03Z",
-      "pushed": "2026-11-19T22:28:32Z",
+      "updated": "2026-12-13T13:30:15Z",
+      "pushed": "2026-12-10T19:33:42Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -45612,12 +45804,12 @@
               "sourceRepo": "stetso/awesome-gideros",
               "depth": 2,
               "children": [],
-              "stars": 4600,
-              "forks": 349,
+              "stars": 4605,
+              "forks": 348,
               "language": null,
               "license": null,
               "topics": [],
-              "updated": "2026-12-05T00:28:00Z",
+              "updated": "2026-12-13T08:05:40Z",
               "pushed": "2024-08-11T17:32:00Z",
               "awesome": true,
               "path": [
@@ -45638,8 +45830,8 @@
               "sourceRepo": "stetso/awesome-gideros",
               "depth": 2,
               "children": [],
-              "stars": 4579,
-              "forks": 249,
+              "stars": 4583,
+              "forks": 248,
               "language": "PowerShell",
               "license": "CC0-1.0",
               "topics": [
@@ -45649,7 +45841,7 @@
                 "love2d",
                 "lua"
               ],
-              "updated": "2026-12-06T01:43:18Z",
+              "updated": "2026-12-13T15:37:06Z",
               "pushed": "2026-09-26T21:02:34Z",
               "awesome": true,
               "path": [
@@ -50052,8 +50244,8 @@
           "parentId": "root-gaming-minecraft"
         }
       ],
-      "stars": 672,
-      "forks": 77,
+      "stars": 675,
+      "forks": 80,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -50061,7 +50253,7 @@
         "awesome-list",
         "minecraft"
       ],
-      "updated": "2026-12-03T16:50:28Z",
+      "updated": "2026-12-10T02:28:05Z",
       "pushed": "2025-08-23T13:16:01Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -53831,12 +54023,12 @@
                   "sourceRepo": "tomodachi94/awesome-computercraft",
                   "depth": 3,
                   "children": [],
-                  "stars": 4600,
-                  "forks": 349,
+                  "stars": 4605,
+                  "forks": 348,
                   "language": null,
                   "license": null,
                   "topics": [],
-                  "updated": "2026-12-05T00:28:00Z",
+                  "updated": "2026-12-13T08:05:40Z",
                   "pushed": "2024-08-11T17:32:00Z",
                   "awesome": true,
                   "path": [
@@ -54139,7 +54331,7 @@
           "parentId": "root-gaming-computercraft"
         }
       ],
-      "stars": 326,
+      "stars": 327,
       "forks": 18,
       "language": "Just",
       "license": "CC-BY-SA-4.0",
@@ -54150,7 +54342,7 @@
         "computercraft-tweaked",
         "minecraft"
       ],
-      "updated": "2026-11-12T19:58:28Z",
+      "updated": "2026-12-10T01:09:19Z",
       "pushed": "2026-12-02T06:06:56Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -54170,8 +54362,8 @@
       "sourceRepo": "sindresorhus/awesome",
       "depth": 1,
       "children": [],
-      "stars": 1151,
-      "forks": 113,
+      "stars": 1152,
+      "forks": 118,
       "language": null,
       "license": "CC-BY-4.0",
       "topics": [
@@ -54185,7 +54377,7 @@
         "game",
         "games"
       ],
-      "updated": "2026-12-06T07:37:10Z",
+      "updated": "2026-12-12T02:51:29Z",
       "pushed": "2026-11-28T23:30:54Z",
       "awesome": false,
       "path": [
@@ -55002,7 +55194,7 @@
         }
       ],
       "stars": 419,
-      "forks": 19,
+      "forks": 18,
       "language": "Haxe",
       "license": "CC0-1.0",
       "topics": [
@@ -55019,7 +55211,7 @@
         "list",
         "resources"
       ],
-      "updated": "2026-11-28T11:39:21Z",
+      "updated": "2026-12-12T04:44:29Z",
       "pushed": "2023-11-17T21:20:29Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -57691,15 +57883,15 @@
               "sourceRepo": "rafaskb/awesome-libgdx",
               "depth": 2,
               "children": [],
-              "stars": 49711,
-              "forks": 7769,
+              "stars": 49766,
+              "forks": 7778,
               "language": null,
               "license": "CC-BY-SA-4.0",
               "topics": [
                 "awesome",
                 "awesome-list"
               ],
-              "updated": "2026-12-06T05:02:22Z",
+              "updated": "2026-12-13T15:37:04Z",
               "pushed": "2026-09-23T10:50:49Z",
               "awesome": true,
               "path": [
@@ -57798,8 +57990,8 @@
               "sourceRepo": "rafaskb/awesome-libgdx",
               "depth": 2,
               "children": [],
-              "stars": 3253,
-              "forks": 246,
+              "stars": 3261,
+              "forks": 253,
               "language": null,
               "license": "CC-BY-SA-4.0",
               "topics": [
@@ -57809,7 +58001,7 @@
                 "game-development",
                 "game-programming"
               ],
-              "updated": "2026-12-05T14:52:12Z",
+              "updated": "2026-12-12T23:26:28Z",
               "pushed": "2026-08-25T18:12:52Z",
               "awesome": true,
               "path": [
@@ -57835,8 +58027,8 @@
           "parentId": "root-gaming-libgdx"
         }
       ],
-      "stars": 1277,
-      "forks": 83,
+      "stars": 1279,
+      "forks": 85,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -57844,7 +58036,7 @@
         "awesome-list",
         "libgdx"
       ],
-      "updated": "2026-12-01T04:28:44Z",
+      "updated": "2026-12-11T22:10:48Z",
       "pushed": "2024-12-03T21:43:58Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -63991,7 +64183,7 @@
           "parentId": "root-gaming-playcanvas"
         }
       ],
-      "stars": 509,
+      "stars": 510,
       "forks": 63,
       "language": null,
       "license": "CC0-1.0",
@@ -64005,7 +64197,7 @@
         "webgpu",
         "webxr"
       ],
-      "updated": "2026-12-05T02:13:29Z",
+      "updated": "2026-12-12T19:53:12Z",
       "pushed": "2026-12-05T22:22:51Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -67015,6 +67207,32 @@
                 "Game Remakes",
                 "FPS",
                 "Eduke32"
+              ],
+              "parentId": "root-gaming-game-remakes-fps"
+            },
+            {
+              "id": "root-gaming-game-remakes-fps-etgold",
+              "title": "ETGold",
+              "kind": "repo",
+              "repo": "krazyjakee/etgold",
+              "url": "https://github.com/krazyjakee/etgold",
+              "description": "Modern Rust and Bevy client and dedicated server for Wolfenstein: Enemy Territory (Protocol 84) for Windows, macOS, and Linux.",
+              "external": false,
+              "sourceRepo": "radek-sprta/awesome-game-remakes",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Game Remakes",
+                "FPS",
+                "ETGold"
               ],
               "parentId": "root-gaming-game-remakes-fps"
             },
@@ -74673,6 +74891,32 @@
               "parentId": "root-gaming-game-remakes-strategy"
             },
             {
+              "id": "root-gaming-game-remakes-strategy-opencan",
+              "title": "OpenCan",
+              "kind": "repo",
+              "repo": "krazyjakee/opencan",
+              "url": "https://github.com/krazyjakee/opencan",
+              "description": "Modern Rust port and faithful engine reimplementation of Worms 2 (1997) for Windows, macOS, and Linux.",
+              "external": false,
+              "sourceRepo": "radek-sprta/awesome-game-remakes",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Game Remakes",
+                "Strategy",
+                "OpenCan"
+              ],
+              "parentId": "root-gaming-game-remakes-strategy"
+            },
+            {
               "id": "root-gaming-game-remakes-strategy-opendungeonsplus",
               "title": "OpenDungeonsPlus",
               "kind": "repo",
@@ -76664,8 +76908,8 @@
           "parentId": "root-gaming-game-remakes"
         }
       ],
-      "stars": 1639,
-      "forks": 96,
+      "stars": 1651,
+      "forks": 98,
       "language": null,
       "license": "CC-BY-SA-4.0",
       "topics": [
@@ -76676,8 +76920,8 @@
         "games",
         "remake"
       ],
-      "updated": "2026-12-05T22:17:03Z",
-      "pushed": "2026-12-03T06:38:17Z",
+      "updated": "2026-12-12T12:24:47Z",
+      "pushed": "2026-12-10T05:35:49Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -78936,6 +79180,34 @@
                         "Egg Beat!"
                       ],
                       "parentId": "root-gaming-flame-projects-app-releases-arcade"
+                    },
+                    {
+                      "id": "root-gaming-flame-projects-app-releases-arcade-h-hnerjagd",
+                      "title": "Hühnerjagd",
+                      "kind": "topic",
+                      "repo": "",
+                      "url": "",
+                      "description": "Android - A shooting gallery over a sleeping village: ninety seconds a round to shoot the chickens out of the night sky, and thirty-three hidden mechanics to find along the way. By Obrtlik",
+                      "external": false,
+                      "sourceRepo": "flame-engine/awesome-flame",
+                      "depth": 4,
+                      "children": [],
+                      "stars": 0,
+                      "forks": 0,
+                      "language": null,
+                      "license": null,
+                      "topics": [],
+                      "updated": null,
+                      "pushed": null,
+                      "awesome": false,
+                      "path": [
+                        "Flame",
+                        "Projects",
+                        "App Releases",
+                        "Arcade",
+                        "Hühnerjagd"
+                      ],
+                      "parentId": "root-gaming-flame-projects-app-releases-arcade"
                     }
                   ],
                   "stars": 0,
@@ -80795,7 +81067,7 @@
           "parentId": "root-gaming-flame"
         }
       ],
-      "stars": 1399,
+      "stars": 1400,
       "forks": 130,
       "language": null,
       "license": "CC0-1.0",
@@ -80809,8 +81081,8 @@
         "lists",
         "resources"
       ],
-      "updated": "2026-12-03T15:31:54Z",
-      "pushed": "2026-11-28T14:28:51Z",
+      "updated": "2026-12-13T06:32:36Z",
+      "pushed": "2026-12-07T10:47:36Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -82833,7 +83105,7 @@
           "parentId": "root-gaming-discord-communities"
         }
       ],
-      "stars": 3650,
+      "stars": 3654,
       "forks": 216,
       "language": "Python",
       "license": "CC-BY-4.0",
@@ -82847,7 +83119,7 @@
         "game-development",
         "web"
       ],
-      "updated": "2026-12-06T07:47:32Z",
+      "updated": "2026-12-11T21:48:48Z",
       "pushed": "2026-04-25T19:09:39Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -84558,8 +84830,8 @@
           "parentId": "root-gaming-games-of-coding"
         }
       ],
-      "stars": 2178,
-      "forks": 108,
+      "stars": 2180,
+      "forks": 109,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -84570,7 +84842,7 @@
         "programming-language",
         "robocode"
       ],
-      "updated": "2026-12-03T18:25:20Z",
+      "updated": "2026-12-11T21:57:46Z",
       "pushed": "2026-11-11T21:46:24Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -122606,7 +122878,7 @@
           "parentId": "root-gaming-game-engine-development"
         }
       ],
-      "stars": 1461,
+      "stars": 1472,
       "forks": 119,
       "language": null,
       "license": "CC0-1.0",
@@ -122629,7 +122901,7 @@
         "shaders",
         "tools"
       ],
-      "updated": "2026-12-04T22:37:49Z",
+      "updated": "2026-12-12T23:26:31Z",
       "pushed": "2026-12-02T18:13:48Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -133064,8 +133336,8 @@
           "parentId": "root-gaming-gamemaker"
         }
       ],
-      "stars": 517,
-      "forks": 36,
+      "stars": 518,
+      "forks": 35,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -133078,7 +133350,7 @@
         "gamemaker-studio-2",
         "games"
       ],
-      "updated": "2026-12-05T02:13:47Z",
+      "updated": "2026-12-11T20:26:08Z",
       "pushed": "2026-10-13T18:29:10Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -135894,7 +136166,7 @@
           "parentId": "root-gaming-game-production"
         }
       ],
-      "stars": 242,
+      "stars": 244,
       "forks": 12,
       "language": null,
       "license": "CC0-1.0",
@@ -135906,7 +136178,7 @@
         "production",
         "project-management"
       ],
-      "updated": "2026-12-01T05:43:50Z",
+      "updated": "2026-12-12T02:52:03Z",
       "pushed": "2026-12-01T22:01:42Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -144092,7 +144364,7 @@
           "parentId": "root-gaming-babylon-js"
         }
       ],
-      "stars": 359,
+      "stars": 360,
       "forks": 27,
       "language": null,
       "license": "CC0-1.0",
@@ -144104,7 +144376,7 @@
         "webgl",
         "webgpu"
       ],
-      "updated": "2026-11-17T00:23:11Z",
+      "updated": "2026-12-11T19:12:44Z",
       "pushed": "2026-10-08T12:35:50Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -146519,8 +146791,8 @@
           "parentId": "root-gaming-roblox"
         }
       ],
-      "stars": 105,
-      "forks": 13,
+      "stars": 107,
+      "forks": 14,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -146531,7 +146803,7 @@
         "luau",
         "roblox"
       ],
-      "updated": "2026-12-05T22:46:52Z",
+      "updated": "2026-12-12T17:00:54Z",
       "pushed": "2026-12-04T02:32:12Z",
       "awesome": true,
       "readmeStatus": "expanded",

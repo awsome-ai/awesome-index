@@ -703,8 +703,8 @@
           "parentId": "root-health-and-social-science-biomedical-information-extraction"
         }
       ],
-      "stars": 478,
-      "forks": 46,
+      "stars": 481,
+      "forks": 45,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -720,7 +720,7 @@
         "nlp",
         "text-mining"
       ],
-      "updated": "2026-12-02T22:41:19Z",
+      "updated": "2026-12-13T09:04:31Z",
       "pushed": "2026-05-26T15:54:20Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -3423,7 +3423,7 @@
           "parentId": "root-health-and-social-science-computational-neuroscience"
         }
       ],
-      "stars": 1017,
+      "stars": 1019,
       "forks": 89,
       "language": null,
       "license": "CC0-1.0",
@@ -3439,7 +3439,7 @@
         "mathematical-neuroscience",
         "neuroscience"
       ],
-      "updated": "2026-12-04T05:14:41Z",
+      "updated": "2026-12-07T08:46:53Z",
       "pushed": "2024-08-02T18:19:50Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -13471,8 +13471,8 @@
               "sourceRepo": "maehr/awesome-digital-history",
               "depth": 2,
               "children": [],
-              "stars": 2980,
-              "forks": 159,
+              "stars": 2982,
+              "forks": 158,
               "language": null,
               "license": null,
               "topics": [
@@ -13485,7 +13485,7 @@
                 "list",
                 "video"
               ],
-              "updated": "2026-12-05T06:46:34Z",
+              "updated": "2026-12-11T21:51:03Z",
               "pushed": "2023-02-01T09:01:45Z",
               "awesome": true,
               "path": [
@@ -13558,8 +13558,8 @@
               "sourceRepo": "maehr/awesome-digital-history",
               "depth": 2,
               "children": [],
-              "stars": 2848,
-              "forks": 326,
+              "stars": 2852,
+              "forks": 335,
               "language": null,
               "license": "CC-BY-SA-4.0",
               "topics": [
@@ -13572,7 +13572,7 @@
                 "research-tools",
                 "tools"
               ],
-              "updated": "2026-12-05T07:11:01Z",
+              "updated": "2026-12-11T21:51:32Z",
               "pushed": "2026-11-16T11:52:55Z",
               "awesome": true,
               "path": [
@@ -13593,8 +13593,8 @@
               "sourceRepo": "maehr/awesome-digital-history",
               "depth": 2,
               "children": [],
-              "stars": 1034,
-              "forks": 75,
+              "stars": 1048,
+              "forks": 74,
               "language": null,
               "license": "CC0-1.0",
               "topics": [
@@ -13606,7 +13606,7 @@
                 "pandoc",
                 "restructuredtext"
               ],
-              "updated": "2026-12-05T11:29:38Z",
+              "updated": "2026-12-13T03:41:04Z",
               "pushed": "2026-09-15T21:02:37Z",
               "awesome": true,
               "path": [
@@ -13680,8 +13680,8 @@
           "parentId": "root-health-and-social-science-digital-history"
         }
       ],
-      "stars": 372,
-      "forks": 42,
+      "stars": 375,
+      "forks": 43,
       "language": "JavaScript",
       "license": "AGPL-3.0",
       "topics": [
@@ -13700,8 +13700,8 @@
         "maps",
         "newspapers"
       ],
-      "updated": "2026-12-03T22:50:15Z",
-      "pushed": "2026-12-05T17:45:45Z",
+      "updated": "2026-12-13T02:17:49Z",
+      "pushed": "2026-12-11T23:22:15Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -14295,8 +14295,8 @@
           "parentId": "root-health-and-social-science-healthcare"
         }
       ],
-      "stars": 4083,
-      "forks": 598,
+      "stars": 4098,
+      "forks": 603,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -14305,7 +14305,7 @@
         "health",
         "list"
       ],
-      "updated": "2026-12-06T07:23:12Z",
+      "updated": "2026-12-13T12:23:48Z",
       "pushed": "2026-11-11T08:07:29Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -14524,8 +14524,8 @@
           "parentId": "root-health-and-social-science-mental-health"
         }
       ],
-      "stars": 3701,
-      "forks": 223,
+      "stars": 3703,
+      "forks": 226,
       "language": "HTML",
       "license": "CC0-1.0",
       "topics": [
@@ -14535,7 +14535,7 @@
         "mental-health-awareness",
         "self-care"
       ],
-      "updated": "2026-12-03T22:10:48Z",
+      "updated": "2026-12-13T02:17:57Z",
       "pushed": "2025-05-02T20:01:45Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -15218,6 +15218,33 @@
                     "PyNoetic"
                   ],
                   "parentId": "root-health-and-social-science-neuroscience-programming-python"
+                },
+                {
+                  "id": "root-health-and-social-science-neuroscience-programming-python-pcntoolkit",
+                  "title": "PCNtoolkit",
+                  "kind": "repo",
+                  "repo": "predictive-clinical-neuroscience/pcntoolkit",
+                  "url": "https://github.com/predictive-clinical-neuroscience/pcntoolkit",
+                  "description": "Toolbox for normative modelling of neuroimaging and other clinical data.",
+                  "external": false,
+                  "sourceRepo": "analyticalmonk/awesome-neuroscience",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Neuroscience",
+                    "Programming",
+                    "Python",
+                    "PCNtoolkit"
+                  ],
+                  "parentId": "root-health-and-social-science-neuroscience-programming-python"
                 }
               ],
               "stars": 0,
@@ -15531,6 +15558,33 @@
                     "Programming",
                     "JavaScript",
                     "jsPsych"
+                  ],
+                  "parentId": "root-health-and-social-science-neuroscience-programming-javascript"
+                },
+                {
+                  "id": "root-health-and-social-science-neuroscience-programming-javascript-brainpilot",
+                  "title": "BrainPilot",
+                  "kind": "repo",
+                  "repo": "neuroaihub/brainpilot",
+                  "url": "https://github.com/neuroaihub/brainpilot",
+                  "description": "Open-source TypeScript multi-agent research platform for literature review, neural data analysis, coding, and writing, with cloud access and inspectable execution traces.",
+                  "external": false,
+                  "sourceRepo": "analyticalmonk/awesome-neuroscience",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Neuroscience",
+                    "Programming",
+                    "JavaScript",
+                    "BrainPilot"
                   ],
                   "parentId": "root-health-and-social-science-neuroscience-programming-javascript"
                 }
@@ -16249,8 +16303,8 @@
                   "sourceRepo": "analyticalmonk/awesome-neuroscience",
                   "depth": 3,
                   "children": [],
-                  "stars": 80680,
-                  "forks": 11982,
+                  "stars": 80891,
+                  "forks": 12003,
                   "language": null,
                   "license": "MIT",
                   "topics": [
@@ -16259,8 +16313,8 @@
                     "datasets",
                     "opendata"
                   ],
-                  "updated": "2026-12-06T09:57:25Z",
-                  "pushed": "2026-12-05T18:07:25Z",
+                  "updated": "2026-12-13T14:40:24Z",
+                  "pushed": "2026-12-13T01:16:36Z",
                   "awesome": true,
                   "path": [
                     "Neuroscience",
@@ -16594,8 +16648,8 @@
           "parentId": "root-health-and-social-science-neuroscience"
         }
       ],
-      "stars": 1751,
-      "forks": 188,
+      "stars": 1755,
+      "forks": 192,
       "language": null,
       "license": null,
       "topics": [
@@ -16613,8 +16667,8 @@
         "nirs",
         "python"
       ],
-      "updated": "2026-12-02T11:35:34Z",
-      "pushed": "2026-06-24T09:55:59Z",
+      "updated": "2026-12-11T22:01:59Z",
+      "pushed": "2026-12-09T10:51:39Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -18572,8 +18626,8 @@
               "sourceRepo": "dh-tech/awesome-digital-humanities",
               "depth": 2,
               "children": [],
-              "stars": 372,
-              "forks": 42,
+              "stars": 375,
+              "forks": 43,
               "language": "JavaScript",
               "license": "AGPL-3.0",
               "topics": [
@@ -18592,8 +18646,8 @@
                 "maps",
                 "newspapers"
               ],
-              "updated": "2026-12-03T22:50:15Z",
-              "pushed": "2026-12-05T17:45:45Z",
+              "updated": "2026-12-13T02:17:49Z",
+              "pushed": "2026-12-11T23:22:15Z",
               "awesome": true,
               "path": [
                 "Digital Humanities",
@@ -18613,8 +18667,8 @@
               "sourceRepo": "dh-tech/awesome-digital-humanities",
               "depth": 2,
               "children": [],
-              "stars": 566,
-              "forks": 136,
+              "stars": 567,
+              "forks": 137,
               "language": null,
               "license": null,
               "topics": [
@@ -18625,8 +18679,8 @@
                 "iiif-image",
                 "iiif-presentations"
               ],
-              "updated": "2026-12-02T02:49:23Z",
-              "pushed": "2026-11-30T15:12:32Z",
+              "updated": "2026-12-09T18:24:19Z",
+              "pushed": "2026-12-09T18:38:09Z",
               "awesome": true,
               "path": [
                 "Digital Humanities",
@@ -18647,7 +18701,7 @@
               "depth": 2,
               "children": [],
               "stars": 3130,
-              "forks": 390,
+              "forks": 391,
               "language": null,
               "license": "CC0-1.0",
               "topics": [],
@@ -18672,8 +18726,8 @@
               "sourceRepo": "dh-tech/awesome-digital-humanities",
               "depth": 2,
               "children": [],
-              "stars": 1034,
-              "forks": 75,
+              "stars": 1048,
+              "forks": 74,
               "language": null,
               "license": "CC0-1.0",
               "topics": [
@@ -18685,7 +18739,7 @@
                 "pandoc",
                 "restructuredtext"
               ],
-              "updated": "2026-12-05T11:29:38Z",
+              "updated": "2026-12-13T03:41:04Z",
               "pushed": "2026-09-15T21:02:37Z",
               "awesome": true,
               "path": [
@@ -18706,8 +18760,8 @@
               "sourceRepo": "dh-tech/awesome-digital-humanities",
               "depth": 2,
               "children": [],
-              "stars": 2698,
-              "forks": 214,
+              "stars": 2702,
+              "forks": 216,
               "language": null,
               "license": "CC0-1.0",
               "topics": [
@@ -18715,8 +18769,8 @@
                 "awesome-list",
                 "webarchiving"
               ],
-              "updated": "2026-12-02T16:17:09Z",
-              "pushed": "2026-11-06T00:44:30Z",
+              "updated": "2026-12-13T08:47:51Z",
+              "pushed": "2026-12-13T14:18:01Z",
               "awesome": true,
               "path": [
                 "Digital Humanities",
@@ -20254,7 +20308,7 @@
           "parentId": "root-health-and-social-science-digital-humanities"
         }
       ],
-      "stars": 439,
+      "stars": 442,
       "forks": 81,
       "language": "SCSS",
       "license": "CC0-1.0",
@@ -20265,7 +20319,7 @@
         "dh-tools",
         "digital-humanities"
       ],
-      "updated": "2026-12-03T13:53:47Z",
+      "updated": "2026-12-13T03:51:42Z",
       "pushed": "2026-12-04T14:26:21Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -23955,8 +24009,8 @@
               "sourceRepo": "iamcoder/awesome-lucid-dreams",
               "depth": 2,
               "children": [],
-              "stars": 2822,
-              "forks": 297,
+              "stars": 2829,
+              "forks": 304,
               "language": null,
               "license": "NOASSERTION",
               "topics": [
@@ -23970,7 +24024,7 @@
                 "tracking",
                 "wearables"
               ],
-              "updated": "2026-12-05T15:35:27Z",
+              "updated": "2026-12-13T08:49:50Z",
               "pushed": "2026-07-06T15:22:48Z",
               "awesome": true,
               "path": [
@@ -24029,8 +24083,8 @@
               "sourceRepo": "iamcoder/awesome-lucid-dreams",
               "depth": 2,
               "children": [],
-              "stars": 1751,
-              "forks": 188,
+              "stars": 1755,
+              "forks": 192,
               "language": null,
               "license": null,
               "topics": [
@@ -24048,8 +24102,8 @@
                 "nirs",
                 "python"
               ],
-              "updated": "2026-12-02T11:35:34Z",
-              "pushed": "2026-06-24T09:55:59Z",
+              "updated": "2026-12-11T22:01:59Z",
+              "pushed": "2026-12-09T10:51:39Z",
               "awesome": true,
               "path": [
                 "Lucid Dreams",
@@ -24074,7 +24128,7 @@
           "parentId": "root-health-and-social-science-lucid-dreams"
         }
       ],
-      "stars": 181,
+      "stars": 183,
       "forks": 10,
       "language": null,
       "license": "CC0-1.0",
@@ -24084,7 +24138,7 @@
         "lucid-dreaming",
         "rem-sleep"
       ],
-      "updated": "2026-12-03T09:58:51Z",
+      "updated": "2026-12-13T03:59:40Z",
       "pushed": "2026-12-02T21:57:11Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -27414,7 +27468,7 @@
           "parentId": "root-health-and-social-science-neuroimaging"
         }
       ],
-      "stars": 53,
+      "stars": 54,
       "forks": 8,
       "language": "Makefile",
       "license": "CC0-1.0",
@@ -27424,7 +27478,7 @@
         "neuroimaging",
         "neuroimaging-analysis"
       ],
-      "updated": "2026-12-01T00:29:07Z",
+      "updated": "2026-12-07T03:11:48Z",
       "pushed": "2026-12-04T00:33:11Z",
       "awesome": true,
       "readmeStatus": "expanded",

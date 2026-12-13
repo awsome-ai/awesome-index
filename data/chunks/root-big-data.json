@@ -1043,8 +1043,8 @@
       "sourceRepo": "sindresorhus/awesome",
       "depth": 1,
       "children": [],
-      "stars": 80680,
-      "forks": 11982,
+      "stars": 80891,
+      "forks": 12003,
       "language": null,
       "license": "MIT",
       "topics": [
@@ -1053,8 +1053,8 @@
         "datasets",
         "opendata"
       ],
-      "updated": "2026-12-06T09:57:25Z",
-      "pushed": "2026-12-05T18:07:25Z",
+      "updated": "2026-12-13T14:40:24Z",
+      "pushed": "2026-12-13T01:16:36Z",
       "awesome": true,
       "readmeStatus": "empty",
       "path": [
@@ -1558,12 +1558,12 @@
           "parentId": "root-big-data-hadoop"
         }
       ],
-      "stars": 1117,
-      "forks": 252,
+      "stars": 1118,
+      "forks": 253,
       "language": null,
       "license": null,
       "topics": [],
-      "updated": "2026-11-13T03:08:41Z",
+      "updated": "2026-12-13T02:15:16Z",
       "pushed": "2024-05-07T19:21:33Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -3635,6 +3635,33 @@
                     "Databases",
                     "Other",
                     "Pixeltable"
+                  ],
+                  "parentId": "root-big-data-data-engineering-databases-other"
+                },
+                {
+                  "id": "root-big-data-data-engineering-databases-other-beekeeper-studio",
+                  "title": "Beekeeper Studio",
+                  "kind": "repo",
+                  "repo": "beekeeper-studio/beekeeper-studio",
+                  "url": "https://github.com/beekeeper-studio/beekeeper-studio",
+                  "description": "Cross-platform open source database manager for PostgreSQL, MySQL, SQLite, SQL Server, ClickHouse, and more.",
+                  "external": false,
+                  "sourceRepo": "igorbarinov/awesome-data-engineering",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Data Engineering",
+                    "Databases",
+                    "Other",
+                    "Beekeeper Studio"
                   ],
                   "parentId": "root-big-data-data-engineering-databases-other"
                 }
@@ -10585,6 +10612,32 @@
               "parentId": "root-big-data-data-engineering-testing"
             },
             {
+              "id": "root-big-data-data-engineering-testing-autolineage",
+              "title": "AutoLineage",
+              "kind": "repo",
+              "repo": "kishanraj41/autolineage",
+              "url": "https://github.com/kishanraj41/autolineage",
+              "description": "Python library that records operation-level lineage across pandas, scikit-learn and PySpark from a single import, then compares a run against a saved baseline to flag row-count and metric anomalies and name the operation responsible.",
+              "external": false,
+              "sourceRepo": "igorbarinov/awesome-data-engineering",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Data Engineering",
+                "Testing",
+                "AutoLineage"
+              ],
+              "parentId": "root-big-data-data-engineering-testing"
+            },
+            {
               "id": "root-big-data-data-engineering-testing-data-contract-cli",
               "title": "Data Contract CLI",
               "kind": "link",
@@ -11150,16 +11203,16 @@
           "parentId": "root-big-data-data-engineering"
         }
       ],
-      "stars": 9329,
-      "forks": 1707,
+      "stars": 9346,
+      "forks": 1715,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
         "awesome",
         "awesome-list"
       ],
-      "updated": "2026-12-06T01:39:28Z",
-      "pushed": "2026-11-25T21:10:58Z",
+      "updated": "2026-12-13T04:47:58Z",
+      "pushed": "2026-12-13T01:24:35Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -12163,6 +12216,32 @@
                 "Streaming",
                 "Engines and Platforms",
                 "NebulaStream ![C++][language-cpp]"
+              ],
+              "parentId": "root-big-data-streaming-engines-and-platforms"
+            },
+            {
+              "id": "root-big-data-streaming-engines-and-platforms-net-rust-language-rust",
+              "title": "NET ![Rust][language-rust]",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "Brokerless, end-to-end encrypted mesh for event streams, typed RPC and durable logs where every node is an equal peer, with TypeScript, Python, Go and C SDKs.",
+              "external": false,
+              "sourceRepo": "manuzhang/awesome-streaming",
+              "depth": 3,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Streaming",
+                "Engines and Platforms",
+                "NET ![Rust][language-rust]"
               ],
               "parentId": "root-big-data-streaming-engines-and-platforms"
             },
@@ -13981,6 +14060,32 @@
               "parentId": "root-big-data-streaming-data-integration-and-pipelines"
             },
             {
+              "id": "root-big-data-streaming-data-integration-and-pipelines-contrast-flow-rust-language-rust",
+              "title": "Contrast Flow ![Rust][language-rust]",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "Realtime Postgres to Apache Iceberg replication in one Rust binary. Sub-second latency, no Kafka.",
+              "external": false,
+              "sourceRepo": "manuzhang/awesome-streaming",
+              "depth": 3,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Streaming",
+                "Data Integration and Pipelines",
+                "Contrast Flow ![Rust][language-rust]"
+              ],
+              "parentId": "root-big-data-streaming-data-integration-and-pipelines"
+            },
+            {
               "id": "root-big-data-streaming-data-integration-and-pipelines-databus-archived-archived-badge-java-language-java",
               "title": "Databus ![Archived][archived-badge] ![Java][language-java]",
               "kind": "topic",
@@ -14997,8 +15102,8 @@
           "parentId": "root-big-data-streaming"
         }
       ],
-      "stars": 3039,
-      "forks": 335,
+      "stars": 3041,
+      "forks": 334,
       "language": "JavaScript",
       "license": null,
       "topics": [
@@ -15007,8 +15112,8 @@
         "list",
         "stream-processing"
       ],
-      "updated": "2026-12-03T09:47:33Z",
-      "pushed": "2026-12-05T23:53:40Z",
+      "updated": "2026-12-11T21:50:41Z",
+      "pushed": "2026-12-13T07:22:22Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -15858,7 +15963,7 @@
           "parentId": "root-big-data-apache-spark"
         }
       ],
-      "stars": 1904,
+      "stars": 1905,
       "forks": 346,
       "language": "Shell",
       "license": "CC0-1.0",
@@ -15868,7 +15973,7 @@
         "pyspark",
         "sparkr"
       ],
-      "updated": "2026-12-02T05:55:16Z",
+      "updated": "2026-12-11T22:00:34Z",
       "pushed": "2026-02-27T08:06:58Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -16854,7 +16959,7 @@
           "parentId": "root-big-data-qlik"
         }
       ],
-      "stars": 81,
+      "stars": 82,
       "forks": 7,
       "language": null,
       "license": "CC0-1.0",
@@ -16880,7 +16985,7 @@
         "reporting",
         "resources"
       ],
-      "updated": "2026-12-04T15:57:14Z",
+      "updated": "2026-12-13T02:15:12Z",
       "pushed": "2019-11-15T14:27:40Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -18558,7 +18663,7 @@
           "parentId": "root-big-data-splunk"
         }
       ],
-      "stars": 164,
+      "stars": 167,
       "forks": 18,
       "language": null,
       "license": "CC0-1.0",
@@ -18568,7 +18673,7 @@
         "splunk",
         "splunk-resources"
       ],
-      "updated": "2026-11-17T03:47:59Z",
+      "updated": "2026-12-13T02:15:05Z",
       "pushed": "2020-09-11T03:50:06Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -35941,7 +36046,7 @@
                 "structural-attention",
                 "weisfeiler-lehman"
               ],
-              "updated": "2026-12-05T15:07:42Z",
+              "updated": "2026-12-09T00:24:59Z",
               "pushed": "2023-03-18T12:10:08Z",
               "awesome": true,
               "path": [
@@ -35962,7 +36067,7 @@
               "sourceRepo": "briatte/awesome-network-analysis",
               "depth": 2,
               "children": [],
-              "stars": 2454,
+              "stars": 2455,
               "forks": 356,
               "language": "Python",
               "license": "CC0-1.0",
@@ -35988,7 +36093,7 @@
                 "social-network",
                 "unsupervised-learning"
               ],
-              "updated": "2026-12-05T02:06:00Z",
+              "updated": "2026-12-06T11:02:58Z",
               "pushed": "2025-12-20T17:06:00Z",
               "awesome": true,
               "path": [
@@ -39182,8 +39287,8 @@
           "parentId": "root-big-data-network-analysis"
         }
       ],
-      "stars": 4160,
-      "forks": 644,
+      "stars": 4164,
+      "forks": 642,
       "language": "R",
       "license": null,
       "topics": [
@@ -39203,7 +39308,7 @@
         "social-network-analysis",
         "social-networks"
       ],
-      "updated": "2026-12-03T08:36:02Z",
+      "updated": "2026-12-13T15:36:11Z",
       "pushed": "2026-08-20T13:22:11Z",
       "awesome": true,
       "readmeStatus": "expanded",

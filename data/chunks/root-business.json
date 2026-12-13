@@ -899,12 +899,12 @@
           "parentId": "root-business-open-companies"
         }
       ],
-      "stars": 1334,
-      "forks": 54,
+      "stars": 1341,
+      "forks": 55,
       "language": null,
       "license": null,
       "topics": [],
-      "updated": "2026-12-05T23:50:49Z",
+      "updated": "2026-12-13T02:18:10Z",
       "pushed": "2024-03-30T16:18:37Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -3616,12 +3616,12 @@
           "parentId": "root-business-okr-methodology"
         }
       ],
-      "stars": 1824,
+      "stars": 1825,
       "forks": 187,
       "language": null,
       "license": "CC0-1.0",
       "topics": [],
-      "updated": "2026-12-04T23:48:58Z",
+      "updated": "2026-12-13T02:18:06Z",
       "pushed": "2022-08-10T14:42:01Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -7264,8 +7264,8 @@
           "parentId": "root-business-indie"
         }
       ],
-      "stars": 12030,
-      "forks": 784,
+      "stars": 12056,
+      "forks": 786,
       "language": null,
       "license": "NOASSERTION",
       "topics": [
@@ -7279,7 +7279,7 @@
         "passive-income",
         "sideproject"
       ],
-      "updated": "2026-12-05T22:26:16Z",
+      "updated": "2026-12-13T09:08:21Z",
       "pushed": "2024-06-12T21:23:53Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -9491,8 +9491,8 @@
           "parentId": "root-business-clean-tech"
         }
       ],
-      "stars": 480,
-      "forks": 68,
+      "stars": 481,
+      "forks": 69,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -9503,7 +9503,7 @@
         "climate-change-mitigation",
         "environment-friendly"
       ],
-      "updated": "2026-12-03T09:56:22Z",
+      "updated": "2026-12-08T06:49:17Z",
       "pushed": "2026-03-13T09:14:23Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -13172,6 +13172,33 @@
                     "wmap"
                   ],
                   "parentId": "root-business-wardley-maps-apps-mapping"
+                },
+                {
+                  "id": "root-business-wardley-maps-apps-mapping-miragon-wardley-maps-modeler",
+                  "title": "Miragon Wardley Maps Modeler",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://wardley-maps.modeler.miragon.io",
+                  "description": "Open-source (MIT) modeler that draws maps on a canvas and keeps them as plain-text .wmap / .owm files in the OnlineWardleyMaps format, so a map lives in a repository and diffs in pull requests. Runs in the browser without an account and offline, and in VS Code. Online documentation here, source on GitHub.",
+                  "external": true,
+                  "sourceRepo": "wardley-maps-community/awesome-wardley-maps",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Wardley Maps",
+                    "Apps",
+                    "Mapping",
+                    "Miragon Wardley Maps Modeler"
+                  ],
+                  "parentId": "root-business-wardley-maps-apps-mapping"
                 }
               ],
               "stars": 0,
@@ -15219,7 +15246,7 @@
         }
       ],
       "stars": 837,
-      "forks": 67,
+      "forks": 69,
       "language": "HTML",
       "license": "CC0-1.0",
       "topics": [
@@ -15231,7 +15258,7 @@
         "wardleymaps"
       ],
       "updated": "2026-11-24T03:24:31Z",
-      "pushed": "2026-03-06T14:49:23Z",
+      "pushed": "2026-12-11T15:31:53Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -17864,8 +17891,8 @@
                   "sourceRepo": "kdeldycke/awesome-engineering-team-management",
                   "depth": 3,
                   "children": [],
-                  "stars": 1902,
-                  "forks": 369,
+                  "stars": 1904,
+                  "forks": 384,
                   "language": null,
                   "license": null,
                   "topics": [
@@ -17875,7 +17902,7 @@
                     "jobs",
                     "list"
                   ],
-                  "updated": "2026-12-04T22:20:42Z",
+                  "updated": "2026-12-13T10:59:45Z",
                   "pushed": "2026-07-29T12:55:40Z",
                   "awesome": true,
                   "path": [
@@ -19621,7 +19648,7 @@
                   "sourceRepo": "kdeldycke/awesome-engineering-team-management",
                   "depth": 3,
                   "children": [],
-                  "stars": 647,
+                  "stars": 648,
                   "forks": 42,
                   "language": null,
                   "license": "CC0-1.0",
@@ -19631,7 +19658,7 @@
                     "hackerlaws",
                     "mental-models"
                   ],
-                  "updated": "2026-12-05T09:38:50Z",
+                  "updated": "2026-12-07T03:17:10Z",
                   "pushed": "2024-03-04T14:31:04Z",
                   "awesome": true,
                   "path": [
@@ -21529,8 +21556,8 @@
               "sourceRepo": "kdeldycke/awesome-engineering-team-management",
               "depth": 2,
               "children": [],
-              "stars": 51596,
-              "forks": 5068,
+              "stars": 55905,
+              "forks": 5367,
               "language": null,
               "license": null,
               "topics": [
@@ -21538,7 +21565,7 @@
                 "awesome-list",
                 "list"
               ],
-              "updated": "2026-12-06T09:45:39Z",
+              "updated": "2026-12-13T15:13:39Z",
               "pushed": "2026-09-21T15:00:51Z",
               "awesome": true,
               "path": [
@@ -22020,8 +22047,8 @@
               "sourceRepo": "kdeldycke/awesome-engineering-team-management",
               "depth": 2,
               "children": [],
-              "stars": 2491,
-              "forks": 230,
+              "stars": 2499,
+              "forks": 231,
               "language": "CSS",
               "license": "CC0-1.0",
               "topics": [
@@ -22031,7 +22058,7 @@
                 "product",
                 "product-management"
               ],
-              "updated": "2026-12-05T10:06:33Z",
+              "updated": "2026-12-12T14:20:41Z",
               "pushed": "2026-11-07T22:12:37Z",
               "awesome": true,
               "path": [
@@ -23953,12 +23980,12 @@
               "sourceRepo": "kdeldycke/awesome-engineering-team-management",
               "depth": 2,
               "children": [],
-              "stars": 1824,
+              "stars": 1825,
               "forks": 187,
               "language": null,
               "license": "CC0-1.0",
               "topics": [],
-              "updated": "2026-12-04T23:48:58Z",
+              "updated": "2026-12-13T02:18:06Z",
               "pushed": "2022-08-10T14:42:01Z",
               "awesome": true,
               "path": [
@@ -27896,8 +27923,8 @@
           "parentId": "root-business-engineering-team-management"
         }
       ],
-      "stars": 2648,
-      "forks": 195,
+      "stars": 2653,
+      "forks": 196,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -27922,7 +27949,7 @@
         "team-management",
         "transition"
       ],
-      "updated": "2026-12-05T10:06:29Z",
+      "updated": "2026-12-13T12:20:26Z",
       "pushed": "2026-12-05T04:31:21Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -28779,8 +28806,8 @@
           "parentId": "root-business-developer-first-products"
         }
       ],
-      "stars": 1910,
-      "forks": 387,
+      "stars": 1921,
+      "forks": 397,
       "language": null,
       "license": "NOASSERTION",
       "topics": [
@@ -28789,8 +28816,8 @@
         "developer-first",
         "developer-tools"
       ],
-      "updated": "2026-12-06T03:55:44Z",
-      "pushed": "2026-11-09T17:05:35Z",
+      "updated": "2026-12-13T13:06:54Z",
+      "pushed": "2026-12-12T14:18:12Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -34125,8 +34152,8 @@
               "sourceRepo": "kdeldycke/awesome-billing",
               "depth": 2,
               "children": [],
-              "stars": 2336,
-              "forks": 201,
+              "stars": 2337,
+              "forks": 203,
               "language": null,
               "license": "CC0-1.0",
               "topics": [
@@ -34151,8 +34178,8 @@
                 "webauthn",
                 "zero-trust"
               ],
-              "updated": "2026-12-04T04:50:06Z",
-              "pushed": "2026-11-30T15:53:28Z",
+              "updated": "2026-12-11T21:13:20Z",
+              "pushed": "2026-12-07T15:54:38Z",
               "awesome": true,
               "path": [
                 "Billing",
@@ -34224,7 +34251,7 @@
               "sourceRepo": "kdeldycke/awesome-billing",
               "depth": 2,
               "children": [],
-              "stars": 1846,
+              "stars": 1850,
               "forks": 330,
               "language": "Python",
               "license": "CC0-1.0",
@@ -34250,7 +34277,7 @@
                 "logistic-regression",
                 "random-forest"
               ],
-              "updated": "2026-12-01T15:04:48Z",
+              "updated": "2026-12-11T06:26:22Z",
               "pushed": "2026-01-05T12:28:59Z",
               "awesome": true,
               "path": [
@@ -34598,7 +34625,7 @@
                   "sourceRepo": "kdeldycke/awesome-billing",
                   "depth": 3,
                   "children": [],
-                  "stars": 180,
+                  "stars": 181,
                   "forks": 29,
                   "language": null,
                   "license": "CC0-1.0",
@@ -34611,7 +34638,7 @@
                     "reject-inference",
                     "sample-selection"
                   ],
-                  "updated": "2026-11-21T08:07:47Z",
+                  "updated": "2026-12-09T05:10:29Z",
                   "pushed": "2024-02-01T21:37:04Z",
                   "awesome": true,
                   "path": [
@@ -36486,8 +36513,8 @@
           "parentId": "root-business-billing"
         }
       ],
-      "stars": 1391,
-      "forks": 113,
+      "stars": 1393,
+      "forks": 116,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -36512,8 +36539,8 @@
         "usage-based-billing",
         "vat"
       ],
-      "updated": "2026-12-04T22:20:24Z",
-      "pushed": "2026-12-05T16:25:18Z",
+      "updated": "2026-12-11T22:07:25Z",
+      "pushed": "2026-12-12T23:09:54Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -38479,7 +38506,7 @@
           "parentId": "root-business-engineering-strategy"
         }
       ],
-      "stars": 1396,
+      "stars": 1401,
       "forks": 63,
       "language": null,
       "license": "CC0-1.0",
@@ -38490,7 +38517,7 @@
         "strategy",
         "tech-strategy"
       ],
-      "updated": "2026-11-22T11:36:28Z",
+      "updated": "2026-12-11T22:07:12Z",
       "pushed": "2026-02-27T11:26:47Z",
       "awesome": true,
       "readmeStatus": "expanded",
