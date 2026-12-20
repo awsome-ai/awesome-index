@@ -1241,13 +1241,13 @@
           "parentId": "root-decentralized-systems-bitcoin"
         }
       ],
-      "stars": 1359,
-      "forks": 366,
+      "stars": 1357,
+      "forks": 377,
       "language": null,
       "license": null,
       "topics": [],
-      "updated": "2026-12-09T16:55:51Z",
-      "pushed": "2026-11-28T08:25:42Z",
+      "updated": "2026-12-19T16:21:02Z",
+      "pushed": "2026-12-18T19:36:05Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -4504,7 +4504,7 @@
           "parentId": "root-decentralized-systems-ripple"
         }
       ],
-      "stars": 200,
+      "stars": 199,
       "forks": 23,
       "language": null,
       "license": null,
@@ -4512,7 +4512,7 @@
         "awesome",
         "ripple"
       ],
-      "updated": "2026-12-12T02:45:57Z",
+      "updated": "2026-12-19T16:21:02Z",
       "pushed": "2021-07-02T15:40:31Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -8260,8 +8260,8 @@
           "parentId": "root-decentralized-systems-mastodon"
         }
       ],
-      "stars": 65,
-      "forks": 7,
+      "stars": 66,
+      "forks": 8,
       "language": "Markdown",
       "license": "CC0-1.0",
       "topics": [
@@ -8269,7 +8269,7 @@
         "awesome-list",
         "mastodon"
       ],
-      "updated": "2026-12-08T17:26:16Z",
+      "updated": "2026-12-16T18:14:24Z",
       "pushed": "2026-08-30T06:48:33Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -10905,7 +10905,7 @@
         }
       ],
       "stars": 364,
-      "forks": 64,
+      "forks": 65,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -10913,7 +10913,7 @@
         "awesome-list",
         "ethereum"
       ],
-      "updated": "2026-12-11T05:24:54Z",
+      "updated": "2026-12-13T21:08:39Z",
       "pushed": "2024-07-12T08:10:18Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -12418,7 +12418,7 @@
           "parentId": "root-decentralized-systems-blockchain-ai"
         }
       ],
-      "stars": 1163,
+      "stars": 1162,
       "forks": 233,
       "language": null,
       "license": null,
@@ -12429,7 +12429,7 @@
         "blockchain",
         "machine-learning"
       ],
-      "updated": "2026-12-09T15:49:04Z",
+      "updated": "2026-12-19T16:21:03Z",
       "pushed": "2026-02-06T19:23:10Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -36461,7 +36461,7 @@
         }
       ],
       "stars": 123,
-      "forks": 28,
+      "forks": 27,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -37253,7 +37253,7 @@
                   "kind": "repo",
                   "repo": "algorand/falcon",
                   "url": "https://github.com/algorand/falcon",
-                  "description": "Official Go implementation of the NIST-selected Falcon post-quantum signature scheme used by Algorand.",
+                  "description": "Official C implementation (with Go bindings) of the NIST-selected Falcon post-quantum signature scheme used by Algorand.",
                   "external": false,
                   "sourceRepo": "aorumbayev/awesome-algorand",
                   "depth": 3,
@@ -37352,6 +37352,33 @@
                     "Post-Quantum Cryptography & Security",
                     "Post-Quantum Protocol & Libraries",
                     "Post-Quantum Accounts Guide"
+                  ],
+                  "parentId": "root-decentralized-systems-algorand-post-quantum-cryptography-and-security-post-quantum-protocol-and-libraries"
+                },
+                {
+                  "id": "root-decentralized-systems-algorand-post-quantum-cryptography-and-security-post-quantum-protocol-and-libraries-post-quantum-blockchains-algorand",
+                  "title": "Post-Quantum Blockchains: Algorand",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://balance0014.github.io/post-quantum-blockchains/chains/algorand/",
+                  "description": "Dated, source-linked rating of Algorand's post-quantum signature status, including opt-in Falcon-1024 accounts on mainnet.",
+                  "external": true,
+                  "sourceRepo": "aorumbayev/awesome-algorand",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Algorand",
+                    "Post-Quantum Cryptography & Security",
+                    "Post-Quantum Protocol & Libraries",
+                    "Post-Quantum Blockchains: Algorand"
                   ],
                   "parentId": "root-decentralized-systems-algorand-post-quantum-cryptography-and-security-post-quantum-protocol-and-libraries"
                 },
@@ -37591,33 +37618,6 @@
                     "Runtime Verification"
                   ],
                   "parentId": "root-decentralized-systems-algorand-post-quantum-cryptography-and-security-auditing-and-formal-verification"
-                },
-                {
-                  "id": "root-decentralized-systems-algorand-post-quantum-cryptography-and-security-auditing-and-formal-verification-vantage-point-security",
-                  "title": "Vantage Point Security",
-                  "kind": "link",
-                  "repo": "",
-                  "url": "https://www.vpsec.io/",
-                  "description": "Smart contract, wallet, and penetration testing audits for the Algorand ecosystem (published reports).",
-                  "external": true,
-                  "sourceRepo": "aorumbayev/awesome-algorand",
-                  "depth": 3,
-                  "children": [],
-                  "stars": 0,
-                  "forks": 0,
-                  "language": null,
-                  "license": null,
-                  "topics": [],
-                  "updated": null,
-                  "pushed": null,
-                  "awesome": false,
-                  "path": [
-                    "Algorand",
-                    "Post-Quantum Cryptography & Security",
-                    "Auditing & Formal Verification",
-                    "Vantage Point Security"
-                  ],
-                  "parentId": "root-decentralized-systems-algorand-post-quantum-cryptography-and-security-auditing-and-formal-verification"
                 }
               ],
               "stars": 0,
@@ -37794,7 +37794,7 @@
               "kind": "link",
               "repo": "",
               "url": "https://onchainpulse.theaslangroupllc.com",
-              "description": "Automated ASA token-safety scanner returning CLEAR/CAUTION/AVOID verdicts per call via x402 in Algorand USDC.",
+              "description": "Automated Algorand ASA pre-trade safety scanner (/api/asatoken) returning CLEAR/CAUTION/AVOID verdicts via x402 micropayments (USDC on Base).",
               "external": true,
               "sourceRepo": "aorumbayev/awesome-algorand",
               "depth": 2,
@@ -37820,7 +37820,7 @@
               "kind": "link",
               "repo": "",
               "url": "https://www.npmjs.com/package/presign-guard-wallet",
-              "description": "AI agent wallet with spending limits and pre-sign risk checks for x402 USDC payments on Algorand.",
+              "description": "Multi-chain AI agent wallet (Algorand, EVM, Solana) with spending limits and pre-sign risk checks for x402 payments.",
               "external": true,
               "sourceRepo": "aorumbayev/awesome-algorand",
               "depth": 2,
@@ -37844,8 +37844,8 @@
               "id": "root-decentralized-systems-algorand-ai-and-agentic-infrastructure-vibekit",
               "title": "VibeKit",
               "kind": "repo",
-              "repo": "gabrielkuettel/vibekit",
-              "url": "https://github.com/gabrielkuettel/vibekit",
+              "repo": "initlabsai/vibekit",
+              "url": "https://github.com/initlabsai/vibekit",
               "description": "CLI and MCP server giving AI coding assistants the skills and tools to build on Algorand.",
               "external": false,
               "sourceRepo": "aorumbayev/awesome-algorand",
@@ -38086,8 +38086,8 @@
                   "id": "root-decentralized-systems-algorand-development-and-tools-smart-contract-languages-and-frameworks-tealscript",
                   "title": "TEALScript",
                   "kind": "repo",
-                  "repo": "algorand-devrel/tealscript",
-                  "url": "https://github.com/algorand-devrel/tealscript",
+                  "repo": "algorandfoundation/tealscript",
+                  "url": "https://github.com/algorandfoundation/tealscript",
                   "description": "TypeScript-based smart contract compiler for Algorand.",
                   "external": false,
                   "sourceRepo": "aorumbayev/awesome-algorand",
@@ -38133,6 +38133,33 @@
               "depth": 2,
               "url": "https://github.com/aorumbayev/awesome-algorand#official-and-community-sdks",
               "children": [
+                {
+                  "id": "root-decentralized-systems-algorand-development-and-tools-official-and-community-sdks-algonaut",
+                  "title": "algonaut",
+                  "kind": "repo",
+                  "repo": "manuelmauro/algonaut",
+                  "url": "https://github.com/manuelmauro/algonaut",
+                  "description": "Community Rust SDK for Algorand.",
+                  "external": false,
+                  "sourceRepo": "aorumbayev/awesome-algorand",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Algorand",
+                    "Development & Tools",
+                    "Official & Community SDKs",
+                    "algonaut"
+                  ],
+                  "parentId": "root-decentralized-systems-algorand-development-and-tools-official-and-community-sdks"
+                },
                 {
                   "id": "root-decentralized-systems-algorand-development-and-tools-official-and-community-sdks-algonaut-js",
                   "title": "algonaut.js",
@@ -38211,33 +38238,6 @@
                     "Development & Tools",
                     "Official & Community SDKs",
                     "conduit"
-                  ],
-                  "parentId": "root-decentralized-systems-algorand-development-and-tools-official-and-community-sdks"
-                },
-                {
-                  "id": "root-decentralized-systems-algorand-development-and-tools-official-and-community-sdks-dart-algorand-sdk",
-                  "title": "dart-algorand-sdk",
-                  "kind": "link",
-                  "repo": "",
-                  "url": "https://pub.dev/packages/algorand_dart",
-                  "description": "Dart and Flutter SDK for Algorand.",
-                  "external": true,
-                  "sourceRepo": "aorumbayev/awesome-algorand",
-                  "depth": 3,
-                  "children": [],
-                  "stars": 0,
-                  "forks": 0,
-                  "language": null,
-                  "license": null,
-                  "topics": [],
-                  "updated": null,
-                  "pushed": null,
-                  "awesome": false,
-                  "path": [
-                    "Algorand",
-                    "Development & Tools",
-                    "Official & Community SDKs",
-                    "dart-algorand-sdk"
                   ],
                   "parentId": "root-decentralized-systems-algorand-development-and-tools-official-and-community-sdks"
                 },
@@ -38485,33 +38485,6 @@
                   "parentId": "root-decentralized-systems-algorand-development-and-tools-official-and-community-sdks"
                 },
                 {
-                  "id": "root-decentralized-systems-algorand-development-and-tools-official-and-community-sdks-rust-algorand-sdk",
-                  "title": "rust-algorand-sdk",
-                  "kind": "repo",
-                  "repo": "manuelmauro/algonaut",
-                  "url": "https://github.com/manuelmauro/algonaut",
-                  "description": "Community Rust SDK for Algorand.",
-                  "external": false,
-                  "sourceRepo": "aorumbayev/awesome-algorand",
-                  "depth": 3,
-                  "children": [],
-                  "stars": 0,
-                  "forks": 0,
-                  "language": null,
-                  "license": null,
-                  "topics": [],
-                  "updated": null,
-                  "pushed": null,
-                  "awesome": false,
-                  "path": [
-                    "Algorand",
-                    "Development & Tools",
-                    "Official & Community SDKs",
-                    "rust-algorand-sdk"
-                  ],
-                  "parentId": "root-decentralized-systems-algorand-development-and-tools-official-and-community-sdks"
-                },
-                {
                   "id": "root-decentralized-systems-algorand-development-and-tools-official-and-community-sdks-tinyman-py-sdk",
                   "title": "tinyman-py-sdk",
                   "kind": "repo",
@@ -38721,33 +38694,6 @@
                     "Development & Tools",
                     "Testing, Debugging & Local Environments",
                     "graviton"
-                  ],
-                  "parentId": "root-decentralized-systems-algorand-development-and-tools-testing-debugging-and-local-environments"
-                },
-                {
-                  "id": "root-decentralized-systems-algorand-development-and-tools-testing-debugging-and-local-environments-irulan",
-                  "title": "irulan",
-                  "kind": "link",
-                  "repo": "",
-                  "url": "https://irulan.dev/",
-                  "description": "Open-source web app for deploying and testing Algorand smart contracts (source).",
-                  "external": true,
-                  "sourceRepo": "aorumbayev/awesome-algorand",
-                  "depth": 3,
-                  "children": [],
-                  "stars": 0,
-                  "forks": 0,
-                  "language": null,
-                  "license": null,
-                  "topics": [],
-                  "updated": null,
-                  "pushed": null,
-                  "awesome": false,
-                  "path": [
-                    "Algorand",
-                    "Development & Tools",
-                    "Testing, Debugging & Local Environments",
-                    "irulan"
                   ],
                   "parentId": "root-decentralized-systems-algorand-development-and-tools-testing-debugging-and-local-environments"
                 },
@@ -38992,8 +38938,8 @@
                   "title": "Pera Wallet",
                   "kind": "link",
                   "repo": "",
-                  "url": "https://github.com/perawallet",
-                  "description": "Open-source, community-driven Algorand wallet for mobile and web with post-quantum account support.",
+                  "url": "https://perawallet.app/",
+                  "description": "Open-source, community-driven Algorand wallet for mobile and web with post-quantum Falcon account support (GitHub).",
                   "external": true,
                   "sourceRepo": "aorumbayev/awesome-algorand",
                   "depth": 3,
@@ -39011,6 +38957,33 @@
                     "Wallets, Explorers & Identity",
                     "Wallets & Authentication",
                     "Pera Wallet"
+                  ],
+                  "parentId": "root-decentralized-systems-algorand-wallets-explorers-and-identity-wallets-and-authentication"
+                },
+                {
+                  "id": "root-decentralized-systems-algorand-wallets-explorers-and-identity-wallets-and-authentication-voi-wallet",
+                  "title": "Voi Wallet",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://getvoi.app/",
+                  "description": "Open-source mobile wallet for Algorand and Voi with network switching, WalletConnect and airgapped signing (GitHub).",
+                  "external": true,
+                  "sourceRepo": "aorumbayev/awesome-algorand",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Algorand",
+                    "Wallets, Explorers & Identity",
+                    "Wallets & Authentication",
+                    "Voi Wallet"
                   ],
                   "parentId": "root-decentralized-systems-algorand-wallets-explorers-and-identity-wallets-and-authentication"
                 }
@@ -39335,7 +39308,7 @@
                   "kind": "link",
                   "repo": "",
                   "url": "https://goplausible.com",
-                  "description": "Provides the PLAUSIBLE protocol for W3C DIDs and Verifiable Credentials on Algorand, plus ThisDID universal resolver.",
+                  "description": "Algorand x402 facilitator and W3C DID / Verifiable Credentials tooling, plus the ThisDID universal resolver (GitHub).",
                   "external": true,
                   "sourceRepo": "aorumbayev/awesome-algorand",
                   "depth": 3,
@@ -40253,7 +40226,7 @@
                   "kind": "repo",
                   "repo": "cusma/algorand-school",
                   "url": "https://github.com/cusma/algorand-school",
-                  "description": "Comprehensive slide deck covering Algorand protocol fundamentals.",
+                  "description": "Community 2023-era slide deck covering Algorand protocol fundamentals.",
                   "external": false,
                   "sourceRepo": "aorumbayev/awesome-algorand",
                   "depth": 3,
@@ -40430,6 +40403,33 @@
                     "Learning & Community",
                     "Community Utilities",
                     "algovanity"
+                  ],
+                  "parentId": "root-decentralized-systems-algorand-learning-and-community-community-utilities"
+                },
+                {
+                  "id": "root-decentralized-systems-algorand-learning-and-community-community-utilities-floop-terminal",
+                  "title": "floop terminal",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://terminal.flooplabs.com/",
+                  "description": "Live dashboard for Algorand meme tokens with price charts, holder snapshots, and shareable token cards.",
+                  "external": true,
+                  "sourceRepo": "aorumbayev/awesome-algorand",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Algorand",
+                    "Learning & Community",
+                    "Community Utilities",
+                    "floop terminal"
                   ],
                   "parentId": "root-decentralized-systems-algorand-learning-and-community-community-utilities"
                 },
@@ -41652,7 +41652,7 @@
           "parentId": "root-decentralized-systems-zeronet"
         }
       ],
-      "stars": 116,
+      "stars": 117,
       "forks": 11,
       "language": null,
       "license": "CC0-1.0",
@@ -41663,7 +41663,7 @@
         "zeronet",
         "zeronet-site"
       ],
-      "updated": "2026-10-12T16:19:53Z",
+      "updated": "2026-12-14T22:31:52Z",
       "pushed": "2025-03-06T15:13:08Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -42383,7 +42383,7 @@
         }
       ],
       "stars": 600,
-      "forks": 174,
+      "forks": 175,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -46539,7 +46539,7 @@
         "onion-routing",
         "tor"
       ],
-      "updated": "2026-12-12T10:28:27Z",
+      "updated": "2026-12-19T23:01:26Z",
       "pushed": "2026-12-10T03:22:47Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -46741,8 +46741,8 @@
           "parentId": "root-decentralized-systems-atproto"
         }
       ],
-      "stars": 86,
-      "forks": 20,
+      "stars": 85,
+      "forks": 23,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -46750,7 +46750,7 @@
         "awesome",
         "awesome-list"
       ],
-      "updated": "2026-12-08T21:32:21Z",
+      "updated": "2026-12-17T00:06:58Z",
       "pushed": "2026-09-14T07:00:26Z",
       "awesome": true,
       "readmeStatus": "expanded",

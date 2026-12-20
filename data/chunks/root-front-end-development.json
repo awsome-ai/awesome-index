@@ -42,28 +42,6 @@
       "depth": 1,
       "children": [
         {
-          "id": "root-front-end-development-web-performance-optimization-categories",
-          "title": "Categories",
-          "kind": "section",
-          "sourceRepo": "davidsonfellipe/awesome-wpo",
-          "depth": 1,
-          "url": "https://github.com/davidsonfellipe/awesome-wpo#categories",
-          "children": [],
-          "stars": 0,
-          "forks": 0,
-          "language": null,
-          "license": null,
-          "topics": [],
-          "updated": null,
-          "pushed": null,
-          "awesome": false,
-          "path": [
-            "Web Performance Optimization",
-            "Categories"
-          ],
-          "parentId": "root-front-end-development-web-performance-optimization"
-        },
-        {
           "id": "root-front-end-development-web-performance-optimization-agent-skills",
           "title": "Agent Skills",
           "kind": "section",
@@ -715,11 +693,11 @@
               "parentId": "root-front-end-development-web-performance-optimization-books"
             },
             {
-              "id": "root-front-end-development-web-performance-optimization-books-performance-engineering-in-practice",
-              "title": "Performance Engineering in Practice",
+              "id": "root-front-end-development-web-performance-optimization-books-fast-by-default",
+              "title": "Fast by Default",
               "kind": "link",
               "repo": "",
-              "url": "https://www.manning.com/books/performance-engineering-in-practice",
+              "url": "https://www.manning.com/books/fast-by-default",
               "description": "Den Odell.",
               "external": true,
               "sourceRepo": "davidsonfellipe/awesome-wpo",
@@ -736,7 +714,7 @@
               "path": [
                 "Web Performance Optimization",
                 "Books",
-                "Performance Engineering in Practice"
+                "Fast by Default"
               ],
               "parentId": "root-front-end-development-web-performance-optimization-books"
             },
@@ -1662,7 +1640,7 @@
               "kind": "link",
               "repo": "",
               "url": "https://www.dareboost.com/",
-              "description": "[Multi-audit] Website quality testing across performance, accessibility, SEO, and security best practices.",
+              "description": "\\[Multi-audit] Website quality testing across performance, accessibility, SEO, and security best practices.",
               "external": true,
               "sourceRepo": "davidsonfellipe/awesome-wpo",
               "depth": 2,
@@ -1688,7 +1666,7 @@
               "kind": "link",
               "repo": "",
               "url": "https://screpy.com",
-              "description": "[Multi-audit] AI-based performance, SEO, uptime, and quality monitoring.",
+              "description": "\\[Multi-audit] AI-based performance, SEO, uptime, and quality monitoring.",
               "external": true,
               "sourceRepo": "davidsonfellipe/awesome-wpo",
               "depth": 2,
@@ -2089,7 +2067,7 @@
         },
         {
           "id": "root-front-end-development-web-performance-optimization-analyzers-api",
-          "title": "Analyzers - API",
+          "title": "Analyzers API",
           "kind": "section",
           "sourceRepo": "davidsonfellipe/awesome-wpo",
           "depth": 1,
@@ -2116,7 +2094,7 @@
               "awesome": false,
               "path": [
                 "Web Performance Optimization",
-                "Analyzers - API",
+                "Analyzers API",
                 "PSI"
               ],
               "parentId": "root-front-end-development-web-performance-optimization-analyzers-api"
@@ -2132,7 +2110,7 @@
           "awesome": false,
           "path": [
             "Web Performance Optimization",
-            "Analyzers - API"
+            "Analyzers API"
           ],
           "parentId": "root-front-end-development-web-performance-optimization"
         },
@@ -5747,6 +5725,32 @@
                 "WebPerformance Report"
               ],
               "parentId": "root-front-end-development-web-performance-optimization-metrics-monitor"
+            },
+            {
+              "id": "root-front-end-development-web-performance-optimization-metrics-monitor-pagespeed-one",
+              "title": "PageSpeed.ONE",
+              "kind": "link",
+              "repo": "",
+              "url": "https://pagespeed.one/",
+              "description": "Page speed monitoring with daily synthetic tests and current and historical CrUX field data for Core Web Vitals.",
+              "external": true,
+              "sourceRepo": "davidsonfellipe/awesome-wpo",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Web Performance Optimization",
+                "Metrics Monitor",
+                "PageSpeed.ONE"
+              ],
+              "parentId": "root-front-end-development-web-performance-optimization-metrics-monitor"
             }
           ],
           "stars": 0,
@@ -7471,6 +7475,32 @@
                 "WebP-detect"
               ],
               "parentId": "root-front-end-development-web-performance-optimization-web-server-modules"
+            },
+            {
+              "id": "root-front-end-development-web-performance-optimization-web-server-modules-owin-compression",
+              "title": "Owin.Compression",
+              "kind": "repo",
+              "repo": "thorium/owin.compression",
+              "url": "https://github.com/thorium/owin.compression",
+              "description": "Deflate, GZip and Brotli response compression middleware with ETag caching for OWIN self-host and ASP.NET Core.",
+              "external": false,
+              "sourceRepo": "davidsonfellipe/awesome-wpo",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Web Performance Optimization",
+                "Web server Modules",
+                "Owin.Compression"
+              ],
+              "parentId": "root-front-end-development-web-performance-optimization-web-server-modules"
             }
           ],
           "stars": 0,
@@ -7838,12 +7868,12 @@
               "sourceRepo": "davidsonfellipe/awesome-wpo",
               "depth": 2,
               "children": [],
-              "stars": 955,
+              "stars": 956,
               "forks": 23,
               "language": null,
               "license": null,
               "topics": [],
-              "updated": "2026-12-07T03:35:31Z",
+              "updated": "2026-12-20T04:08:48Z",
               "pushed": "2021-07-23T08:15:07Z",
               "awesome": true,
               "path": [
@@ -7895,8 +7925,8 @@
           "parentId": "root-front-end-development-web-performance-optimization"
         }
       ],
-      "stars": 9232,
-      "forks": 645,
+      "stars": 9240,
+      "forks": 655,
       "language": null,
       "license": "MIT",
       "topics": [
@@ -7907,8 +7937,8 @@
         "webperf-metrics",
         "webperformance"
       ],
-      "updated": "2026-12-13T06:30:22Z",
-      "pushed": "2026-10-16T03:50:58Z",
+      "updated": "2026-12-20T03:36:45Z",
+      "pushed": "2026-12-19T23:28:12Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -8057,7 +8087,7 @@
           "kind": "repo",
           "repo": "troxler/awesome-css-frameworks",
           "url": "https://github.com/troxler/awesome-css-frameworks",
-          "description": "List of awesome CSS frameworks in 2026",
+          "description": "List of awesome CSS frameworks in 2027",
           "external": false,
           "sourceRepo": "sindresorhus/awesome",
           "depth": 2,
@@ -9578,8 +9608,8 @@
               "parentId": "root-front-end-development-css-frameworks"
             }
           ],
-          "stars": 9616,
-          "forks": 501,
+          "stars": 9619,
+          "forks": 502,
           "language": "CSS",
           "license": null,
           "topics": [
@@ -9592,7 +9622,7 @@
             "list",
             "scss"
           ],
-          "updated": "2026-12-11T21:40:39Z",
+          "updated": "2026-12-19T20:13:27Z",
           "pushed": "2026-11-07T21:20:23Z",
           "awesome": true,
           "readmeStatus": "expanded",
@@ -10785,8 +10815,8 @@
           "parentId": "root-front-end-development-css"
         }
       ],
-      "stars": 5675,
-      "forks": 475,
+      "stars": 5678,
+      "forks": 488,
       "language": null,
       "license": "CC-BY-SA-4.0",
       "topics": [
@@ -10794,7 +10824,7 @@
         "awesome-list",
         "css"
       ],
-      "updated": "2026-12-13T08:08:58Z",
+      "updated": "2026-12-18T17:38:32Z",
       "pushed": "2026-12-10T08:25:28Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -17097,8 +17127,8 @@
                   "sourceRepo": "enaqx/awesome-react",
                   "depth": 4,
                   "children": [],
-                  "stars": 49087,
-                  "forks": 3907,
+                  "stars": 49122,
+                  "forks": 3909,
                   "language": null,
                   "license": "CC0-1.0",
                   "topics": [
@@ -17108,7 +17138,7 @@
                     "react-component",
                     "react-components"
                   ],
-                  "updated": "2026-12-13T15:37:17Z",
+                  "updated": "2026-12-20T07:30:13Z",
                   "pushed": "2026-01-26T16:36:45Z",
                   "awesome": true,
                   "path": [
@@ -19481,8 +19511,8 @@
           "parentId": "root-front-end-development-react"
         }
       ],
-      "stars": 75563,
-      "forks": 7713,
+      "stars": 75634,
+      "forks": 7715,
       "language": null,
       "license": null,
       "topics": [
@@ -19497,7 +19527,7 @@
         "tutorial",
         "typescript"
       ],
-      "updated": "2026-12-13T15:34:45Z",
+      "updated": "2026-12-20T07:30:09Z",
       "pushed": "2026-09-04T01:13:20Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -23119,6 +23149,33 @@
               "url": "https://github.com/web-padawan/awesome-web-components#styling",
               "children": [
                 {
+                  "id": "root-front-end-development-web-components-articles-styling-cross-boundary-css-features-for-theming-and-layout-in-shadow-dom",
+                  "title": "Cross-Boundary CSS Features for Theming and Layout in Shadow DOM",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://shadow-dom-css.adobe.com/articles/cross-boundary-css-theming-layout-shadow-dom/",
+                  "description": "",
+                  "external": true,
+                  "sourceRepo": "web-padawan/awesome-web-components",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Web Components",
+                    "Articles",
+                    "Styling",
+                    "Cross-Boundary CSS Features for Theming and Layout in Shadow DOM"
+                  ],
+                  "parentId": "root-front-end-development-web-components-articles-styling"
+                },
+                {
                   "id": "root-front-end-development-web-components-articles-styling-does-shadow-dom-improve-style-performance",
                   "title": "Does shadow DOM improve style performance?",
                   "kind": "link",
@@ -25330,7 +25387,7 @@
                   "sourceRepo": "web-padawan/awesome-web-components",
                   "depth": 3,
                   "children": [],
-                  "stars": 1430,
+                  "stars": 1431,
                   "forks": 224,
                   "language": "TypeScript",
                   "license": "MIT",
@@ -25339,8 +25396,8 @@
                     "opensource",
                     "webcomponents"
                   ],
-                  "updated": "2026-12-12T17:11:28Z",
-                  "pushed": "2026-12-11T21:26:08Z",
+                  "updated": "2026-12-20T03:03:50Z",
+                  "pushed": "2026-12-18T22:57:19Z",
                   "awesome": true,
                   "path": [
                     "Web Components",
@@ -34819,8 +34876,8 @@
           "parentId": "root-front-end-development-web-components"
         }
       ],
-      "stars": 3639,
-      "forks": 233,
+      "stars": 3640,
+      "forks": 240,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -34831,8 +34888,8 @@
         "web-components",
         "webcomponents"
       ],
-      "updated": "2026-12-11T21:48:54Z",
-      "pushed": "2026-10-15T08:40:49Z",
+      "updated": "2026-12-18T04:56:59Z",
+      "pushed": "2026-12-14T16:21:24Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -37931,8 +37988,8 @@
           "parentId": "root-front-end-development-angular"
         }
       ],
-      "stars": 10104,
-      "forks": 1453,
+      "stars": 10100,
+      "forks": 1465,
       "language": "HTML",
       "license": "CC0-1.0",
       "topics": [
@@ -37946,8 +38003,8 @@
         "awesome",
         "awesome-list"
       ],
-      "updated": "2026-12-13T01:33:48Z",
-      "pushed": "2026-12-12T15:57:55Z",
+      "updated": "2026-12-18T11:27:09Z",
+      "pushed": "2026-12-19T17:14:24Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -42714,7 +42771,7 @@
         }
       ],
       "stars": 2837,
-      "forks": 260,
+      "forks": 262,
       "language": null,
       "license": "MIT",
       "topics": [
@@ -42722,7 +42779,7 @@
         "awesome-list",
         "list"
       ],
-      "updated": "2026-12-13T08:08:45Z",
+      "updated": "2026-12-18T17:40:17Z",
       "pushed": "2023-09-26T08:12:13Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -42788,7 +42845,7 @@
         }
       ],
       "stars": 4668,
-      "forks": 488,
+      "forks": 502,
       "language": "Shell",
       "license": null,
       "topics": [
@@ -45004,8 +45061,8 @@
           "parentId": "root-front-end-development-canvas"
         }
       ],
-      "stars": 1880,
-      "forks": 204,
+      "stars": 1879,
+      "forks": 211,
       "language": "Markdown",
       "license": "MIT",
       "topics": [
@@ -45019,7 +45076,7 @@
         "javascript",
         "particles"
       ],
-      "updated": "2026-12-12T16:45:46Z",
+      "updated": "2026-12-15T12:35:36Z",
       "pushed": "2026-06-14T09:29:51Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -73241,8 +73298,8 @@
           "parentId": "root-front-end-development-android-ui"
         }
       ],
-      "stars": 58938,
-      "forks": 10233,
+      "stars": 59043,
+      "forks": 10226,
       "language": null,
       "license": "MIT",
       "topics": [
@@ -73250,7 +73307,7 @@
         "awesome",
         "ui"
       ],
-      "updated": "2026-12-13T15:36:10Z",
+      "updated": "2026-12-20T05:58:15Z",
       "pushed": "2026-06-05T05:39:52Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -73270,12 +73327,12 @@
       "sourceRepo": "sindresorhus/awesome",
       "depth": 1,
       "children": [],
-      "stars": 11237,
+      "stars": 11240,
       "forks": 1324,
       "language": null,
       "license": null,
       "topics": [],
-      "updated": "2026-12-10T20:11:43Z",
+      "updated": "2026-12-19T11:01:35Z",
       "pushed": "2018-03-08T08:57:40Z",
       "awesome": true,
       "readmeStatus": "empty",
@@ -78991,12 +79048,12 @@
           "parentId": "root-front-end-development-meteor"
         }
       ],
-      "stars": 1407,
-      "forks": 149,
+      "stars": 1406,
+      "forks": 148,
       "language": null,
       "license": "MIT",
       "topics": [],
-      "updated": "2026-11-10T12:36:29Z",
+      "updated": "2026-12-15T22:39:02Z",
       "pushed": "2022-03-31T06:03:05Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -93861,8 +93918,8 @@
           "parentId": "root-front-end-development-web-accessibility"
         }
       ],
-      "stars": 2020,
-      "forks": 375,
+      "stars": 2022,
+      "forks": 389,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -93874,7 +93931,7 @@
         "wai-aria",
         "wcag"
       ],
-      "updated": "2026-12-11T21:59:21Z",
+      "updated": "2026-12-19T02:41:12Z",
       "pushed": "2026-12-09T13:00:21Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -93894,12 +93951,12 @@
       "sourceRepo": "sindresorhus/awesome",
       "depth": 1,
       "children": [],
-      "stars": 659,
+      "stars": 657,
       "forks": 56,
       "language": null,
       "license": "MIT",
       "topics": [],
-      "updated": "2026-12-11T15:52:40Z",
+      "updated": "2026-12-16T23:25:15Z",
       "pushed": "2026-08-21T01:33:16Z",
       "awesome": true,
       "readmeStatus": "empty",
@@ -97373,7 +97430,7 @@
           "parentId": "root-front-end-development-d3"
         }
       ],
-      "stars": 5324,
+      "stars": 5327,
       "forks": 311,
       "language": null,
       "license": "NOASSERTION",
@@ -97384,7 +97441,7 @@
         "javascript",
         "maps"
       ],
-      "updated": "2026-12-12T01:43:27Z",
+      "updated": "2026-12-19T10:48:38Z",
       "pushed": "2023-01-13T16:10:34Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -101483,7 +101540,7 @@
         }
       ],
       "stars": 2781,
-      "forks": 287,
+      "forks": 288,
       "language": null,
       "license": null,
       "topics": [
@@ -101498,7 +101555,7 @@
         "jdion",
         "responsive-email"
       ],
-      "updated": "2026-12-11T21:51:53Z",
+      "updated": "2026-12-18T17:43:29Z",
       "pushed": "2024-10-03T21:09:35Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -105984,8 +106041,8 @@
           "parentId": "root-front-end-development-web-audio"
         }
       ],
-      "stars": 1421,
-      "forks": 246,
+      "stars": 1422,
+      "forks": 261,
       "language": null,
       "license": null,
       "topics": [
@@ -105996,7 +106053,7 @@
         "midi",
         "webaudio"
       ],
-      "updated": "2026-12-11T22:06:50Z",
+      "updated": "2026-12-16T18:34:45Z",
       "pushed": "2026-11-30T08:04:24Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -106016,8 +106073,8 @@
       "sourceRepo": "sindresorhus/awesome",
       "depth": 1,
       "children": [],
-      "stars": 3332,
-      "forks": 197,
+      "stars": 3334,
+      "forks": 198,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -106029,7 +106086,7 @@
         "service-worker",
         "serviceworkers"
       ],
-      "updated": "2026-12-10T14:17:24Z",
+      "updated": "2026-12-16T19:06:47Z",
       "pushed": "2022-11-23T17:08:40Z",
       "awesome": false,
       "path": [
@@ -110559,7 +110616,7 @@
         }
       ],
       "stars": 1999,
-      "forks": 195,
+      "forks": 194,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -111382,12 +111439,12 @@
           "parentId": "root-front-end-development-cycle-js"
         }
       ],
-      "stars": 821,
+      "stars": 820,
       "forks": 70,
       "language": null,
       "license": null,
       "topics": [],
-      "updated": "2026-11-14T18:27:03Z",
+      "updated": "2026-12-14T19:05:55Z",
       "pushed": "2026-11-30T07:06:18Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -115517,8 +115574,8 @@
                   "sourceRepo": "vuejs/awesome-vue",
                   "depth": 3,
                   "children": [],
-                  "stars": 17311,
-                  "forks": 1357,
+                  "stars": 17314,
+                  "forks": 1359,
                   "language": "JavaScript",
                   "license": "MIT",
                   "topics": [
@@ -115527,7 +115584,7 @@
                     "vite",
                     "vitejs"
                   ],
-                  "updated": "2026-12-13T05:44:34Z",
+                  "updated": "2026-12-20T01:00:58Z",
                   "pushed": "2026-02-04T13:10:54Z",
                   "awesome": true,
                   "path": [
@@ -148903,12 +148960,12 @@
           "parentId": "root-front-end-development-vue-js"
         }
       ],
-      "stars": 73432,
-      "forks": 9489,
+      "stars": 73419,
+      "forks": 9485,
       "language": null,
       "license": "MIT",
       "topics": [],
-      "updated": "2026-12-13T11:26:58Z",
+      "updated": "2026-12-19T18:34:13Z",
       "pushed": "2026-11-03T16:02:10Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -152430,8 +152487,8 @@
           "parentId": "root-front-end-development-charting"
         }
       ],
-      "stars": 2124,
-      "forks": 123,
+      "stars": 2125,
+      "forks": 124,
       "language": null,
       "license": "MIT",
       "topics": [
@@ -152441,7 +152498,7 @@
         "javascript",
         "open-source"
       ],
-      "updated": "2026-12-09T06:18:01Z",
+      "updated": "2026-12-19T06:52:50Z",
       "pushed": "2026-11-30T20:19:46Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -165752,15 +165809,15 @@
           "parentId": "root-front-end-development-chrome-devtools"
         }
       ],
-      "stars": 7257,
-      "forks": 464,
+      "stars": 7261,
+      "forks": 467,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
         "awesome",
         "awesome-list"
       ],
-      "updated": "2026-12-13T03:40:09Z",
+      "updated": "2026-12-19T08:32:43Z",
       "pushed": "2026-10-06T23:24:39Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -167069,8 +167126,8 @@
           "parentId": "root-front-end-development-draft-js"
         }
       ],
-      "stars": 2523,
-      "forks": 134,
+      "stars": 2522,
+      "forks": 133,
       "language": null,
       "license": null,
       "topics": [
@@ -167079,7 +167136,7 @@
         "draft-js",
         "list"
       ],
-      "updated": "2026-12-11T21:53:18Z",
+      "updated": "2026-12-18T20:45:35Z",
       "pushed": "2022-05-04T08:19:29Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -167955,12 +168012,12 @@
               "sourceRepo": "talater/awesome-service-workers",
               "depth": 2,
               "children": [],
-              "stars": 1585,
+              "stars": 1586,
               "forks": 97,
               "language": null,
               "license": "CC0-1.0",
               "topics": [],
-              "updated": "2026-12-12T01:29:53Z",
+              "updated": "2026-12-16T18:25:37Z",
               "pushed": "2026-11-06T14:37:09Z",
               "awesome": true,
               "path": [
@@ -167981,12 +168038,12 @@
               "sourceRepo": "talater/awesome-service-workers",
               "depth": 2,
               "children": [],
-              "stars": 1585,
+              "stars": 1586,
               "forks": 97,
               "language": null,
               "license": "CC0-1.0",
               "topics": [],
-              "updated": "2026-12-12T01:29:53Z",
+              "updated": "2026-12-16T18:25:37Z",
               "pushed": "2026-11-06T14:37:09Z",
               "awesome": true,
               "path": [
@@ -168007,12 +168064,12 @@
               "sourceRepo": "talater/awesome-service-workers",
               "depth": 2,
               "children": [],
-              "stars": 1585,
+              "stars": 1586,
               "forks": 97,
               "language": null,
               "license": "CC0-1.0",
               "topics": [],
-              "updated": "2026-12-12T01:29:53Z",
+              "updated": "2026-12-16T18:25:37Z",
               "pushed": "2026-11-06T14:37:09Z",
               "awesome": true,
               "path": [
@@ -168033,12 +168090,12 @@
               "sourceRepo": "talater/awesome-service-workers",
               "depth": 2,
               "children": [],
-              "stars": 1585,
+              "stars": 1586,
               "forks": 97,
               "language": null,
               "license": "CC0-1.0",
               "topics": [],
-              "updated": "2026-12-12T01:29:53Z",
+              "updated": "2026-12-16T18:25:37Z",
               "pushed": "2026-11-06T14:37:09Z",
               "awesome": true,
               "path": [
@@ -168059,12 +168116,12 @@
               "sourceRepo": "talater/awesome-service-workers",
               "depth": 2,
               "children": [],
-              "stars": 1585,
+              "stars": 1586,
               "forks": 97,
               "language": null,
               "license": "CC0-1.0",
               "topics": [],
-              "updated": "2026-12-12T01:29:53Z",
+              "updated": "2026-12-16T18:25:37Z",
               "pushed": "2026-11-06T14:37:09Z",
               "awesome": true,
               "path": [
@@ -169609,12 +169666,12 @@
           "parentId": "root-front-end-development-progressive-web-apps"
         }
       ],
-      "stars": 1585,
+      "stars": 1586,
       "forks": 97,
       "language": null,
       "license": "CC0-1.0",
       "topics": [],
-      "updated": "2026-12-12T01:29:53Z",
+      "updated": "2026-12-16T18:25:37Z",
       "pushed": "2026-11-06T14:37:09Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -179408,7 +179465,7 @@
         }
       ],
       "stars": 1901,
-      "forks": 131,
+      "forks": 132,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -182481,12 +182538,12 @@
           "parentId": "root-front-end-development-ant-design"
         }
       ],
-      "stars": 3301,
+      "stars": 3300,
       "forks": 216,
       "language": null,
       "license": "NOASSERTION",
       "topics": [],
-      "updated": "2026-12-12T11:27:36Z",
+      "updated": "2026-12-14T13:24:12Z",
       "pushed": "2025-07-29T08:15:52Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -188052,8 +188109,8 @@
           "parentId": "root-front-end-development-webgl"
         }
       ],
-      "stars": 1551,
-      "forks": 155,
+      "stars": 1553,
+      "forks": 164,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -188069,7 +188126,7 @@
         "webgl-spec-sheet",
         "webgl-tutorials"
       ],
-      "updated": "2026-12-11T22:04:54Z",
+      "updated": "2026-12-18T03:41:20Z",
       "pushed": "2026-12-05T21:08:04Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -192684,7 +192741,7 @@
           "parentId": "root-front-end-development-preact"
         }
       ],
-      "stars": 1011,
+      "stars": 1010,
       "forks": 98,
       "language": null,
       "license": null,
@@ -192695,7 +192752,7 @@
         "preact",
         "resources"
       ],
-      "updated": "2026-11-23T04:47:06Z",
+      "updated": "2026-12-14T12:05:33Z",
       "pushed": "2026-11-26T23:00:40Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -198869,8 +198926,8 @@
           "parentId": "root-front-end-development-next-js"
         }
       ],
-      "stars": 11103,
-      "forks": 1384,
+      "stars": 11101,
+      "forks": 1402,
       "language": null,
       "license": null,
       "topics": [
@@ -198885,7 +198942,7 @@
         "tutorials",
         "universal"
       ],
-      "updated": "2026-12-13T11:38:27Z",
+      "updated": "2026-12-19T14:07:28Z",
       "pushed": "2026-11-02T17:22:34Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -201705,7 +201762,7 @@
               "sourceRepo": "web-padawan/awesome-lit",
               "depth": 2,
               "children": [],
-              "stars": 1430,
+              "stars": 1431,
               "forks": 224,
               "language": "TypeScript",
               "license": "MIT",
@@ -201714,8 +201771,8 @@
                 "opensource",
                 "webcomponents"
               ],
-              "updated": "2026-12-12T17:11:28Z",
-              "pushed": "2026-12-11T21:26:08Z",
+              "updated": "2026-12-20T03:03:50Z",
+              "pushed": "2026-12-18T22:57:19Z",
               "awesome": true,
               "path": [
                 "lit",
@@ -204610,8 +204667,8 @@
           "parentId": "root-front-end-development-lit"
         }
       ],
-      "stars": 1742,
-      "forks": 110,
+      "stars": 1740,
+      "forks": 111,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -204619,7 +204676,7 @@
         "awesome-list",
         "lit-html"
       ],
-      "updated": "2026-12-11T22:02:15Z",
+      "updated": "2026-12-17T00:00:50Z",
       "pushed": "2026-10-21T08:24:30Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -209815,7 +209872,7 @@
         }
       ],
       "stars": 1376,
-      "forks": 226,
+      "forks": 234,
       "language": null,
       "license": null,
       "topics": [
@@ -209826,7 +209883,7 @@
         "static-site",
         "static-site-generator"
       ],
-      "updated": "2026-12-11T22:08:43Z",
+      "updated": "2026-12-16T22:07:22Z",
       "pushed": "2026-08-17T09:12:20Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -212218,7 +212275,7 @@
           "parentId": "root-front-end-development-wordpress-gatsby"
         }
       ],
-      "stars": 282,
+      "stars": 283,
       "forks": 32,
       "language": null,
       "license": "CC0-1.0",
@@ -212230,7 +212287,7 @@
         "wordpress",
         "wpgraphql"
       ],
-      "updated": "2026-12-04T08:36:08Z",
+      "updated": "2026-12-16T18:35:33Z",
       "pushed": "2021-05-02T09:02:29Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -213153,8 +213210,8 @@
               "sourceRepo": "myshov/awesome-mobile-web-development",
               "depth": 2,
               "children": [],
-              "stars": 3332,
-              "forks": 197,
+              "stars": 3334,
+              "forks": 198,
               "language": null,
               "license": "CC0-1.0",
               "topics": [
@@ -213166,7 +213223,7 @@
                 "service-worker",
                 "serviceworkers"
               ],
-              "updated": "2026-12-10T14:17:24Z",
+              "updated": "2026-12-16T19:06:47Z",
               "pushed": "2022-11-23T17:08:40Z",
               "awesome": true,
               "path": [
@@ -214995,7 +215052,7 @@
         }
       ],
       "stars": 1296,
-      "forks": 68,
+      "forks": 69,
       "language": null,
       "license": null,
       "topics": [
@@ -215005,7 +215062,7 @@
         "mobile-web",
         "web-performance"
       ],
-      "updated": "2026-12-11T22:10:18Z",
+      "updated": "2026-12-16T22:07:08Z",
       "pushed": "2023-12-15T10:23:46Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -215469,6 +215526,32 @@
                 "Storybook",
                 "Community resources",
                 "Sherlo"
+              ],
+              "parentId": "root-front-end-development-storybook-community-resources"
+            },
+            {
+              "id": "root-front-end-development-storybook-community-resources-smartui-storybook",
+              "title": "SmartUI Storybook",
+              "kind": "link",
+              "repo": "",
+              "url": "https://www.testmuai.com/support/docs/smart-ui-storybook/",
+              "description": "Visual regression testing for Storybook from TestMu AI (formerly LambdaTest): the @lambdatest/smartui-storybook CLI captures stories in Chrome, Firefox, Safari and Edge and compares them with approved baselines.",
+              "external": true,
+              "sourceRepo": "lauthieb/awesome-storybook",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Storybook",
+                "Community resources",
+                "SmartUI Storybook"
               ],
               "parentId": "root-front-end-development-storybook-community-resources"
             },
@@ -216386,8 +216469,8 @@
           "parentId": "root-front-end-development-storybook"
         }
       ],
-      "stars": 426,
-      "forks": 33,
+      "stars": 425,
+      "forks": 34,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -216395,8 +216478,8 @@
         "awesome-list",
         "storybook"
       ],
-      "updated": "2026-11-16T13:02:03Z",
-      "pushed": "2026-12-05T19:10:49Z",
+      "updated": "2026-12-14T15:22:44Z",
+      "pushed": "2026-12-15T12:06:11Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -217612,8 +217695,8 @@
           "parentId": "root-front-end-development-blazor"
         }
       ],
-      "stars": 9399,
-      "forks": 1017,
+      "stars": 9401,
+      "forks": 1015,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -217638,7 +217721,7 @@
         "razor-components",
         "webassembly"
       ],
-      "updated": "2026-12-12T18:32:43Z",
+      "updated": "2026-12-18T14:27:11Z",
       "pushed": "2026-11-23T10:07:17Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -222982,7 +223065,7 @@
           "parentId": "root-front-end-development-tailwind-css"
         }
       ],
-      "stars": 15246,
+      "stars": 15243,
       "forks": 1034,
       "language": null,
       "license": "CC0-1.0",
@@ -222997,7 +223080,7 @@
         "tailwindcss",
         "websites"
       ],
-      "updated": "2026-12-13T00:48:07Z",
+      "updated": "2026-12-19T03:40:43Z",
       "pushed": "2026-12-10T20:51:36Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -225700,6 +225783,33 @@
                     "Perf Track"
                   ],
                   "parentId": "root-front-end-development-web-performance-budget-tools-measurement-tools"
+                },
+                {
+                  "id": "root-front-end-development-web-performance-budget-tools-measurement-tools-spokesx-video-bitrate-calculator",
+                  "title": "SpokesX Video Bitrate Calculator",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://www.spokesx.com/tools/video-bitrate-file-size-calculator",
+                  "description": "Free browser calculator for video payload budgets, bitrates, and codec file sizes without uploading files.",
+                  "external": true,
+                  "sourceRepo": "pajaydev/awesome-web-performance-budget",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Web Performance Budget",
+                    "Tools",
+                    "Measurement Tools",
+                    "SpokesX Video Bitrate Calculator"
+                  ],
+                  "parentId": "root-front-end-development-web-performance-budget-tools-measurement-tools"
                 }
               ],
               "stars": 0,
@@ -226211,7 +226321,7 @@
         }
       ],
       "stars": 132,
-      "forks": 24,
+      "forks": 27,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -226236,7 +226346,7 @@
         "website-analyzer"
       ],
       "updated": "2026-12-10T15:52:29Z",
-      "pushed": "2026-12-11T06:58:25Z",
+      "pushed": "2026-12-17T20:44:52Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -229527,8 +229637,8 @@
           "parentId": "root-front-end-development-web-animation"
         }
       ],
-      "stars": 1615,
-      "forks": 98,
+      "stars": 1616,
+      "forks": 102,
       "language": "JavaScript",
       "license": "CC0-1.0",
       "topics": [
@@ -229540,7 +229650,7 @@
         "transitions",
         "web-animation"
       ],
-      "updated": "2026-12-13T09:06:46Z",
+      "updated": "2026-12-17T17:12:40Z",
       "pushed": "2026-09-20T16:58:09Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -235098,12 +235208,12 @@
               "sourceRepo": "jetli/awesome-yew",
               "depth": 2,
               "children": [],
-              "stars": 667,
-              "forks": 48,
+              "stars": 666,
+              "forks": 50,
               "language": null,
               "license": "NOASSERTION",
               "topics": [],
-              "updated": "2026-12-06T03:50:02Z",
+              "updated": "2026-12-16T22:07:51Z",
               "pushed": "2023-08-31T07:48:04Z",
               "awesome": true,
               "path": [
@@ -235124,8 +235234,8 @@
               "sourceRepo": "jetli/awesome-yew",
               "depth": 2,
               "children": [],
-              "stars": 9705,
-              "forks": 678,
+              "stars": 9707,
+              "forks": 697,
               "language": null,
               "license": "CC0-1.0",
               "topics": [
@@ -235139,7 +235249,7 @@
                 "wasm",
                 "webassembly"
               ],
-              "updated": "2026-12-12T04:53:26Z",
+              "updated": "2026-12-20T05:17:25Z",
               "pushed": "2026-10-09T05:19:38Z",
               "awesome": true,
               "path": [
@@ -235160,16 +235270,16 @@
               "sourceRepo": "jetli/awesome-yew",
               "depth": 2,
               "children": [],
-              "stars": 61359,
-              "forks": 3931,
+              "stars": 61678,
+              "forks": 3987,
               "language": "Rust",
               "license": "CC0-1.0",
               "topics": [
                 "awesome",
                 "rust"
               ],
-              "updated": "2026-12-13T15:35:41Z",
-              "pushed": "2026-12-13T08:23:20Z",
+              "updated": "2026-12-20T07:40:55Z",
+              "pushed": "2026-12-19T23:18:09Z",
               "awesome": true,
               "path": [
                 "Yew",
@@ -235194,8 +235304,8 @@
           "parentId": "root-front-end-development-yew"
         }
       ],
-      "stars": 1622,
-      "forks": 68,
+      "stars": 1620,
+      "forks": 69,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -235207,7 +235317,7 @@
         "yew",
         "yew-framework"
       ],
-      "updated": "2026-12-11T22:04:15Z",
+      "updated": "2026-12-17T00:53:09Z",
       "pushed": "2026-02-28T09:26:58Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -239640,8 +239750,8 @@
               "sourceRepo": "componently-com/awesome-building-blocks-for-web-apps",
               "depth": 2,
               "children": [],
-              "stars": 14620,
-              "forks": 1878,
+              "stars": 14624,
+              "forks": 1881,
               "language": null,
               "license": "CC0-1.0",
               "topics": [
@@ -239651,8 +239761,8 @@
                 "microservices",
                 "microservices-architecture"
               ],
-              "updated": "2026-12-13T02:17:24Z",
-              "pushed": "2026-12-13T15:30:11Z",
+              "updated": "2026-12-19T08:46:12Z",
+              "pushed": "2026-12-13T21:27:57Z",
               "awesome": true,
               "path": [
                 "Building Blocks for Web Apps",
@@ -239672,12 +239782,12 @@
               "sourceRepo": "componently-com/awesome-building-blocks-for-web-apps",
               "depth": 2,
               "children": [],
-              "stars": 588,
-              "forks": 52,
+              "stars": 587,
+              "forks": 53,
               "language": null,
               "license": null,
               "topics": [],
-              "updated": "2026-11-19T21:06:30Z",
+              "updated": "2026-12-14T19:04:17Z",
               "pushed": "2021-11-08T12:31:45Z",
               "awesome": true,
               "path": [
@@ -239704,7 +239814,7 @@
         }
       ],
       "stars": 203,
-      "forks": 17,
+      "forks": 18,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -242271,8 +242381,8 @@
                   "sourceRepo": "thecomputerm/awesome-svelte",
                   "depth": 3,
                   "children": [],
-                  "stars": 507,
-                  "forks": 25,
+                  "stars": 506,
+                  "forks": 26,
                   "language": "TypeScript",
                   "license": "MIT",
                   "topics": [
@@ -242286,7 +242396,7 @@
                     "svg-icon-component",
                     "svg-icons"
                   ],
-                  "updated": "2026-11-24T15:34:44Z",
+                  "updated": "2026-12-20T07:34:12Z",
                   "pushed": "2025-04-21T06:53:40Z",
                   "awesome": true,
                   "path": [
@@ -246452,8 +246562,8 @@
           "parentId": "root-front-end-development-svelte"
         }
       ],
-      "stars": 2185,
-      "forks": 252,
+      "stars": 2187,
+      "forks": 258,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -246463,7 +246573,7 @@
         "svelte",
         "sveltejs"
       ],
-      "updated": "2026-12-11T21:57:44Z",
+      "updated": "2026-12-19T01:58:35Z",
       "pushed": "2026-11-23T05:46:44Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -249817,7 +249927,7 @@
         }
       ],
       "stars": 918,
-      "forks": 88,
+      "forks": 90,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -249839,7 +249949,7 @@
         "reusable-components",
         "storybook"
       ],
-      "updated": "2026-12-10T04:02:12Z",
+      "updated": "2026-12-17T05:20:36Z",
       "pushed": "2026-11-10T09:38:44Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -255246,7 +255356,7 @@
           "parentId": "root-front-end-development-hydrogen"
         }
       ],
-      "stars": 177,
+      "stars": 176,
       "forks": 18,
       "language": null,
       "license": "CC0-1.0",
@@ -255254,7 +255364,7 @@
         "awesome",
         "awesome-list"
       ],
-      "updated": "2026-11-13T08:13:03Z",
+      "updated": "2026-12-18T17:12:50Z",
       "pushed": "2023-11-13T09:07:53Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -257713,7 +257823,7 @@
           "parentId": "root-front-end-development-tiny-js"
         }
       ],
-      "stars": 778,
+      "stars": 777,
       "forks": 13,
       "language": "JavaScript",
       "license": "CC0-1.0",
@@ -257724,7 +257834,7 @@
         "tiny",
         "typescript"
       ],
-      "updated": "2026-11-26T17:13:00Z",
+      "updated": "2026-12-17T00:04:56Z",
       "pushed": "2024-09-24T10:21:03Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -258551,8 +258661,8 @@
                   "sourceRepo": "joewdavies/awesome-frontend-gis",
                   "depth": 3,
                   "children": [],
-                  "stars": 2560,
-                  "forks": 220,
+                  "stars": 2562,
+                  "forks": 222,
                   "language": null,
                   "license": "CC0-1.0",
                   "topics": [
@@ -258561,7 +258671,7 @@
                     "geojson",
                     "list"
                   ],
-                  "updated": "2026-12-11T21:53:12Z",
+                  "updated": "2026-12-17T20:23:59Z",
                   "pushed": "2026-12-04T13:53:12Z",
                   "awesome": true,
                   "path": [
@@ -259630,8 +259740,8 @@
                   "sourceRepo": "joewdavies/awesome-frontend-gis",
                   "depth": 3,
                   "children": [],
-                  "stars": 1223,
-                  "forks": 197,
+                  "stars": 1226,
+                  "forks": 194,
                   "language": "Python",
                   "license": "MIT",
                   "topics": [
@@ -259656,7 +259766,7 @@
                     "spectral-index",
                     "spectral-indices"
                   ],
-                  "updated": "2026-12-11T22:12:28Z",
+                  "updated": "2026-12-20T04:36:18Z",
                   "pushed": "2026-12-01T15:09:58Z",
                   "awesome": true,
                   "path": [
@@ -261312,13 +261422,13 @@
                   "sourceRepo": "joewdavies/awesome-frontend-gis",
                   "depth": 3,
                   "children": [],
-                  "stars": 1119,
-                  "forks": 227,
+                  "stars": 1120,
+                  "forks": 237,
                   "language": null,
                   "license": "BSD-3-Clause",
                   "topics": [],
-                  "updated": "2026-12-09T15:28:34Z",
-                  "pushed": "2026-12-13T15:36:54Z",
+                  "updated": "2026-12-16T21:08:14Z",
+                  "pushed": "2026-12-19T20:55:29Z",
                   "awesome": true,
                   "path": [
                     "Frontend GIS",
@@ -261339,8 +261449,8 @@
                   "sourceRepo": "joewdavies/awesome-frontend-gis",
                   "depth": 3,
                   "children": [],
-                  "stars": 80891,
-                  "forks": 12003,
+                  "stars": 81091,
+                  "forks": 12026,
                   "language": null,
                   "license": "MIT",
                   "topics": [
@@ -261349,8 +261459,8 @@
                     "datasets",
                     "opendata"
                   ],
-                  "updated": "2026-12-13T14:40:24Z",
-                  "pushed": "2026-12-13T01:16:36Z",
+                  "updated": "2026-12-20T07:26:24Z",
+                  "pushed": "2026-12-19T15:02:49Z",
                   "awesome": true,
                   "path": [
                     "Frontend GIS",
@@ -264143,8 +264253,8 @@
           "parentId": "root-front-end-development-frontend-gis"
         }
       ],
-      "stars": 890,
-      "forks": 87,
+      "stars": 891,
+      "forks": 90,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -264169,7 +264279,7 @@
         "visualization",
         "webgl"
       ],
-      "updated": "2026-12-13T01:27:27Z",
+      "updated": "2026-12-15T15:25:46Z",
       "pushed": "2026-11-29T19:57:54Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -268729,8 +268839,8 @@
           "parentId": "root-front-end-development-webgpu"
         }
       ],
-      "stars": 2031,
-      "forks": 171,
+      "stars": 2033,
+      "forks": 186,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -268743,7 +268853,7 @@
         "webgl",
         "webgpu"
       ],
-      "updated": "2026-12-12T01:25:28Z",
+      "updated": "2026-12-18T00:04:09Z",
       "pushed": "2026-09-10T09:00:23Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -269785,6 +269895,33 @@
                     "Wasmer"
                   ],
                   "parentId": "root-front-end-development-webassembly-projects-runtimes"
+                },
+                {
+                  "id": "root-front-end-development-webassembly-projects-runtimes-forkwake",
+                  "title": "Forkwake",
+                  "kind": "repo",
+                  "repo": "nazeeh111/forkwake",
+                  "url": "https://github.com/nazeeh111/forkwake",
+                  "description": "Closed local runtime that captures portable JavaScript and WebAssembly continuation cuts at named decisions to branch alternate outcomes.",
+                  "external": false,
+                  "sourceRepo": "idematos/awesome-webassembly",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "WebAssembly",
+                    "Projects",
+                    "Runtimes",
+                    "Forkwake"
+                  ],
+                  "parentId": "root-front-end-development-webassembly-projects-runtimes"
                 }
               ],
               "stars": 0,
@@ -269996,6 +270133,60 @@
                     "Projects",
                     "Libraries",
                     "SpriteStudio Player for wgpu"
+                  ],
+                  "parentId": "root-front-end-development-webassembly-projects-libraries"
+                },
+                {
+                  "id": "root-front-end-development-webassembly-projects-libraries-btc-migration-kit",
+                  "title": "BTC Migration Kit",
+                  "kind": "repo",
+                  "repo": "btcmigrationkit/btc-migration-kit",
+                  "url": "https://github.com/btcmigrationkit/btc-migration-kit",
+                  "description": "Rust library for Bitcoin wallets, also shipped as a WebAssembly module on npm (@btcmigrationkit/wasm), that classifies addresses and outputs under BIP 362 by whether the chain already shows their public key.",
+                  "external": false,
+                  "sourceRepo": "idematos/awesome-webassembly",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "WebAssembly",
+                    "Projects",
+                    "Libraries",
+                    "BTC Migration Kit"
+                  ],
+                  "parentId": "root-front-end-development-webassembly-projects-libraries"
+                },
+                {
+                  "id": "root-front-end-development-webassembly-projects-libraries-pdf-bastion",
+                  "title": "PDF Bastion",
+                  "kind": "repo",
+                  "repo": "pdfbastion/pdfbastion",
+                  "url": "https://github.com/pdfbastion/pdfbastion",
+                  "description": "TypeScript library that merges, redacts, signs, compresses and renders PDFs in the browser and Node.js, running PDFium and the jSquash image codecs as WebAssembly in workers, with Tesseract OCR as an optional package.",
+                  "external": false,
+                  "sourceRepo": "idematos/awesome-webassembly",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "WebAssembly",
+                    "Projects",
+                    "Libraries",
+                    "PDF Bastion"
                   ],
                   "parentId": "root-front-end-development-webassembly-projects-libraries"
                 }
@@ -270290,6 +270481,168 @@
                     "Projects",
                     "Tools",
                     "Offline GIF Editor"
+                  ],
+                  "parentId": "root-front-end-development-webassembly-projects-tools"
+                },
+                {
+                  "id": "root-front-end-development-webassembly-projects-tools-veilpress",
+                  "title": "VeilPress",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://lukaslabs.top/veilpress/",
+                  "description": "Client-side forensic PDF redaction, self-hosted Tesseract WebAssembly OCR, Auto-PII scrubbing, and Bates exhibit stamping running 100% locally in browser RAM with zero uploads.",
+                  "external": true,
+                  "sourceRepo": "idematos/awesome-webassembly",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "WebAssembly",
+                    "Projects",
+                    "Tools",
+                    "VeilPress"
+                  ],
+                  "parentId": "root-front-end-development-webassembly-projects-tools"
+                },
+                {
+                  "id": "root-front-end-development-webassembly-projects-tools-zerolog-proxy-converter",
+                  "title": "ZeroLog Proxy Converter",
+                  "kind": "repo",
+                  "repo": "zerologch/proxy-converter",
+                  "url": "https://github.com/zerologch/proxy-converter",
+                  "description": "In-browser Rust/WebAssembly reverse proxy, API gateway, and Kubernetes Ingress/Gateway API config converter supporting 12 platforms (including NGINX, HAProxy, Caddy, Traefik, Envoy, Kong, APISIX, F5 BIG-IP, and NetScaler) with security-loss diagnostics.",
+                  "external": false,
+                  "sourceRepo": "idematos/awesome-webassembly",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "WebAssembly",
+                    "Projects",
+                    "Tools",
+                    "ZeroLog Proxy Converter"
+                  ],
+                  "parentId": "root-front-end-development-webassembly-projects-tools"
+                },
+                {
+                  "id": "root-front-end-development-webassembly-projects-tools-takhrij",
+                  "title": "takhrij",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://codercor.github.io/takhrij/",
+                  "description": "Offline Rust-to-WebAssembly verification engine for Arabic scriptural citations (Quranic ayat, canonical hadith, and fabricated attribution advisories) compiled into a 4.0 MB .wasm binary running 100% client-side.",
+                  "external": true,
+                  "sourceRepo": "idematos/awesome-webassembly",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "WebAssembly",
+                    "Projects",
+                    "Tools",
+                    "takhrij"
+                  ],
+                  "parentId": "root-front-end-development-webassembly-projects-tools"
+                },
+                {
+                  "id": "root-front-end-development-webassembly-projects-tools-localfilekit",
+                  "title": "LocalFileKit",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://www.getlocalfilekit.com/",
+                  "description": "Free in-browser file toolkit whose video compression, video-to-GIF and audio extraction run on a self-hosted ffmpeg.wasm, alongside image and PDF tools; files stay on the device and nothing is uploaded.",
+                  "external": true,
+                  "sourceRepo": "idematos/awesome-webassembly",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "WebAssembly",
+                    "Projects",
+                    "Tools",
+                    "LocalFileKit"
+                  ],
+                  "parentId": "root-front-end-development-webassembly-projects-tools"
+                },
+                {
+                  "id": "root-front-end-development-webassembly-projects-tools-pitchshiftlab",
+                  "title": "PitchShiftLab",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://pitchshiftlab.com/",
+                  "description": "Free browser-local audio pitch (±12 st, -31.77 ct A432 Hz) and pitch-locked BPM (0.50x–2.00x) studio running Signalsmith Stretch WebAssembly in an AudioWorklet with local WAV/MP3 export and zero server uploads.",
+                  "external": true,
+                  "sourceRepo": "idematos/awesome-webassembly",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "WebAssembly",
+                    "Projects",
+                    "Tools",
+                    "PitchShiftLab"
+                  ],
+                  "parentId": "root-front-end-development-webassembly-projects-tools"
+                },
+                {
+                  "id": "root-front-end-development-webassembly-projects-tools-qiayan-pdf-password-protection",
+                  "title": "Qiayan PDF Password Protection",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://tools.qiayanai.com/tools/protect-pdf/",
+                  "description": "Sets an opening password on a PDF in the browser using qpdf compiled to WebAssembly.",
+                  "external": true,
+                  "sourceRepo": "idematos/awesome-webassembly",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "WebAssembly",
+                    "Projects",
+                    "Tools",
+                    "Qiayan PDF Password Protection"
                   ],
                   "parentId": "root-front-end-development-webassembly-projects-tools"
                 }

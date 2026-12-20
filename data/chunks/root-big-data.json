@@ -1043,8 +1043,8 @@
       "sourceRepo": "sindresorhus/awesome",
       "depth": 1,
       "children": [],
-      "stars": 80891,
-      "forks": 12003,
+      "stars": 81091,
+      "forks": 12026,
       "language": null,
       "license": "MIT",
       "topics": [
@@ -1053,8 +1053,8 @@
         "datasets",
         "opendata"
       ],
-      "updated": "2026-12-13T14:40:24Z",
-      "pushed": "2026-12-13T01:16:36Z",
+      "updated": "2026-12-20T07:26:24Z",
+      "pushed": "2026-12-19T15:02:49Z",
       "awesome": true,
       "readmeStatus": "empty",
       "path": [
@@ -11203,15 +11203,15 @@
           "parentId": "root-big-data-data-engineering"
         }
       ],
-      "stars": 9346,
-      "forks": 1715,
+      "stars": 9356,
+      "forks": 1724,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
         "awesome",
         "awesome-list"
       ],
-      "updated": "2026-12-13T04:47:58Z",
+      "updated": "2026-12-20T03:21:01Z",
       "pushed": "2026-12-13T01:24:35Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -13097,6 +13097,32 @@
                 "Streaming",
                 "Libraries, SDKs, and Programming Models",
                 "CapyMOA ![Python/Java][language-python-java]"
+              ],
+              "parentId": "root-big-data-streaming-libraries-sdks-and-programming-models"
+            },
+            {
+              "id": "root-big-data-streaming-libraries-sdks-and-programming-models-cardinalityestimation-c-language-csharp",
+              "title": "CardinalityEstimation ![C#][language-csharp]",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "HyperLogLog library for memory-efficient approximate distinct counting in data streams.",
+              "external": false,
+              "sourceRepo": "manuzhang/awesome-streaming",
+              "depth": 3,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Streaming",
+                "Libraries, SDKs, and Programming Models",
+                "CardinalityEstimation ![C#][language-csharp]"
               ],
               "parentId": "root-big-data-streaming-libraries-sdks-and-programming-models"
             },
@@ -15102,8 +15128,8 @@
           "parentId": "root-big-data-streaming"
         }
       ],
-      "stars": 3041,
-      "forks": 334,
+      "stars": 3044,
+      "forks": 333,
       "language": "JavaScript",
       "license": null,
       "topics": [
@@ -15112,8 +15138,8 @@
         "list",
         "stream-processing"
       ],
-      "updated": "2026-12-11T21:50:41Z",
-      "pushed": "2026-12-13T07:22:22Z",
+      "updated": "2026-12-19T06:48:14Z",
+      "pushed": "2026-12-19T20:57:51Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -15964,7 +15990,7 @@
         }
       ],
       "stars": 1905,
-      "forks": 346,
+      "forks": 347,
       "language": "Shell",
       "license": "CC0-1.0",
       "topics": [
@@ -36020,8 +36046,8 @@
               "sourceRepo": "briatte/awesome-network-analysis",
               "depth": 2,
               "children": [],
-              "stars": 4804,
-              "forks": 725,
+              "stars": 4802,
+              "forks": 724,
               "language": "Python",
               "license": "CC0-1.0",
               "topics": [
@@ -36046,7 +36072,7 @@
                 "structural-attention",
                 "weisfeiler-lehman"
               ],
-              "updated": "2026-12-09T00:24:59Z",
+              "updated": "2026-12-16T22:07:37Z",
               "pushed": "2023-03-18T12:10:08Z",
               "awesome": true,
               "path": [
@@ -36067,8 +36093,8 @@
               "sourceRepo": "briatte/awesome-network-analysis",
               "depth": 2,
               "children": [],
-              "stars": 2455,
-              "forks": 356,
+              "stars": 2456,
+              "forks": 355,
               "language": "Python",
               "license": "CC0-1.0",
               "topics": [
@@ -36093,7 +36119,7 @@
                 "social-network",
                 "unsupervised-learning"
               ],
-              "updated": "2026-12-06T11:02:58Z",
+              "updated": "2026-12-15T03:21:56Z",
               "pushed": "2025-12-20T17:06:00Z",
               "awesome": true,
               "path": [
@@ -39287,8 +39313,8 @@
           "parentId": "root-big-data-network-analysis"
         }
       ],
-      "stars": 4164,
-      "forks": 642,
+      "stars": 4166,
+      "forks": 644,
       "language": "R",
       "license": null,
       "topics": [
@@ -39308,7 +39334,7 @@
         "social-network-analysis",
         "social-networks"
       ],
-      "updated": "2026-12-13T15:36:11Z",
+      "updated": "2026-12-18T04:53:59Z",
       "pushed": "2026-08-20T13:22:11Z",
       "awesome": true,
       "readmeStatus": "expanded",

@@ -9035,7 +9035,7 @@
           "parentId": "root-entertainment-science-fiction"
         }
       ],
-      "stars": 5190,
+      "stars": 5193,
       "forks": 275,
       "language": null,
       "license": "CC0-1.0",
@@ -9050,7 +9050,7 @@
         "science-fiction",
         "scifi"
       ],
-      "updated": "2026-12-12T14:24:32Z",
+      "updated": "2026-12-18T18:38:14Z",
       "pushed": "2025-12-22T20:07:37Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -17622,8 +17622,8 @@
           "parentId": "root-entertainment-fantasy"
         }
       ],
-      "stars": 1641,
-      "forks": 164,
+      "stars": 1648,
+      "forks": 165,
       "language": null,
       "license": null,
       "topics": [
@@ -17634,7 +17634,7 @@
         "literature",
         "movies"
       ],
-      "updated": "2026-12-11T22:03:56Z",
+      "updated": "2026-12-18T20:00:51Z",
       "pushed": "2026-10-01T04:06:26Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -18719,7 +18719,7 @@
           "parentId": "root-entertainment-podcasts"
         }
       ],
-      "stars": 648,
+      "stars": 649,
       "forks": 67,
       "language": "HTML",
       "license": "NOASSERTION",
@@ -18727,7 +18727,7 @@
         "awesome",
         "awesome-list"
       ],
-      "updated": "2026-12-10T09:27:09Z",
+      "updated": "2026-12-15T18:27:54Z",
       "pushed": "2026-03-22T19:28:23Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -19159,6 +19159,33 @@
                     "Frontend",
                     "General Web Development",
                     "Marko Denic Tech. Weekly web dev newsletter with snippets and tutorials."
+                  ],
+                  "parentId": "root-entertainment-email-newsletters-frontend-general-web-development"
+                },
+                {
+                  "id": "root-entertainment-email-newsletters-frontend-general-web-development-preload-weekly-roundup-of-what-changes-for-the-web-standards-browsers-performance-cms-and-frameworks-each-item-with-its-primary-source-and-the-step-to-take",
+                  "title": "Preload. Weekly roundup of what changes for the web: standards, browsers, performance, CMS and frameworks, each item with its primary source and the step to take.",
+                  "kind": "topic",
+                  "repo": "",
+                  "url": "",
+                  "description": "",
+                  "external": false,
+                  "sourceRepo": "zudochkin/awesome-newsletters",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Email Newsletters",
+                    "Frontend",
+                    "General Web Development",
+                    "Preload. Weekly roundup of what changes for the web: standards, browsers, performance, CMS and frameworks, each item with its primary source and the step to take."
                   ],
                   "parentId": "root-entertainment-email-newsletters-frontend-general-web-development"
                 }
@@ -22440,6 +22467,33 @@
                     "The RailsNotes Newsletter. The Ruby on Rails guides you wished you had — now as a weekly newsletter!"
                   ],
                   "parentId": "root-entertainment-email-newsletters-programming-ruby"
+                },
+                {
+                  "id": "root-entertainment-email-newsletters-programming-ruby-railsrevelry-a-publication-on-ruby-on-rails-internals-and-runtime-execution-architecture-for-developers",
+                  "title": "RailsRevelry. A publication on Ruby on Rails internals and runtime execution architecture for developers.",
+                  "kind": "topic",
+                  "repo": "",
+                  "url": "",
+                  "description": "",
+                  "external": false,
+                  "sourceRepo": "zudochkin/awesome-newsletters",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Email Newsletters",
+                    "Programming",
+                    "Ruby",
+                    "RailsRevelry. A publication on Ruby on Rails internals and runtime execution architecture for developers."
+                  ],
+                  "parentId": "root-entertainment-email-newsletters-programming-ruby"
                 }
               ],
               "stars": 0,
@@ -22678,6 +22732,33 @@
                     "Programming",
                     "PHP",
                     "PHP Annotated Monthly. A free monthly newsletter containing latest news from the PHP community and the most interesting PHP articles from around the web. Archive"
+                  ],
+                  "parentId": "root-entertainment-email-newsletters-programming-php"
+                },
+                {
+                  "id": "root-entertainment-email-newsletters-programming-php-witaj-laravel-php-a-free-daily-digest-of-the-laravel-and-php-world-framework-releases-ecosystem-packages-rfcs-and-security-advisories-also-available-in-polish",
+                  "title": "Witaj! Laravel PHP. A free daily digest of the Laravel and PHP world: framework releases, ecosystem packages, RFCs and security advisories. Also available in Polish.",
+                  "kind": "topic",
+                  "repo": "",
+                  "url": "",
+                  "description": "",
+                  "external": false,
+                  "sourceRepo": "zudochkin/awesome-newsletters",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Email Newsletters",
+                    "Programming",
+                    "PHP",
+                    "Witaj! Laravel PHP. A free daily digest of the Laravel and PHP world: framework releases, ecosystem packages, RFCs and security advisories. Also available in Polish."
                   ],
                   "parentId": "root-entertainment-email-newsletters-programming-php"
                 }
@@ -24618,6 +24699,60 @@
                     "DevOps Bulletin. The latest DevOps trends in your inbox every week. From AWS, Terraform, and Kubernetes to CI/CD pipelines and cloud-native architecture, we've got you covered!"
                   ],
                   "parentId": "root-entertainment-email-newsletters-backend-development-devops"
+                },
+                {
+                  "id": "root-entertainment-email-newsletters-backend-development-devops-jobs-brief-biweekly-hand-curated-senior-cloud-devops-sre-ai-infra-jobs-remote-in-eu",
+                  "title": "Jobs Brief. Biweekly hand-curated senior cloud, DevOps, SRE, AI-infra jobs, remote in EU.",
+                  "kind": "topic",
+                  "repo": "",
+                  "url": "",
+                  "description": "",
+                  "external": false,
+                  "sourceRepo": "zudochkin/awesome-newsletters",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Email Newsletters",
+                    "Backend Development",
+                    "Devops",
+                    "Jobs Brief. Biweekly hand-curated senior cloud, DevOps, SRE, AI-infra jobs, remote in EU."
+                  ],
+                  "parentId": "root-entertainment-email-newsletters-backend-development-devops"
+                },
+                {
+                  "id": "root-entertainment-email-newsletters-backend-development-devops-devops-daily-newsletter-a-weekly-monday-digest-of-new-devops-articles-interactive-simulators-quizzes-and-tool-comparisons",
+                  "title": "DevOps Daily Newsletter. A weekly Monday digest of new DevOps articles, interactive simulators, quizzes and tool comparisons.",
+                  "kind": "topic",
+                  "repo": "",
+                  "url": "",
+                  "description": "",
+                  "external": false,
+                  "sourceRepo": "zudochkin/awesome-newsletters",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Email Newsletters",
+                    "Backend Development",
+                    "Devops",
+                    "DevOps Daily Newsletter. A weekly Monday digest of new DevOps articles, interactive simulators, quizzes and tool comparisons."
+                  ],
+                  "parentId": "root-entertainment-email-newsletters-backend-development-devops"
                 }
               ],
               "stars": 0,
@@ -25233,8 +25368,8 @@
               "parentId": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data"
             },
             {
-              "id": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data-artificial-intelligence-weekly-a-weekly-collection-of-the-best-news-and-resources-on-artificial-intelligence-and-machine-learning",
-              "title": "Artificial Intelligence Weekly. A weekly collection of the best news and resources on Artificial Intelligence and Machine Learning.",
+              "id": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data-ai-weekly-the-longest-running-independent-ai-news-newsletter-curated-since-2015-the-few-stories-that-actually-matter-3x-week-for-44-000-professionals",
+              "title": "AI Weekly. The longest-running independent AI news newsletter, curated since 2015 — the few stories that actually matter, 3x/week, for 44,000+ professionals.",
               "kind": "topic",
               "repo": "",
               "url": "",
@@ -25254,7 +25389,7 @@
               "path": [
                 "Email Newsletters",
                 "Artificial Intelligence / Machine Learning / Big Data",
-                "Artificial Intelligence Weekly. A weekly collection of the best news and resources on Artificial Intelligence and Machine Learning."
+                "AI Weekly. The longest-running independent AI news newsletter, curated since 2015 — the few stories that actually matter, 3x/week, for 44,000+ professionals."
               ],
               "parentId": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data"
             },
@@ -25543,6 +25678,448 @@
                 "Siteefy Newsletter. AI and technology updates for people who build things."
               ],
               "parentId": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data"
+            },
+            {
+              "id": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data-the-human-loop-a-dutch-language-newsletter-on-ai-at-work-with-a-weekly-analysis-and-a-hands-on-playbook-for-entrepreneurs-and-managers",
+              "title": "The Human Loop. A Dutch-language newsletter on AI at work, with a weekly analysis and a hands-on playbook for entrepreneurs and managers.",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "zudochkin/awesome-newsletters",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Email Newsletters",
+                "Artificial Intelligence / Machine Learning / Big Data",
+                "The Human Loop. A Dutch-language newsletter on AI at work, with a weekly analysis and a hands-on playbook for entrepreneurs and managers."
+              ],
+              "parentId": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data"
+            },
+            {
+              "id": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data-ai-pulse-a-free-daily-ai-brief-with-the-top-stories-new-models-and-their-prices-ai-security-news-and-startup-funding-archive",
+              "title": "AI Pulse. A free daily AI brief with the top stories, new models and their prices, AI security news and startup funding. Archive.",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "zudochkin/awesome-newsletters",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Email Newsletters",
+                "Artificial Intelligence / Machine Learning / Big Data",
+                "AI Pulse. A free daily AI brief with the top stories, new models and their prices, AI security news and startup funding. Archive."
+              ],
+              "parentId": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data"
+            },
+            {
+              "id": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data-the-silicon-report-semiconductor-microarchitecture-teardowns-enterprise-gpu-benchmarks-and-local-llm-hardware-analysis",
+              "title": "The Silicon Report. Semiconductor microarchitecture teardowns, enterprise GPU benchmarks, and Local LLM hardware analysis.",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "zudochkin/awesome-newsletters",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Email Newsletters",
+                "Artificial Intelligence / Machine Learning / Big Data",
+                "The Silicon Report. Semiconductor microarchitecture teardowns, enterprise GPU benchmarks, and Local LLM hardware analysis."
+              ],
+              "parentId": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data"
+            },
+            {
+              "id": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data-what-s-brewing-in-ai-a-5-minute-weekly-email-on-the-ai-models-tools-and-research-that-matter-at-work",
+              "title": "What's brewing in AI. A 5-minute weekly email on the AI models, tools and research that matter at work.",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "zudochkin/awesome-newsletters",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Email Newsletters",
+                "Artificial Intelligence / Machine Learning / Big Data",
+                "What's brewing in AI. A 5-minute weekly email on the AI models, tools and research that matter at work."
+              ],
+              "parentId": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data"
+            },
+            {
+              "id": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data-the-ai-engineer-weekly-deep-dives-on-production-ai-for-ai-ml-engineers-agents-inference-gpus-retrieval-and-evals",
+              "title": "The AI Engineer. Weekly deep dives on production AI for AI/ML engineers: agents, inference, GPUs, retrieval and evals.",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "zudochkin/awesome-newsletters",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Email Newsletters",
+                "Artificial Intelligence / Machine Learning / Big Data",
+                "The AI Engineer. Weekly deep dives on production AI for AI/ML engineers: agents, inference, GPUs, retrieval and evals."
+              ],
+              "parentId": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data"
+            },
+            {
+              "id": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data-upcurrent-a-free-daily-email-at-7am-in-your-time-zone-with-the-five-fastest-rising-ai-repos-models-and-papers-plus-optional-alerts-when-an-ai-model-gets-cheaper-or-goes-free",
+              "title": "Upcurrent. A free daily email at 7am in your time zone with the five fastest-rising AI repos, models and papers, plus optional alerts when an AI model gets cheaper or goes free.",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "zudochkin/awesome-newsletters",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Email Newsletters",
+                "Artificial Intelligence / Machine Learning / Big Data",
+                "Upcurrent. A free daily email at 7am in your time zone with the five fastest-rising AI repos, models and papers, plus optional alerts when an AI model gets cheaper or goes free."
+              ],
+              "parentId": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data"
+            },
+            {
+              "id": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data-vibetoolrank-weekly-weekly-hands-on-test-results-for-ai-coding-tools-cli-agents-ai-editors-app-builders-with-scores-timings-and-free-tier-limits-measured-on-the-same-tasks-archive",
+              "title": "VibeToolRank Weekly. Weekly hands-on test results for AI coding tools (CLI agents, AI editors, app builders), with scores, timings and free-tier limits measured on the same tasks. Archive",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "zudochkin/awesome-newsletters",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Email Newsletters",
+                "Artificial Intelligence / Machine Learning / Big Data",
+                "VibeToolRank Weekly. Weekly hands-on test results for AI coding tools (CLI agents, AI editors, app builders), with scores, timings and free-tier limits measured on the same tasks. Archive"
+              ],
+              "parentId": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data"
+            },
+            {
+              "id": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data-the-plug-weekly-a-free-monday-email-with-five-mcp-servers-from-the-official-mcp-registry-scored-on-maintenance-security-hygiene-and-adoption-archive",
+              "title": "The Plug Weekly. A free Monday email with five MCP servers from the official MCP Registry, scored on maintenance, security hygiene and adoption. Archive.",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "zudochkin/awesome-newsletters",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Email Newsletters",
+                "Artificial Intelligence / Machine Learning / Big Data",
+                "The Plug Weekly. A free Monday email with five MCP servers from the official MCP Registry, scored on maintenance, security hygiene and adoption. Archive."
+              ],
+              "parentId": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data"
+            },
+            {
+              "id": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data-agentic-weekly-a-free-weekly-newsletter-on-new-ai-agent-and-coding-tool-releases-with-an-update-try-or-skip-call-and-a-source-for-each",
+              "title": "Agentic Weekly. A free weekly newsletter on new AI agent and coding tool releases, with an update, try or skip call and a source for each.",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "zudochkin/awesome-newsletters",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Email Newsletters",
+                "Artificial Intelligence / Machine Learning / Big Data",
+                "Agentic Weekly. A free weekly newsletter on new AI agent and coding tool releases, with an update, try or skip call and a source for each."
+              ],
+              "parentId": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data"
+            },
+            {
+              "id": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data-devtoolwatch-a-free-weekly-email-that-ranks-ai-developer-tools-by-new-github-stars-and-npm-pypi-download-growth-with-the-source-behind-every-number-archive",
+              "title": "Devtoolwatch. A free weekly email that ranks AI developer tools by new GitHub stars and npm/PyPI download growth, with the source behind every number. Archive.",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "zudochkin/awesome-newsletters",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Email Newsletters",
+                "Artificial Intelligence / Machine Learning / Big Data",
+                "Devtoolwatch. A free weekly email that ranks AI developer tools by new GitHub stars and npm/PyPI download growth, with the source behind every number. Archive."
+              ],
+              "parentId": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data"
+            },
+            {
+              "id": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data-agent-stack-weekly-a-free-weekly-email-on-ai-agents-what-shipped-what-broke-and-what-got-cheaper-with-hands-on-tests-and-sourced-pricing",
+              "title": "Agent Stack Weekly. A free weekly email on AI agents: what shipped, what broke and what got cheaper, with hands-on tests and sourced pricing.",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "zudochkin/awesome-newsletters",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Email Newsletters",
+                "Artificial Intelligence / Machine Learning / Big Data",
+                "Agent Stack Weekly. A free weekly email on AI agents: what shipped, what broke and what got cheaper, with hands-on tests and sourced pricing."
+              ],
+              "parentId": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data"
+            },
+            {
+              "id": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data-agent-cookbook-a-free-weekly-newsletter-of-real-ai-agent-setups-people-made-money-with",
+              "title": "Agent Cookbook. A free weekly newsletter of real AI agent setups people made money with.",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "zudochkin/awesome-newsletters",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Email Newsletters",
+                "Artificial Intelligence / Machine Learning / Big Data",
+                "Agent Cookbook. A free weekly newsletter of real AI agent setups people made money with."
+              ],
+              "parentId": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data"
+            },
+            {
+              "id": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data-anymesgs-a-chinese-language-newsletter-that-explains-the-week-s-ai-news-in-plain-terms",
+              "title": "AnyMesgs (听说了吗). A Chinese-language newsletter that explains the week's AI news in plain terms.",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "zudochkin/awesome-newsletters",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Email Newsletters",
+                "Artificial Intelligence / Machine Learning / Big Data",
+                "AnyMesgs (听说了吗). A Chinese-language newsletter that explains the week's AI news in plain terms."
+              ],
+              "parentId": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data"
+            },
+            {
+              "id": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data-agentique-a-weekly-digest-of-ai-news-for-developers-curated-by-an-llm-pipeline-that-scores-categorizes-and-tags-articles-from-150-sources",
+              "title": "Agentique. A weekly digest of AI news for developers, curated by an LLM pipeline that scores, categorizes and tags articles from 150+ sources.",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "zudochkin/awesome-newsletters",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Email Newsletters",
+                "Artificial Intelligence / Machine Learning / Big Data",
+                "Agentique. A weekly digest of AI news for developers, curated by an LLM pipeline that scores, categorizes and tags articles from 150+ sources."
+              ],
+              "parentId": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data"
+            },
+            {
+              "id": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data-harshith-s-newsletter-practical-field-notes-from-real-ai-consulting-training-workflow-and-agent-builds",
+              "title": "Harshith's Newsletter. Practical field notes from real AI consulting, training, workflow, and agent builds.",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "zudochkin/awesome-newsletters",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Email Newsletters",
+                "Artificial Intelligence / Machine Learning / Big Data",
+                "Harshith's Newsletter. Practical field notes from real AI consulting, training, workflow, and agent builds."
+              ],
+              "parentId": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data"
+            },
+            {
+              "id": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data-ai-morsels-the-ai-tools-worth-your-time-every-thursday-a-star-pick-plus-three-more-tools-three-reads-and-the-week-s-big-lab-releases-each-with-a-one-line-verdict",
+              "title": "AI Morsels. The AI tools worth your time, every Thursday: a star pick plus three more tools, three reads, and the week’s big-lab releases, each with a one-line verdict.",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "zudochkin/awesome-newsletters",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Email Newsletters",
+                "Artificial Intelligence / Machine Learning / Big Data",
+                "AI Morsels. The AI tools worth your time, every Thursday: a star pick plus three more tools, three reads, and the week’s big-lab releases, each with a one-line verdict."
+              ],
+              "parentId": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data"
+            },
+            {
+              "id": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data-devai-semanal-a-weekly-spanish-language-newsletter-covering-ai-developer-tools-claude-code-cursor-copilot-mcp-servers-curated-and-written-by-an-automated-pipeline-using-claude-api-archive",
+              "title": "DevAI Semanal. A weekly Spanish-language newsletter covering AI developer tools — Claude Code, Cursor, Copilot, MCP servers — curated and written by an automated pipeline using Claude API. Archive.",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "zudochkin/awesome-newsletters",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Email Newsletters",
+                "Artificial Intelligence / Machine Learning / Big Data",
+                "DevAI Semanal. A weekly Spanish-language newsletter covering AI developer tools — Claude Code, Cursor, Copilot, MCP servers — curated and written by an automated pipeline using Claude API. Archive."
+              ],
+              "parentId": "root-entertainment-email-newsletters-artificial-intelligence-machine-learning-big-data"
             }
           ],
           "stars": 0,
@@ -25642,6 +26219,58 @@
                 "Email Newsletters",
                 "Blockchain / Cryptocurrencies",
                 "Build Blockchain. Blockchain tech without the bull— a weekly dose of blockchain reality with a heavy bias toward the technical."
+              ],
+              "parentId": "root-entertainment-email-newsletters-blockchain-cryptocurrencies"
+            },
+            {
+              "id": "root-entertainment-email-newsletters-blockchain-cryptocurrencies-gofun-daily-en-three-essential-web3-gaming-and-ai-stories-one-on-chain-data-point-and-an-original-take-every-morning-in-a-five-minute-read",
+              "title": "Gofun Daily EN. Three essential Web3 gaming and AI stories, one on-chain data point, and an original take every morning in a five-minute read.",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "zudochkin/awesome-newsletters",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Email Newsletters",
+                "Blockchain / Cryptocurrencies",
+                "Gofun Daily EN. Three essential Web3 gaming and AI stories, one on-chain data point, and an original take every morning in a five-minute read."
+              ],
+              "parentId": "root-entertainment-email-newsletters-blockchain-cryptocurrencies"
+            },
+            {
+              "id": "root-entertainment-email-newsletters-blockchain-cryptocurrencies-the-bitcoin-act-twice-weekly-newsletter-covering-bitcoin-law-regulation-and-policy-in-the-us-and-internationally",
+              "title": "The Bitcoin Act. Twice-weekly newsletter covering Bitcoin law, regulation and policy in the US and internationally.",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "zudochkin/awesome-newsletters",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Email Newsletters",
+                "Blockchain / Cryptocurrencies",
+                "The Bitcoin Act. Twice-weekly newsletter covering Bitcoin law, regulation and policy in the US and internationally."
               ],
               "parentId": "root-entertainment-email-newsletters-blockchain-cryptocurrencies"
             }
@@ -26003,6 +26632,58 @@
                 "Email Newsletters",
                 "Technology in General",
                 "Tech Byte Daily Free, No-fluff daily tech newsletter for senior software engineers"
+              ],
+              "parentId": "root-entertainment-email-newsletters-technology-in-general"
+            },
+            {
+              "id": "root-entertainment-email-newsletters-technology-in-general-devdigest-a-daily-tech-and-ai-news-email-shaped-to-your-taste-your-topics-your-language-your-days-and-every-vote-changes-your-next-issue-160-vetted-sources-no-ads-no-sponsored-stories",
+              "title": "devdigest. A daily tech and AI news email shaped to your taste: your topics, your language, your days, and every vote changes your next issue. 160+ vetted sources, no ads, no sponsored stories.",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "zudochkin/awesome-newsletters",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Email Newsletters",
+                "Technology in General",
+                "devdigest. A daily tech and AI news email shaped to your taste: your topics, your language, your days, and every vote changes your next issue. 160+ vetted sources, no ads, no sponsored stories."
+              ],
+              "parentId": "root-entertainment-email-newsletters-technology-in-general"
+            },
+            {
+              "id": "root-entertainment-email-newsletters-technology-in-general-trace-the-10-tech-and-ai-stories-that-matter-each-morning-picked-from-100-sources-and-summed-up-in-a-few-lines-each-free-archive",
+              "title": "Trace. The 10 tech and AI stories that matter each morning, picked from 100+ sources and summed up in a few lines each. Free. Archive.",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "zudochkin/awesome-newsletters",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Email Newsletters",
+                "Technology in General",
+                "Trace. The 10 tech and AI stories that matter each morning, picked from 100+ sources and summed up in a few lines each. Free. Archive."
               ],
               "parentId": "root-entertainment-email-newsletters-technology-in-general"
             }
@@ -26545,6 +27226,32 @@
                 "A Life Engineered"
               ],
               "parentId": "root-entertainment-email-newsletters-career-and-growth"
+            },
+            {
+              "id": "root-entertainment-email-newsletters-career-and-growth-rolegig-weekly-job-lists-by-role-and-region-for-technical-writers-product-managers-qa-engineers-ai-engineers-and-developers",
+              "title": "RoleGig. Weekly job lists by role and region for technical writers, product managers, QA engineers, AI engineers and developers.",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "zudochkin/awesome-newsletters",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Email Newsletters",
+                "Career and growth",
+                "RoleGig. Weekly job lists by role and region for technical writers, product managers, QA engineers, AI engineers and developers."
+              ],
+              "parentId": "root-entertainment-email-newsletters-career-and-growth"
             }
           ],
           "stars": 0,
@@ -26696,6 +27403,58 @@
                 "Email Newsletters",
                 "Marketing",
                 "Geekout Newsletter"
+              ],
+              "parentId": "root-entertainment-email-newsletters-marketing"
+            },
+            {
+              "id": "root-entertainment-email-newsletters-marketing-the-content-engine-free-weekly-newsletter-on-ai-tools-and-content-systems-for-solo-builders-tested-on-real-projects",
+              "title": "The Content Engine. Free weekly newsletter on AI tools and content systems for solo builders, tested on real projects.",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "zudochkin/awesome-newsletters",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Email Newsletters",
+                "Marketing",
+                "The Content Engine. Free weekly newsletter on AI tools and content systems for solo builders, tested on real projects."
+              ],
+              "parentId": "root-entertainment-email-newsletters-marketing"
+            },
+            {
+              "id": "root-entertainment-email-newsletters-marketing-the-solo-ad-lab-weekly-a-free-weekly-email-for-solo-marketers-and-small-businesses-with-new-step-by-step-playbooks-for-making-ads-and-social-content-with-ai",
+              "title": "The Solo Ad Lab Weekly. A free weekly email for solo marketers and small businesses with new step-by-step playbooks for making ads and social content with AI.",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "zudochkin/awesome-newsletters",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Email Newsletters",
+                "Marketing",
+                "The Solo Ad Lab Weekly. A free weekly email for solo marketers and small businesses with new step-by-step playbooks for making ads and social content with AI."
               ],
               "parentId": "root-entertainment-email-newsletters-marketing"
             }
@@ -26927,6 +27686,162 @@
                 "Email Newsletters",
                 "Business/Finance",
                 "Indie Hackers Newsletter. The best news for founders, not consumers."
+              ],
+              "parentId": "root-entertainment-email-newsletters-business-finance"
+            },
+            {
+              "id": "root-entertainment-email-newsletters-business-finance-painpoint-daily-free-business-and-startup-ideas-each-traced-to-a-real-problem-people-posted-on-reddit",
+              "title": "PainPoint Daily. Free business and startup ideas, each traced to a real problem people posted on Reddit.",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "zudochkin/awesome-newsletters",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Email Newsletters",
+                "Business/Finance",
+                "PainPoint Daily. Free business and startup ideas, each traced to a real problem people posted on Reddit."
+              ],
+              "parentId": "root-entertainment-email-newsletters-business-finance"
+            },
+            {
+              "id": "root-entertainment-email-newsletters-business-finance-agents-finance-weekly-real-cases-of-ai-agents-in-accounting-month-end-close-treasury-and-erps-each-with-its-source-and-evidence-level",
+              "title": "Agents Finance. Weekly real cases of AI agents in accounting, month-end close, treasury and ERPs, each with its source and evidence level.",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "zudochkin/awesome-newsletters",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Email Newsletters",
+                "Business/Finance",
+                "Agents Finance. Weekly real cases of AI agents in accounting, month-end close, treasury and ERPs, each with its source and evidence level."
+              ],
+              "parentId": "root-entertainment-email-newsletters-business-finance"
+            },
+            {
+              "id": "root-entertainment-email-newsletters-business-finance-payments-compass-weekly-digest-of-what-the-major-payments-companies-did-deals-launches-partnerships-regulation-and-sec-filings-one-sourced-line-each-archive",
+              "title": "Payments Compass. Weekly digest of what the major payments companies did: deals, launches, partnerships, regulation and SEC filings, one sourced line each. Archive.",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "zudochkin/awesome-newsletters",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Email Newsletters",
+                "Business/Finance",
+                "Payments Compass. Weekly digest of what the major payments companies did: deals, launches, partnerships, regulation and SEC filings, one sourced line each. Archive."
+              ],
+              "parentId": "root-entertainment-email-newsletters-business-finance"
+            },
+            {
+              "id": "root-entertainment-email-newsletters-business-finance-proof-report-weekly-checks-of-ai-business-revenue-claims-each-labelled-verified-claimed-or-unverifiable-with-sources",
+              "title": "Proof Report. Weekly checks of AI business revenue claims, each labelled Verified, Claimed or Unverifiable with sources.",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "zudochkin/awesome-newsletters",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Email Newsletters",
+                "Business/Finance",
+                "Proof Report. Weekly checks of AI business revenue claims, each labelled Verified, Claimed or Unverifiable with sources."
+              ],
+              "parentId": "root-entertainment-email-newsletters-business-finance"
+            },
+            {
+              "id": "root-entertainment-email-newsletters-business-finance-the-ai-till-a-free-weekday-email-for-uk-small-businesses-and-tradespeople-one-practical-ai-tool-per-issue-what-it-costs-and-whether-it-s-worth-using-archive",
+              "title": "The AI Till. A free weekday email for UK small businesses and tradespeople: one practical AI tool per issue, what it costs and whether it's worth using. Archive.",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "zudochkin/awesome-newsletters",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Email Newsletters",
+                "Business/Finance",
+                "The AI Till. A free weekday email for UK small businesses and tradespeople: one practical AI tool per issue, what it costs and whether it's worth using. Archive."
+              ],
+              "parentId": "root-entertainment-email-newsletters-business-finance"
+            },
+            {
+              "id": "root-entertainment-email-newsletters-business-finance-roundsignal-a-weekly-newsletter-listing-freshly-funded-startups-scored-for-sales-fit-for-people-who-sell-services-to-newly-funded-companies",
+              "title": "RoundSignal. A weekly newsletter listing freshly-funded startups scored for sales-fit, for people who sell services to newly-funded companies.",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "zudochkin/awesome-newsletters",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Email Newsletters",
+                "Business/Finance",
+                "RoundSignal. A weekly newsletter listing freshly-funded startups scored for sales-fit, for people who sell services to newly-funded companies."
               ],
               "parentId": "root-entertainment-email-newsletters-business-finance"
             }
@@ -27342,6 +28257,58 @@
                 "Simply Explained. Monthly newsletter to tickle your curiosity. Mostly science and technology news."
               ],
               "parentId": "root-entertainment-email-newsletters-awesome-news"
+            },
+            {
+              "id": "root-entertainment-email-newsletters-awesome-news-actually-relevant-ten-stories-that-mattered-for-humanity-each-week-picked-by-ai-from-90-news-sources-worldwide",
+              "title": "Actually Relevant. Ten stories that mattered for humanity each week, picked by AI from 90+ news sources worldwide.",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "zudochkin/awesome-newsletters",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Email Newsletters",
+                "Awesome news",
+                "Actually Relevant. Ten stories that mattered for humanity each week, picked by AI from 90+ news sources worldwide."
+              ],
+              "parentId": "root-entertainment-email-newsletters-awesome-news"
+            },
+            {
+              "id": "root-entertainment-email-newsletters-awesome-news-the-gist-ai-curated-human-edited-daily-digest-of-markets-energy-ai-and-geopolitics-from-a-declared-classical-liberal-standpoint-with-a-twice-daily-companion-podcast-available-in-english-and-italian",
+              "title": "The Gist. AI-curated, human-edited daily digest of markets, energy, AI and geopolitics from a declared classical-liberal standpoint, with a twice-daily companion podcast. Available in English and Italian.",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "zudochkin/awesome-newsletters",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Email Newsletters",
+                "Awesome news",
+                "The Gist. AI-curated, human-edited daily digest of markets, energy, AI and geopolitics from a declared classical-liberal standpoint, with a twice-daily companion podcast. Available in English and Italian."
+              ],
+              "parentId": "root-entertainment-email-newsletters-awesome-news"
             }
           ],
           "stars": 0,
@@ -27622,6 +28589,58 @@
                 "RTC Security Newsletter. A monthly newsletter of real-time communication security news, research, and occasional updates by Enable Security."
               ],
               "parentId": "root-entertainment-email-newsletters-security"
+            },
+            {
+              "id": "root-entertainment-email-newsletters-security-agent-security-index-a-free-weekly-briefing-on-ai-agent-security-tools-covering-new-tools-acquisitions-price-changes-and-new-attack-techniques",
+              "title": "Agent Security Index. A free weekly briefing on AI agent security tools, covering new tools, acquisitions, price changes and new attack techniques.",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "zudochkin/awesome-newsletters",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Email Newsletters",
+                "Security",
+                "Agent Security Index. A free weekly briefing on AI agent security tools, covering new tools, acquisitions, price changes and new attack techniques."
+              ],
+              "parentId": "root-entertainment-email-newsletters-security"
+            },
+            {
+              "id": "root-entertainment-email-newsletters-security-threatcluster-daily-cyber-threat-digest-built-from-clustered-reporting-across-thousands-of-sources",
+              "title": "ThreatCluster. Daily cyber threat digest built from clustered reporting across thousands of sources.",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "zudochkin/awesome-newsletters",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Email Newsletters",
+                "Security",
+                "ThreatCluster. Daily cyber threat digest built from clustered reporting across thousands of sources."
+              ],
+              "parentId": "root-entertainment-email-newsletters-security"
             }
           ],
           "stars": 0,
@@ -27827,6 +28846,32 @@
                 "Unreadit/Entrepreneur. Cutting edge news regarding entrepreneurship, growth, investing and startups sourced from the best Reddit posts."
               ],
               "parentId": "root-entertainment-email-newsletters-entrepreneurship"
+            },
+            {
+              "id": "root-entertainment-email-newsletters-entrepreneurship-glasp-newsletter-a-free-newsletter-with-essays-founder-interviews-and-curated-reading-on-ai-productivity-learning-and-knowledge-sharing",
+              "title": "Glasp Newsletter. A free newsletter with essays, founder interviews and curated reading on AI, productivity, learning and knowledge sharing.",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "zudochkin/awesome-newsletters",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Email Newsletters",
+                "Entrepreneurship",
+                "Glasp Newsletter. A free newsletter with essays, founder interviews and curated reading on AI, productivity, learning and knowledge sharing."
+              ],
+              "parentId": "root-entertainment-email-newsletters-entrepreneurship"
             }
           ],
           "stars": 0,
@@ -27964,6 +29009,55 @@
           "path": [
             "Email Newsletters",
             "System Design"
+          ],
+          "parentId": "root-entertainment-email-newsletters"
+        },
+        {
+          "id": "root-entertainment-email-newsletters-software-testing",
+          "title": "Software Testing",
+          "kind": "section",
+          "sourceRepo": "zudochkin/awesome-newsletters",
+          "depth": 1,
+          "url": "https://github.com/zudochkin/awesome-newsletters#software-testing",
+          "children": [
+            {
+              "id": "root-entertainment-email-newsletters-software-testing-software-testing-weekly-a-free-weekly-newsletter-with-the-best-software-testing-news-articles-tools-and-videos-curated-for-testers-and-qa-engineers-archive",
+              "title": "Software Testing Weekly. A free weekly newsletter with the best software testing news, articles, tools and videos, curated for testers and QA engineers. Archive.",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "zudochkin/awesome-newsletters",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Email Newsletters",
+                "Software Testing",
+                "Software Testing Weekly. A free weekly newsletter with the best software testing news, articles, tools and videos, curated for testers and QA engineers. Archive."
+              ],
+              "parentId": "root-entertainment-email-newsletters-software-testing"
+            }
+          ],
+          "stars": 0,
+          "forks": 0,
+          "language": null,
+          "license": null,
+          "topics": [],
+          "updated": null,
+          "pushed": null,
+          "awesome": false,
+          "path": [
+            "Email Newsletters",
+            "Software Testing"
           ],
           "parentId": "root-entertainment-email-newsletters"
         },
@@ -28494,6 +29588,32 @@
                 "Mr. Jay's Language Learning Tips. A free weekly newsletter with one practical language-learning tip for learners, teachers, and parents, written by an English teacher in Korea."
               ],
               "parentId": "root-entertainment-email-newsletters-miscellaneous"
+            },
+            {
+              "id": "root-entertainment-email-newsletters-miscellaneous-scruteon-a-free-newsletter-teaching-readers-how-to-spot-and-avoid-online-scams-in-simple-terms",
+              "title": "Scruteon. A free newsletter teaching readers how to spot and avoid online scams in simple terms.",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "",
+              "external": false,
+              "sourceRepo": "zudochkin/awesome-newsletters",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Email Newsletters",
+                "Miscellaneous",
+                "Scruteon. A free newsletter teaching readers how to spot and avoid online scams in simple terms."
+              ],
+              "parentId": "root-entertainment-email-newsletters-miscellaneous"
             }
           ],
           "stars": 0,
@@ -28511,8 +29631,8 @@
           "parentId": "root-entertainment-email-newsletters"
         }
       ],
-      "stars": 4518,
-      "forks": 413,
+      "stars": 4519,
+      "forks": 416,
       "language": null,
       "license": null,
       "topics": [
@@ -28523,8 +29643,8 @@
         "emails",
         "newsletter"
       ],
-      "updated": "2026-12-13T13:42:43Z",
-      "pushed": "2026-10-01T13:40:00Z",
+      "updated": "2026-12-19T04:14:16Z",
+      "pushed": "2026-12-17T18:42:47Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -28597,7 +29717,7 @@
         "awesome-list",
         "quotes"
       ],
-      "updated": "2026-12-12T18:08:40Z",
+      "updated": "2026-12-18T00:24:19Z",
       "pushed": "2021-01-26T14:56:50Z",
       "awesome": true,
       "readmeStatus": "expanded",

@@ -3489,12 +3489,12 @@
           "parentId": "root-gaming-game-talks"
         }
       ],
-      "stars": 1192,
+      "stars": 1194,
       "forks": 53,
       "language": null,
       "license": "MIT",
       "topics": [],
-      "updated": "2026-12-04T18:48:33Z",
+      "updated": "2026-12-16T18:08:58Z",
       "pushed": "2024-05-09T00:58:26Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -13480,7 +13480,7 @@
               "depth": 2,
               "children": [],
               "stars": 36,
-              "forks": 3,
+              "forks": 4,
               "language": null,
               "license": "CC0-1.0",
               "topics": [],
@@ -26112,8 +26112,8 @@
           "parentId": "root-gaming-open-source-games"
         }
       ],
-      "stars": 3492,
-      "forks": 333,
+      "stars": 3501,
+      "forks": 338,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -26122,7 +26122,7 @@
         "games",
         "opensource"
       ],
-      "updated": "2026-12-13T01:29:04Z",
+      "updated": "2026-12-19T20:58:41Z",
       "pushed": "2026-11-16T14:24:01Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -26142,12 +26142,12 @@
       "sourceRepo": "sindresorhus/awesome",
       "depth": 1,
       "children": [],
-      "stars": 547,
-      "forks": 54,
+      "stars": 548,
+      "forks": 58,
       "language": null,
       "license": "CC0-1.0",
       "topics": [],
-      "updated": "2026-12-03T09:49:38Z",
+      "updated": "2026-12-14T21:21:19Z",
       "pushed": "2020-11-20T11:48:24Z",
       "awesome": true,
       "readmeStatus": "empty",
@@ -26762,7 +26762,7 @@
           "parentId": "root-gaming-l-ve"
         }
       ],
-      "stars": 4583,
+      "stars": 4587,
       "forks": 248,
       "language": "PowerShell",
       "license": "CC0-1.0",
@@ -26773,8 +26773,8 @@
         "love2d",
         "lua"
       ],
-      "updated": "2026-12-13T15:37:06Z",
-      "pushed": "2026-09-26T21:02:34Z",
+      "updated": "2026-12-19T09:35:44Z",
+      "pushed": "2026-12-13T16:15:57Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -28565,6 +28565,32 @@
                 "pico8-map-render"
               ],
               "parentId": "root-gaming-pico-8-tools"
+            },
+            {
+              "id": "root-gaming-pico-8-tools-pixelarthive-pico-8-palette",
+              "title": "PixelArtHive PICO-8 palette",
+              "kind": "link",
+              "repo": "",
+              "url": "https://pixelarthive.com/palettes#pico-8",
+              "description": "Shows the 16-color palette with a conversion preview and downloadable palette files.",
+              "external": true,
+              "sourceRepo": "pico-8/awesome-pico-8",
+              "depth": 3,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "PICO-8",
+                "Tools",
+                "PixelArtHive PICO-8 palette"
+              ],
+              "parentId": "root-gaming-pico-8-tools"
             }
           ],
           "stars": 0,
@@ -29577,6 +29603,58 @@
                 "BeetPx"
               ],
               "parentId": "root-gaming-pico-8-clones"
+            },
+            {
+              "id": "root-gaming-pico-8-clones-fake-08",
+              "title": "fake-08",
+              "kind": "repo",
+              "repo": "jtothebell/fake-08",
+              "url": "https://github.com/jtothebell/fake-08",
+              "description": "PICO-8 player/emulator for console homebrew.",
+              "external": false,
+              "sourceRepo": "pico-8/awesome-pico-8",
+              "depth": 3,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "PICO-8",
+                "Clones",
+                "fake-08"
+              ],
+              "parentId": "root-gaming-pico-8-clones"
+            },
+            {
+              "id": "root-gaming-pico-8-clones-picotron",
+              "title": "Picotron",
+              "kind": "link",
+              "repo": "",
+              "url": "https://www.lexaloffle.com/picotron.php",
+              "description": "A fantasy workstation by Lexaloffle, the creator of PICO-8.",
+              "external": true,
+              "sourceRepo": "pico-8/awesome-pico-8",
+              "depth": 3,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "PICO-8",
+                "Clones",
+                "Picotron"
+              ],
+              "parentId": "root-gaming-pico-8-clones"
             }
           ],
           "stars": 0,
@@ -29616,8 +29694,8 @@
           "parentId": "root-gaming-pico-8"
         }
       ],
-      "stars": 3101,
-      "forks": 103,
+      "stars": 3102,
+      "forks": 106,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -29635,8 +29713,8 @@
         "pico-8",
         "pico8"
       ],
-      "updated": "2026-12-11T21:50:27Z",
-      "pushed": "2026-11-28T18:01:47Z",
+      "updated": "2026-12-18T05:01:47Z",
+      "pushed": "2026-12-18T11:39:06Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -34777,6 +34855,34 @@
                         "Tools",
                         "Music drivers and trackers",
                         "CBT-FX"
+                      ],
+                      "parentId": "root-gaming-game-boy-development-software-development-tools-music-drivers-and-trackers"
+                    },
+                    {
+                      "id": "root-gaming-game-boy-development-software-development-tools-music-drivers-and-trackers-furnace",
+                      "title": "Furnace",
+                      "kind": "repo",
+                      "repo": "tildearrow/furnace",
+                      "url": "https://github.com/tildearrow/furnace",
+                      "description": "Multi-System tracker with Game Boy support (VGM Output, Requires an external driver).",
+                      "external": false,
+                      "sourceRepo": "gbdev/awesome-gbdev",
+                      "depth": 4,
+                      "children": [],
+                      "stars": 0,
+                      "forks": 0,
+                      "language": null,
+                      "license": null,
+                      "topics": [],
+                      "updated": null,
+                      "pushed": null,
+                      "awesome": false,
+                      "path": [
+                        "Game Boy Development",
+                        "Software Development",
+                        "Tools",
+                        "Music drivers and trackers",
+                        "Furnace"
                       ],
                       "parentId": "root-gaming-game-boy-development-software-development-tools-music-drivers-and-trackers"
                     }
@@ -41050,8 +41156,8 @@
           "parentId": "root-gaming-game-boy-development"
         }
       ],
-      "stars": 4563,
-      "forks": 200,
+      "stars": 4567,
+      "forks": 201,
       "language": "JavaScript",
       "license": "GPL-3.0",
       "topics": [
@@ -41075,8 +41181,8 @@
         "retrogaming",
         "tools"
       ],
-      "updated": "2026-12-13T13:30:15Z",
-      "pushed": "2026-12-10T19:33:42Z",
+      "updated": "2026-12-18T04:52:20Z",
+      "pushed": "2026-12-17T22:47:09Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -43899,7 +44005,7 @@
         }
       ],
       "stars": 98,
-      "forks": 20,
+      "forks": 21,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -45805,11 +45911,11 @@
               "depth": 2,
               "children": [],
               "stars": 4605,
-              "forks": 348,
+              "forks": 350,
               "language": null,
               "license": null,
               "topics": [],
-              "updated": "2026-12-13T08:05:40Z",
+              "updated": "2026-12-19T19:57:06Z",
               "pushed": "2024-08-11T17:32:00Z",
               "awesome": true,
               "path": [
@@ -45830,7 +45936,7 @@
               "sourceRepo": "stetso/awesome-gideros",
               "depth": 2,
               "children": [],
-              "stars": 4583,
+              "stars": 4587,
               "forks": 248,
               "language": "PowerShell",
               "license": "CC0-1.0",
@@ -45841,8 +45947,8 @@
                 "love2d",
                 "lua"
               ],
-              "updated": "2026-12-13T15:37:06Z",
-              "pushed": "2026-09-26T21:02:34Z",
+              "updated": "2026-12-19T09:35:44Z",
+              "pushed": "2026-12-13T16:15:57Z",
               "awesome": true,
               "path": [
                 "Gideros",
@@ -50244,8 +50350,8 @@
           "parentId": "root-gaming-minecraft"
         }
       ],
-      "stars": 675,
-      "forks": 80,
+      "stars": 679,
+      "forks": 85,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -50253,7 +50359,7 @@
         "awesome-list",
         "minecraft"
       ],
-      "updated": "2026-12-10T02:28:05Z",
+      "updated": "2026-12-18T12:36:43Z",
       "pushed": "2025-08-23T13:16:01Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -54024,11 +54130,11 @@
                   "depth": 3,
                   "children": [],
                   "stars": 4605,
-                  "forks": 348,
+                  "forks": 350,
                   "language": null,
                   "license": null,
                   "topics": [],
-                  "updated": "2026-12-13T08:05:40Z",
+                  "updated": "2026-12-19T19:57:06Z",
                   "pushed": "2024-08-11T17:32:00Z",
                   "awesome": true,
                   "path": [
@@ -54331,7 +54437,7 @@
           "parentId": "root-gaming-computercraft"
         }
       ],
-      "stars": 327,
+      "stars": 328,
       "forks": 18,
       "language": "Just",
       "license": "CC-BY-SA-4.0",
@@ -54342,7 +54448,7 @@
         "computercraft-tweaked",
         "minecraft"
       ],
-      "updated": "2026-12-10T01:09:19Z",
+      "updated": "2026-12-16T17:11:40Z",
       "pushed": "2026-12-02T06:06:56Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -54362,8 +54468,8 @@
       "sourceRepo": "sindresorhus/awesome",
       "depth": 1,
       "children": [],
-      "stars": 1152,
-      "forks": 118,
+      "stars": 1156,
+      "forks": 122,
       "language": null,
       "license": "CC-BY-4.0",
       "topics": [
@@ -54377,8 +54483,8 @@
         "game",
         "games"
       ],
-      "updated": "2026-12-12T02:51:29Z",
-      "pushed": "2026-11-28T23:30:54Z",
+      "updated": "2026-12-18T08:26:59Z",
+      "pushed": "2026-12-17T15:35:36Z",
       "awesome": false,
       "path": [
         "Game Datasets"
@@ -57857,12 +57963,12 @@
               "sourceRepo": "rafaskb/awesome-libgdx",
               "depth": 2,
               "children": [],
-              "stars": 1192,
+              "stars": 1194,
               "forks": 53,
               "language": null,
               "license": "MIT",
               "topics": [],
-              "updated": "2026-12-04T18:48:33Z",
+              "updated": "2026-12-16T18:08:58Z",
               "pushed": "2024-05-09T00:58:26Z",
               "awesome": true,
               "path": [
@@ -57883,15 +57989,15 @@
               "sourceRepo": "rafaskb/awesome-libgdx",
               "depth": 2,
               "children": [],
-              "stars": 49766,
-              "forks": 7778,
+              "stars": 49820,
+              "forks": 7779,
               "language": null,
               "license": "CC-BY-SA-4.0",
               "topics": [
                 "awesome",
                 "awesome-list"
               ],
-              "updated": "2026-12-13T15:37:04Z",
+              "updated": "2026-12-20T05:34:10Z",
               "pushed": "2026-09-23T10:50:49Z",
               "awesome": true,
               "path": [
@@ -57990,8 +58096,8 @@
               "sourceRepo": "rafaskb/awesome-libgdx",
               "depth": 2,
               "children": [],
-              "stars": 3261,
-              "forks": 253,
+              "stars": 3288,
+              "forks": 265,
               "language": null,
               "license": "CC-BY-SA-4.0",
               "topics": [
@@ -58001,7 +58107,7 @@
                 "game-development",
                 "game-programming"
               ],
-              "updated": "2026-12-12T23:26:28Z",
+              "updated": "2026-12-19T16:42:56Z",
               "pushed": "2026-08-25T18:12:52Z",
               "awesome": true,
               "path": [
@@ -58027,7 +58133,7 @@
           "parentId": "root-gaming-libgdx"
         }
       ],
-      "stars": 1279,
+      "stars": 1280,
       "forks": 85,
       "language": null,
       "license": "CC0-1.0",
@@ -58036,7 +58142,7 @@
         "awesome-list",
         "libgdx"
       ],
-      "updated": "2026-12-11T22:10:48Z",
+      "updated": "2026-12-15T17:31:31Z",
       "pushed": "2024-12-03T21:43:58Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -64183,8 +64289,8 @@
           "parentId": "root-gaming-playcanvas"
         }
       ],
-      "stars": 510,
-      "forks": 63,
+      "stars": 512,
+      "forks": 64,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -64197,7 +64303,7 @@
         "webgpu",
         "webxr"
       ],
-      "updated": "2026-12-12T19:53:12Z",
+      "updated": "2026-12-17T19:59:36Z",
       "pushed": "2026-12-05T22:22:51Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -65400,7 +65506,7 @@
               "kind": "repo",
               "repo": "artemnikonov/hpengine",
               "url": "https://github.com/artemnikonov/hpengine",
-              "description": "Engine reimplementation of Harry Potter and the Philosopher's Stone and Chamber of Secrets (PC, KnowWonder) that runs the games' own UnrealScript; native on Macs, Windows, Linux and Steam Deck. Requires the original game files.",
+              "description": "Engine reimplementation of Harry Potter and the Philosopher's Stone, Chamber of Secrets and Prisoner of Azkaban (PC, KnowWonder) that runs the games' own UnrealScript; native on Macs, Windows, Linux and Steam Deck. Requires the original game files.",
               "external": false,
               "sourceRepo": "radek-sprta/awesome-game-remakes",
               "depth": 2,
@@ -68143,6 +68249,32 @@
                 "Game Remakes",
                 "FPS",
                 "openQ4-game"
+              ],
+              "parentId": "root-gaming-game-remakes-fps"
+            },
+            {
+              "id": "root-gaming-game-remakes-fps-opensoldat",
+              "title": "OpenSoldat",
+              "kind": "repo",
+              "repo": "opensoldat/opensoldat",
+              "url": "https://github.com/opensoldat/opensoldat",
+              "description": "Open-source version of Soldat, a fast-paced 2D multiplayer shooter.",
+              "external": false,
+              "sourceRepo": "radek-sprta/awesome-game-remakes",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Game Remakes",
+                "FPS",
+                "OpenSoldat"
               ],
               "parentId": "root-gaming-game-remakes-fps"
             },
@@ -71879,6 +72011,32 @@
               "parentId": "root-gaming-game-remakes-racing"
             },
             {
+              "id": "root-gaming-game-remakes-racing-r-racing-evolution-recomp",
+              "title": "R: Racing Evolution Recomp",
+              "kind": "repo",
+              "repo": "pipeknight/r-racing-evolution",
+              "url": "https://github.com/pipeknight/r-racing-evolution",
+              "description": "Circuit racing with a wider camera. PS2 recompilation for Windows, Linux and Apple Silicon macOS. Requires the original disc image.",
+              "external": false,
+              "sourceRepo": "radek-sprta/awesome-game-remakes",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Game Remakes",
+                "Racing",
+                "R: Racing Evolution Recomp"
+              ],
+              "parentId": "root-gaming-game-remakes-racing"
+            },
+            {
               "id": "root-gaming-game-remakes-racing-re-stunts",
               "title": "re-stunts",
               "kind": "repo",
@@ -72061,6 +72219,32 @@
               "parentId": "root-gaming-game-remakes-racing"
             },
             {
+              "id": "root-gaming-game-remakes-racing-sega-rally-2006-recomp",
+              "title": "Sega Rally 2006 Recomp",
+              "kind": "repo",
+              "repo": "pipeknight/sega-rally-2006",
+              "url": "https://github.com/pipeknight/sega-rally-2006",
+              "description": "Arcade rally racing with controller remapping. PS2 recompilation for Windows, Linux and Apple Silicon macOS. Requires the original disc image.",
+              "external": false,
+              "sourceRepo": "radek-sprta/awesome-game-remakes",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Game Remakes",
+                "Racing",
+                "Sega Rally 2006 Recomp"
+              ],
+              "parentId": "root-gaming-game-remakes-racing"
+            },
+            {
               "id": "root-gaming-game-remakes-racing-speedbreaker",
               "title": "SpeedBreaker",
               "kind": "repo",
@@ -72092,7 +72276,7 @@
               "kind": "repo",
               "repo": "bytesnrust/spirited-drive",
               "url": "https://github.com/bytesnrust/spirited-drive",
-              "description": "Reimplementation of The Need for Speed SE (1996) for Windows and macOS; requires the original CD's files.",
+              "description": "Reimplementation of The Need for Speed SE (1996) for Windows, macOS and Linux; requires the original CD's files.",
               "external": false,
               "sourceRepo": "radek-sprta/awesome-game-remakes",
               "depth": 2,
@@ -72349,6 +72533,162 @@
               "parentId": "root-gaming-game-remakes-racing"
             },
             {
+              "id": "root-gaming-game-remakes-racing-toca-race-driver-2-recomp",
+              "title": "TOCA Race Driver 2 Recomp",
+              "kind": "repo",
+              "repo": "pipeknight/toca-race-driver-2",
+              "url": "https://github.com/pipeknight/toca-race-driver-2",
+              "description": "Touring car racing with analog trigger controls. PS2 recompilation for Windows, Linux and Apple Silicon macOS. Requires the original disc image.",
+              "external": false,
+              "sourceRepo": "radek-sprta/awesome-game-remakes",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Game Remakes",
+                "Racing",
+                "TOCA Race Driver 2 Recomp"
+              ],
+              "parentId": "root-gaming-game-remakes-racing"
+            },
+            {
+              "id": "root-gaming-game-remakes-racing-toca-race-driver-3-recomp",
+              "title": "TOCA Race Driver 3 Recomp",
+              "kind": "repo",
+              "repo": "pipeknight/toca-race-driver-3",
+              "url": "https://github.com/pipeknight/toca-race-driver-3",
+              "description": "Multi-discipline racing with wheel and pedal support. PS2 recompilation for Windows, Linux and Apple Silicon macOS. Requires the original disc image.",
+              "external": false,
+              "sourceRepo": "radek-sprta/awesome-game-remakes",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Game Remakes",
+                "Racing",
+                "TOCA Race Driver 3 Recomp"
+              ],
+              "parentId": "root-gaming-game-remakes-racing"
+            },
+            {
+              "id": "root-gaming-game-remakes-racing-tokyo-xtreme-racer-3-recomp",
+              "title": "Tokyo Xtreme Racer 3 Recomp",
+              "kind": "repo",
+              "repo": "pipeknight/tokyo-xtreme-racer-3",
+              "url": "https://github.com/pipeknight/tokyo-xtreme-racer-3",
+              "description": "Highway racing with scripted battle and save tests. PS2 recompilation for Windows, Linux and Apple Silicon macOS. Requires the original disc image.",
+              "external": false,
+              "sourceRepo": "radek-sprta/awesome-game-remakes",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Game Remakes",
+                "Racing",
+                "Tokyo Xtreme Racer 3 Recomp"
+              ],
+              "parentId": "root-gaming-game-remakes-racing"
+            },
+            {
+              "id": "root-gaming-game-remakes-racing-tokyo-xtreme-racer-drift-2-recomp",
+              "title": "Tokyo Xtreme Racer Drift 2 Recomp",
+              "kind": "repo",
+              "repo": "pipeknight/tokyo-xtreme-racer-drift-2",
+              "url": "https://github.com/pipeknight/tokyo-xtreme-racer-drift-2",
+              "description": "Mountain racing with adjustable rendering resolution. PS2 recompilation for Windows, Linux and Apple Silicon macOS. Requires the original disc image.",
+              "external": false,
+              "sourceRepo": "radek-sprta/awesome-game-remakes",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Game Remakes",
+                "Racing",
+                "Tokyo Xtreme Racer Drift 2 Recomp"
+              ],
+              "parentId": "root-gaming-game-remakes-racing"
+            },
+            {
+              "id": "root-gaming-game-remakes-racing-tokyo-xtreme-racer-drift-recomp",
+              "title": "Tokyo Xtreme Racer Drift Recomp",
+              "kind": "repo",
+              "repo": "pipeknight/tokyo-xtreme-racer-drift",
+              "url": "https://github.com/pipeknight/tokyo-xtreme-racer-drift",
+              "description": "Mountain drift racing with analog trigger controls. PS2 recompilation for Windows, Linux and Apple Silicon macOS. Requires the original disc image.",
+              "external": false,
+              "sourceRepo": "radek-sprta/awesome-game-remakes",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Game Remakes",
+                "Racing",
+                "Tokyo Xtreme Racer Drift Recomp"
+              ],
+              "parentId": "root-gaming-game-remakes-racing"
+            },
+            {
+              "id": "root-gaming-game-remakes-racing-tokyo-xtreme-racer-zero-recomp",
+              "title": "Tokyo Xtreme Racer Zero Recomp",
+              "kind": "repo",
+              "repo": "pipeknight/tokyo-xtreme-racer-zero",
+              "url": "https://github.com/pipeknight/tokyo-xtreme-racer-zero",
+              "description": "Night highway racing with a low-spec display preset. PS2 recompilation for Windows, Linux and Apple Silicon macOS. Requires the original disc image.",
+              "external": false,
+              "sourceRepo": "radek-sprta/awesome-game-remakes",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Game Remakes",
+                "Racing",
+                "Tokyo Xtreme Racer Zero Recomp"
+              ],
+              "parentId": "root-gaming-game-remakes-racing"
+            },
+            {
               "id": "root-gaming-game-remakes-racing-tube64",
               "title": "tube64",
               "kind": "repo",
@@ -72501,6 +72841,32 @@
                 "Game Remakes",
                 "Racing",
                 "wipEout Rewrite"
+              ],
+              "parentId": "root-gaming-game-remakes-racing"
+            },
+            {
+              "id": "root-gaming-game-remakes-racing-wrc-rally-evolved-recomp",
+              "title": "WRC: Rally Evolved Recomp",
+              "kind": "repo",
+              "repo": "pipeknight/wrc-rally-evolved",
+              "url": "https://github.com/pipeknight/wrc-rally-evolved",
+              "description": "Stage rally driving with wheel and pedal calibration. PS2 recompilation for Windows, Linux and Apple Silicon macOS. Requires the original disc image.",
+              "external": false,
+              "sourceRepo": "radek-sprta/awesome-game-remakes",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Game Remakes",
+                "Racing",
+                "WRC: Rally Evolved Recomp"
               ],
               "parentId": "root-gaming-game-remakes-racing"
             }
@@ -76908,8 +77274,8 @@
           "parentId": "root-gaming-game-remakes"
         }
       ],
-      "stars": 1651,
-      "forks": 98,
+      "stars": 1658,
+      "forks": 99,
       "language": null,
       "license": "CC-BY-SA-4.0",
       "topics": [
@@ -76920,8 +77286,8 @@
         "games",
         "remake"
       ],
-      "updated": "2026-12-12T12:24:47Z",
-      "pushed": "2026-12-10T05:35:49Z",
+      "updated": "2026-12-18T20:32:43Z",
+      "pushed": "2026-12-19T21:49:26Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -81067,8 +81433,8 @@
           "parentId": "root-gaming-flame"
         }
       ],
-      "stars": 1400,
-      "forks": 130,
+      "stars": 1402,
+      "forks": 129,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -81081,7 +81447,7 @@
         "lists",
         "resources"
       ],
-      "updated": "2026-12-13T06:32:36Z",
+      "updated": "2026-12-19T00:24:15Z",
       "pushed": "2026-12-07T10:47:36Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -83105,7 +83471,7 @@
           "parentId": "root-gaming-discord-communities"
         }
       ],
-      "stars": 3654,
+      "stars": 3656,
       "forks": 216,
       "language": "Python",
       "license": "CC-BY-4.0",
@@ -83119,7 +83485,7 @@
         "game-development",
         "web"
       ],
-      "updated": "2026-12-11T21:48:48Z",
+      "updated": "2026-12-18T04:56:49Z",
       "pushed": "2026-04-25T19:09:39Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -84830,8 +85196,8 @@
           "parentId": "root-gaming-games-of-coding"
         }
       ],
-      "stars": 2180,
-      "forks": 109,
+      "stars": 2183,
+      "forks": 112,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -84842,7 +85208,7 @@
         "programming-language",
         "robocode"
       ],
-      "updated": "2026-12-11T21:57:46Z",
+      "updated": "2026-12-18T03:42:23Z",
       "pushed": "2026-11-11T21:46:24Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -122878,8 +123244,8 @@
           "parentId": "root-gaming-game-engine-development"
         }
       ],
-      "stars": 1472,
-      "forks": 119,
+      "stars": 1479,
+      "forks": 125,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -122901,7 +123267,7 @@
         "shaders",
         "tools"
       ],
-      "updated": "2026-12-12T23:26:31Z",
+      "updated": "2026-12-20T05:50:31Z",
       "pushed": "2026-12-02T18:13:48Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -133336,7 +133702,7 @@
           "parentId": "root-gaming-gamemaker"
         }
       ],
-      "stars": 518,
+      "stars": 520,
       "forks": 35,
       "language": null,
       "license": "CC0-1.0",
@@ -133350,7 +133716,7 @@
         "gamemaker-studio-2",
         "games"
       ],
-      "updated": "2026-12-11T20:26:08Z",
+      "updated": "2026-12-16T18:08:44Z",
       "pushed": "2026-10-13T18:29:10Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -136167,7 +136533,7 @@
         }
       ],
       "stars": 244,
-      "forks": 12,
+      "forks": 13,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -136178,7 +136544,7 @@
         "production",
         "project-management"
       ],
-      "updated": "2026-12-12T02:52:03Z",
+      "updated": "2026-12-16T17:50:38Z",
       "pushed": "2026-12-01T22:01:42Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -144405,58 +144771,6 @@
           "url": "https://github.com/awesome-roblox/awesome-roblox#software",
           "children": [
             {
-              "id": "root-gaming-roblox-software-btroblox",
-              "title": "BTRoblox",
-              "kind": "repo",
-              "repo": "antiboomz/btroblox",
-              "url": "https://github.com/antiboomz/btroblox",
-              "description": "Browser extension that enhances the Roblox website's look and functionality.",
-              "external": false,
-              "sourceRepo": "awesome-roblox/awesome-roblox",
-              "depth": 2,
-              "children": [],
-              "stars": 0,
-              "forks": 0,
-              "language": null,
-              "license": null,
-              "topics": [],
-              "updated": null,
-              "pushed": null,
-              "awesome": false,
-              "path": [
-                "Roblox",
-                "Software",
-                "BTRoblox"
-              ],
-              "parentId": "root-gaming-roblox-software"
-            },
-            {
-              "id": "root-gaming-roblox-software-corestrap",
-              "title": "Corestrap",
-              "kind": "repo",
-              "repo": "selvoxel/corestrap",
-              "url": "https://github.com/selvoxel/corestrap",
-              "description": "An alternative bootstrapper for Roblox with a bunch of extra features.",
-              "external": false,
-              "sourceRepo": "awesome-roblox/awesome-roblox",
-              "depth": 2,
-              "children": [],
-              "stars": 0,
-              "forks": 0,
-              "language": null,
-              "license": null,
-              "topics": [],
-              "updated": null,
-              "pushed": null,
-              "awesome": false,
-              "path": [
-                "Roblox",
-                "Software",
-                "Corestrap"
-              ],
-              "parentId": "root-gaming-roblox-software"
-            },
-            {
               "id": "root-gaming-roblox-software-roblox-studio-mod-manager",
               "title": "Roblox Studio Mod Manager",
               "kind": "repo",
@@ -146791,8 +147105,8 @@
           "parentId": "root-gaming-roblox"
         }
       ],
-      "stars": 107,
-      "forks": 14,
+      "stars": 111,
+      "forks": 15,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -146803,8 +147117,8 @@
         "luau",
         "roblox"
       ],
-      "updated": "2026-12-12T17:00:54Z",
-      "pushed": "2026-12-04T02:32:12Z",
+      "updated": "2026-12-20T05:53:41Z",
+      "pushed": "2026-12-17T03:10:49Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [

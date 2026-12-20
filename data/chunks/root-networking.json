@@ -62,12 +62,12 @@
           "parentId": "root-networking-pcaptools"
         }
       ],
-      "stars": 3454,
+      "stars": 3457,
       "forks": 480,
       "language": null,
       "license": "CC0-1.0",
       "topics": [],
-      "updated": "2026-12-12T22:33:59Z",
+      "updated": "2026-12-19T03:45:25Z",
       "pushed": "2025-09-03T07:24:40Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -104,6 +104,33 @@
               "url": "https://github.com/rtckit/awesome-rtc#general-purpose",
               "children": [
                 {
+                  "id": "root-networking-real-time-communications-server-software-general-purpose-mikopbx",
+                  "title": "MikoPBX",
+                  "kind": "repo",
+                  "repo": "mikopbx/core",
+                  "url": "https://github.com/mikopbx/core",
+                  "description": "Asterisk-based PBX distribution with web administration and ISO and container images.",
+                  "external": false,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Server Software",
+                    "General Purpose",
+                    "MikoPBX"
+                  ],
+                  "parentId": "root-networking-real-time-communications-server-software-general-purpose"
+                },
+                {
                   "id": "root-networking-real-time-communications-server-software-general-purpose-freeswitch",
                   "title": "FreeSWITCH",
                   "kind": "repo",
@@ -131,6 +158,33 @@
                   "parentId": "root-networking-real-time-communications-server-software-general-purpose"
                 },
                 {
+                  "id": "root-networking-real-time-communications-server-software-general-purpose-nethvoice",
+                  "title": "NethVoice",
+                  "kind": "repo",
+                  "repo": "nethesis/ns8-nethvoice",
+                  "url": "https://github.com/nethesis/ns8-nethvoice",
+                  "description": "Asterisk-based PBX for NethServer 8 with web administration and call routing.",
+                  "external": false,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Server Software",
+                    "General Purpose",
+                    "NethVoice"
+                  ],
+                  "parentId": "root-networking-real-time-communications-server-software-general-purpose"
+                },
+                {
                   "id": "root-networking-real-time-communications-server-software-general-purpose-asterisk",
                   "title": "Asterisk",
                   "kind": "link",
@@ -154,6 +208,33 @@
                     "Server Software",
                     "General Purpose",
                     "Asterisk"
+                  ],
+                  "parentId": "root-networking-real-time-communications-server-software-general-purpose"
+                },
+                {
+                  "id": "root-networking-real-time-communications-server-software-general-purpose-rustpbx",
+                  "title": "RustPBX",
+                  "kind": "repo",
+                  "repo": "restsend/rustpbx",
+                  "url": "https://github.com/restsend/rustpbx",
+                  "description": "SIP and WebRTC PBX with call routing, queues, IVR and recording.",
+                  "external": false,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Server Software",
+                    "General Purpose",
+                    "RustPBX"
                   ],
                   "parentId": "root-networking-real-time-communications-server-software-general-purpose"
                 }
@@ -236,6 +317,33 @@
                   "parentId": "root-networking-real-time-communications-server-software-sip-servers"
                 },
                 {
+                  "id": "root-networking-real-time-communications-server-software-sip-servers-repro",
+                  "title": "repro",
+                  "kind": "repo",
+                  "repo": "resiprocate/resiprocate",
+                  "url": "https://github.com/resiprocate/resiprocate",
+                  "description": "SIP proxy and registrar from the reSIProcate project.",
+                  "external": false,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Server Software",
+                    "SIP Servers",
+                    "repro"
+                  ],
+                  "parentId": "root-networking-real-time-communications-server-software-sip-servers"
+                },
+                {
                   "id": "root-networking-real-time-communications-server-software-sip-servers-routr",
                   "title": "Routr",
                   "kind": "link",
@@ -290,6 +398,33 @@
                   "parentId": "root-networking-real-time-communications-server-software-sip-servers"
                 },
                 {
+                  "id": "root-networking-real-time-communications-server-software-sip-servers-opensips-sbc-community-edition",
+                  "title": "OpenSIPS SBC Community Edition",
+                  "kind": "repo",
+                  "repo": "opensips/opensips-sbc-ce",
+                  "url": "https://github.com/opensips/opensips-sbc-ce",
+                  "description": "Containerized OpenSIPS session border controller with web configuration and an RTP relay.",
+                  "external": false,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Server Software",
+                    "SIP Servers",
+                    "OpenSIPS SBC Community Edition"
+                  ],
+                  "parentId": "root-networking-real-time-communications-server-software-sip-servers"
+                },
+                {
                   "id": "root-networking-real-time-communications-server-software-sip-servers-flexisip",
                   "title": "Flexisip",
                   "kind": "repo",
@@ -340,6 +475,33 @@
                     "Server Software",
                     "SIP Servers",
                     "FreeSBC"
+                  ],
+                  "parentId": "root-networking-real-time-communications-server-software-sip-servers"
+                },
+                {
+                  "id": "root-networking-real-time-communications-server-software-sip-servers-diagox",
+                  "title": "Diagox",
+                  "kind": "repo",
+                  "repo": "emiago/diagox",
+                  "url": "https://github.com/emiago/diagox",
+                  "description": "SIP back-to-back user agent and media ingress for connecting PBXs, trunks and WebRTC clients.",
+                  "external": false,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Server Software",
+                    "SIP Servers",
+                    "Diagox"
                   ],
                   "parentId": "root-networking-real-time-communications-server-software-sip-servers"
                 },
@@ -530,6 +692,33 @@
                   "parentId": "root-networking-real-time-communications-server-software-media-servers"
                 },
                 {
+                  "id": "root-networking-real-time-communications-server-software-media-servers-ovenmediaengine",
+                  "title": "OvenMediaEngine",
+                  "kind": "repo",
+                  "repo": "ovenmedialabs/ovenmediaengine",
+                  "url": "https://github.com/ovenmedialabs/ovenmediaengine",
+                  "description": "Live media server with WebRTC ingest and playback, transcoding and low-latency HLS output.",
+                  "external": false,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Server Software",
+                    "Media Servers",
+                    "OvenMediaEngine"
+                  ],
+                  "parentId": "root-networking-real-time-communications-server-software-media-servers"
+                },
+                {
                   "id": "root-networking-real-time-communications-server-software-media-servers-sems",
                   "title": "SEMS",
                   "kind": "repo",
@@ -662,6 +851,60 @@
               "url": "https://github.com/rtckit/awesome-rtc#stun-turn",
               "children": [
                 {
+                  "id": "root-networking-real-time-communications-server-software-stun-turn-batonlabs-turn",
+                  "title": "batonlabs/turn",
+                  "kind": "repo",
+                  "repo": "batonlabs/turn",
+                  "url": "https://github.com/batonlabs/turn",
+                  "description": "STUN/TURN server written from scratch in Rust, with Prometheus metrics.",
+                  "external": false,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Server Software",
+                    "STUN/TURN",
+                    "batonlabs/turn"
+                  ],
+                  "parentId": "root-networking-real-time-communications-server-software-stun-turn"
+                },
+                {
+                  "id": "root-networking-real-time-communications-server-software-stun-turn-pion-turn",
+                  "title": "Pion TURN",
+                  "kind": "repo",
+                  "repo": "pion/turn",
+                  "url": "https://github.com/pion/turn",
+                  "description": "Go TURN client and server with examples for running a relay or embedding it in an application.",
+                  "external": false,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Server Software",
+                    "STUN/TURN",
+                    "Pion TURN"
+                  ],
+                  "parentId": "root-networking-real-time-communications-server-software-stun-turn"
+                },
+                {
                   "id": "root-networking-real-time-communications-server-software-stun-turn-coturn",
                   "title": "coturn",
                   "kind": "repo",
@@ -685,6 +928,33 @@
                     "Server Software",
                     "STUN/TURN",
                     "coturn"
+                  ],
+                  "parentId": "root-networking-real-time-communications-server-software-stun-turn"
+                },
+                {
+                  "id": "root-networking-real-time-communications-server-software-stun-turn-restund",
+                  "title": "restund",
+                  "kind": "repo",
+                  "repo": "baresip/restund",
+                  "url": "https://github.com/baresip/restund",
+                  "description": "Modular STUN and TURN server with configurable transport, authentication and logging modules.",
+                  "external": false,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Server Software",
+                    "STUN/TURN",
+                    "restund"
                   ],
                   "parentId": "root-networking-real-time-communications-server-software-stun-turn"
                 },
@@ -716,6 +986,33 @@
                   "parentId": "root-networking-real-time-communications-server-software-stun-turn"
                 },
                 {
+                  "id": "root-networking-real-time-communications-server-software-stun-turn-turn-rs",
+                  "title": "turn-rs",
+                  "kind": "repo",
+                  "repo": "mycrl/turn-rs",
+                  "url": "https://github.com/mycrl/turn-rs",
+                  "description": "Rust STUN and TURN server with container images and a load-testing tool.",
+                  "external": false,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Server Software",
+                    "STUN/TURN",
+                    "turn-rs"
+                  ],
+                  "parentId": "root-networking-real-time-communications-server-software-stun-turn"
+                },
+                {
                   "id": "root-networking-real-time-communications-server-software-stun-turn-stunner",
                   "title": "STUNner",
                   "kind": "repo",
@@ -743,6 +1040,33 @@
                   "parentId": "root-networking-real-time-communications-server-software-stun-turn"
                 },
                 {
+                  "id": "root-networking-real-time-communications-server-software-stun-turn-violet",
+                  "title": "Violet",
+                  "kind": "repo",
+                  "repo": "paullouisageneau/violet",
+                  "url": "https://github.com/paullouisageneau/violet",
+                  "description": "Lightweight C STUN and TURN server packaged for Docker and Arch Linux.",
+                  "external": false,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Server Software",
+                    "STUN/TURN",
+                    "Violet"
+                  ],
+                  "parentId": "root-networking-real-time-communications-server-software-stun-turn"
+                },
+                {
                   "id": "root-networking-real-time-communications-server-software-stun-turn-stuntman",
                   "title": "STUNTMAN",
                   "kind": "repo",
@@ -766,6 +1090,33 @@
                     "Server Software",
                     "STUN/TURN",
                     "STUNTMAN"
+                  ],
+                  "parentId": "root-networking-real-time-communications-server-software-stun-turn"
+                },
+                {
+                  "id": "root-networking-real-time-communications-server-software-stun-turn-yourturn",
+                  "title": "YourTURN",
+                  "kind": "repo",
+                  "repo": "iprodev/yourturn",
+                  "url": "https://github.com/iprodev/yourturn",
+                  "description": "Rust STUN and TURN relay with desktop builds and a headless Linux service.",
+                  "external": false,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Server Software",
+                    "STUN/TURN",
+                    "YourTURN"
                   ],
                   "parentId": "root-networking-real-time-communications-server-software-stun-turn"
                 }
@@ -831,6 +1182,84 @@
                 "Real-Time Communications",
                 "Clients",
                 "Web SIP Phone"
+              ],
+              "parentId": "root-networking-real-time-communications-clients"
+            },
+            {
+              "id": "root-networking-real-time-communications-clients-microsip",
+              "title": "MicroSIP",
+              "kind": "link",
+              "repo": "",
+              "url": "https://www.microsip.org/downloads",
+              "description": "Windows SIP softphone with audio and video calling and a portable build.",
+              "external": true,
+              "sourceRepo": "rtckit/awesome-rtc",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Real-Time Communications",
+                "Clients",
+                "MicroSIP"
+              ],
+              "parentId": "root-networking-real-time-communications-clients"
+            },
+            {
+              "id": "root-networking-real-time-communications-clients-webrtc-sip-softphone",
+              "title": "webrtc-sip-softphone",
+              "kind": "repo",
+              "repo": "ahmedelbashier/webrtc-sip-softphone",
+              "url": "https://github.com/ahmedelbashier/webrtc-sip-softphone",
+              "description": "Browser SIP softphone (JsSIP over WebSocket, WebRTC audio, DTMF and live stats) with a docker-compose Kamailio and FreeSWITCH lab for echo, IVR and phone-to-phone tests.",
+              "external": false,
+              "sourceRepo": "rtckit/awesome-rtc",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Real-Time Communications",
+                "Clients",
+                "webrtc-sip-softphone"
+              ],
+              "parentId": "root-networking-real-time-communications-clients"
+            },
+            {
+              "id": "root-networking-real-time-communications-clients-jami",
+              "title": "Jami",
+              "kind": "link",
+              "repo": "",
+              "url": "https://docs.jami.net/en_US/user/sip-account.html",
+              "description": "Cross-platform calling and messaging client with configurable SIP accounts.",
+              "external": true,
+              "sourceRepo": "rtckit/awesome-rtc",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Real-Time Communications",
+                "Clients",
+                "Jami"
               ],
               "parentId": "root-networking-real-time-communications-clients"
             },
@@ -946,6 +1375,33 @@
                   "parentId": "root-networking-real-time-communications-operations-monitoring"
                 },
                 {
+                  "id": "root-networking-real-time-communications-operations-monitoring-heplify",
+                  "title": "heplify",
+                  "kind": "repo",
+                  "repo": "sipcapture/heplify",
+                  "url": "https://github.com/sipcapture/heplify",
+                  "description": "Packet capture agent that forwards SIP and RTCP observations to a HEP collector.",
+                  "external": false,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Operations",
+                    "Monitoring",
+                    "heplify"
+                  ],
+                  "parentId": "root-networking-real-time-communications-operations-monitoring"
+                },
+                {
                   "id": "root-networking-real-time-communications-operations-monitoring-sipgrep",
                   "title": "sipgrep",
                   "kind": "repo",
@@ -1000,6 +1456,33 @@
                   "parentId": "root-networking-real-time-communications-operations-monitoring"
                 },
                 {
+                  "id": "root-networking-real-time-communications-operations-monitoring-kamailio-exporter",
+                  "title": "Kamailio Exporter",
+                  "kind": "repo",
+                  "repo": "florentchauveau/kamailio_exporter",
+                  "url": "https://github.com/florentchauveau/kamailio_exporter",
+                  "description": "Prometheus exporter for Kamailio process and SIP metrics.",
+                  "external": false,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Operations",
+                    "Monitoring",
+                    "Kamailio Exporter"
+                  ],
+                  "parentId": "root-networking-real-time-communications-operations-monitoring"
+                },
+                {
                   "id": "root-networking-real-time-communications-operations-monitoring-trickle-ice",
                   "title": "Trickle ICE",
                   "kind": "link",
@@ -1050,6 +1533,33 @@
                     "Operations",
                     "Monitoring",
                     "rtcStats"
+                  ],
+                  "parentId": "root-networking-real-time-communications-operations-monitoring"
+                },
+                {
+                  "id": "root-networking-real-time-communications-operations-monitoring-firefox-about-webrtc",
+                  "title": "Firefox about:webrtc",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://source.firefox.dev/docs/contributing/debugging/debugging_webrtc_calls.html",
+                  "description": "Firefox inspection page for peer connections, ICE state and WebRTC call statistics.",
+                  "external": true,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Operations",
+                    "Monitoring",
+                    "Firefox about:webrtc"
                   ],
                   "parentId": "root-networking-real-time-communications-operations-monitoring"
                 },
@@ -1132,6 +1642,33 @@
                   "parentId": "root-networking-real-time-communications-operations-testing"
                 },
                 {
+                  "id": "root-networking-real-time-communications-operations-testing-webrtcperf",
+                  "title": "webrtcperf",
+                  "kind": "repo",
+                  "repo": "vpalmisano/webrtcperf",
+                  "url": "https://github.com/vpalmisano/webrtcperf",
+                  "description": "Chromium-based WebRTC load and media quality testing for real applications.",
+                  "external": false,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Operations",
+                    "Testing",
+                    "webrtcperf"
+                  ],
+                  "parentId": "root-networking-real-time-communications-operations-testing"
+                },
+                {
                   "id": "root-networking-real-time-communications-operations-testing-sipvicious",
                   "title": "SIPVicious",
                   "kind": "repo",
@@ -1155,6 +1692,33 @@
                     "Operations",
                     "Testing",
                     "SIPVicious"
+                  ],
+                  "parentId": "root-networking-real-time-communications-operations-testing"
+                },
+                {
+                  "id": "root-networking-real-time-communications-operations-testing-asterisk-test-suite",
+                  "title": "Asterisk Test Suite",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://docs.asterisk.org/Test-Suite-Documentation/Running-the-Asterisk-Test-Suite/",
+                  "description": "Integration suite for testing Asterisk calls, SIP behavior and media workflows.",
+                  "external": true,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Operations",
+                    "Testing",
+                    "Asterisk Test Suite"
                   ],
                   "parentId": "root-networking-real-time-communications-operations-testing"
                 },
@@ -1186,6 +1750,33 @@
                   "parentId": "root-networking-real-time-communications-operations-testing"
                 },
                 {
+                  "id": "root-networking-real-time-communications-operations-testing-netem",
+                  "title": "netem",
+                  "kind": "repo",
+                  "repo": "srtlab/srt-cookbook",
+                  "url": "https://github.com/srtlab/srt-cookbook",
+                  "description": "Linux network emulation guide for testing real-time streams under latency, jitter and loss.",
+                  "external": false,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Operations",
+                    "Testing",
+                    "netem"
+                  ],
+                  "parentId": "root-networking-real-time-communications-operations-testing"
+                },
+                {
                   "id": "root-networking-real-time-communications-operations-testing-sipexer",
                   "title": "sipexer",
                   "kind": "repo",
@@ -1213,6 +1804,33 @@
                   "parentId": "root-networking-real-time-communications-operations-testing"
                 },
                 {
+                  "id": "root-networking-real-time-communications-operations-testing-livekit-cli-load-testing",
+                  "title": "LiveKit CLI load testing",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://docs.livekit.io/reference/developer-tools/livekit-cli/perf/",
+                  "description": "Command-line load testing for LiveKit rooms with configurable publishers and subscribers.",
+                  "external": true,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Operations",
+                    "Testing",
+                    "LiveKit CLI load testing"
+                  ],
+                  "parentId": "root-networking-real-time-communications-operations-testing"
+                },
+                {
                   "id": "root-networking-real-time-communications-operations-testing-natcheck",
                   "title": "natcheck",
                   "kind": "repo",
@@ -1236,6 +1854,33 @@
                     "Operations",
                     "Testing",
                     "natcheck"
+                  ],
+                  "parentId": "root-networking-real-time-communications-operations-testing"
+                },
+                {
+                  "id": "root-networking-real-time-communications-operations-testing-webrtc-web-platform-tests",
+                  "title": "WebRTC Web Platform Tests",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://wpt.fyi/results/webrtc",
+                  "description": "Cross-browser test results and cases for WebRTC APIs.",
+                  "external": true,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Operations",
+                    "Testing",
+                    "WebRTC Web Platform Tests"
                   ],
                   "parentId": "root-networking-real-time-communications-operations-testing"
                 }
@@ -1558,6 +2203,60 @@
               "url": "https://github.com/rtckit/awesome-rtc#billing",
               "children": [
                 {
+                  "id": "root-networking-real-time-communications-operations-billing-magnusbilling",
+                  "title": "MagnusBilling",
+                  "kind": "repo",
+                  "repo": "magnussolution/magnusbilling",
+                  "url": "https://github.com/magnussolution/magnusbilling",
+                  "description": "Asterisk billing platform for prepaid and postpaid accounts, call rating and invoicing.",
+                  "external": false,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Operations",
+                    "Billing",
+                    "MagnusBilling"
+                  ],
+                  "parentId": "root-networking-real-time-communications-operations-billing"
+                },
+                {
+                  "id": "root-networking-real-time-communications-operations-billing-astpp-community-edition",
+                  "title": "ASTPP Community Edition",
+                  "kind": "repo",
+                  "repo": "inextrix/astpp",
+                  "url": "https://github.com/inextrix/astpp",
+                  "description": "FreeSWITCH billing platform with prepaid and postpaid accounts, rate management and call rating.",
+                  "external": false,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Operations",
+                    "Billing",
+                    "ASTPP Community Edition"
+                  ],
+                  "parentId": "root-networking-real-time-communications-operations-billing"
+                },
+                {
                   "id": "root-networking-real-time-communications-operations-billing-cgrates",
                   "title": "CGRateS",
                   "kind": "repo",
@@ -1581,6 +2280,60 @@
                     "Operations",
                     "Billing",
                     "CGRateS"
+                  ],
+                  "parentId": "root-networking-real-time-communications-operations-billing"
+                },
+                {
+                  "id": "root-networking-real-time-communications-operations-billing-sipwise-c5-community-edition",
+                  "title": "Sipwise C5 Community Edition",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://www.sipwise.com/spce",
+                  "description": "Open-source SIP platform with call rating, billing profiles and call detail record exports.",
+                  "external": true,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Operations",
+                    "Billing",
+                    "Sipwise C5 Community Edition"
+                  ],
+                  "parentId": "root-networking-real-time-communications-operations-billing"
+                },
+                {
+                  "id": "root-networking-real-time-communications-operations-billing-freeswitch-modnibblebill",
+                  "title": "FreeSWITCH modnibblebill",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://developer.signalwire.com/freeswitch/module-reference/applications/mod_nibblebill/",
+                  "description": "FreeSWITCH module that deducts prepaid balances during active calls.",
+                  "external": true,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Operations",
+                    "Billing",
+                    "FreeSWITCH modnibblebill"
                   ],
                   "parentId": "root-networking-real-time-communications-operations-billing"
                 }
@@ -1682,6 +2435,33 @@
                     "Developer Resources",
                     "Tutorials",
                     "Getting Started With WebRTC"
+                  ],
+                  "parentId": "root-networking-real-time-communications-developer-resources-tutorials"
+                },
+                {
+                  "id": "root-networking-real-time-communications-developer-resources-tutorials-mdn-webrtc-perfect-negotiation",
+                  "title": "MDN WebRTC Perfect Negotiation",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebRTC_API/Perfect_negotiation",
+                  "description": "WebRTC guide and example for handling simultaneous offers with the perfect negotiation pattern.",
+                  "external": true,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Developer Resources",
+                    "Tutorials",
+                    "MDN WebRTC Perfect Negotiation"
                   ],
                   "parentId": "root-networking-real-time-communications-developer-resources-tutorials"
                 },
@@ -1845,6 +2625,33 @@
                   "parentId": "root-networking-real-time-communications-developer-resources-javascript-libraries"
                 },
                 {
+                  "id": "root-networking-real-time-communications-developer-resources-javascript-libraries-node-datachannel",
+                  "title": "node-datachannel",
+                  "kind": "repo",
+                  "repo": "murat-dogan/node-datachannel",
+                  "url": "https://github.com/murat-dogan/node-datachannel",
+                  "description": "Node.js bindings for libdatachannel with WebRTC media, data channels and WebSockets.",
+                  "external": false,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Developer Resources",
+                    "JavaScript Libraries",
+                    "node-datachannel"
+                  ],
+                  "parentId": "root-networking-real-time-communications-developer-resources-javascript-libraries"
+                },
+                {
                   "id": "root-networking-real-time-communications-developer-resources-javascript-libraries-simple-peer",
                   "title": "simple-peer",
                   "kind": "repo",
@@ -1922,6 +2729,33 @@
                     "Developer Resources",
                     "JavaScript Libraries",
                     "PeerJS"
+                  ],
+                  "parentId": "root-networking-real-time-communications-developer-resources-javascript-libraries"
+                },
+                {
+                  "id": "root-networking-real-time-communications-developer-resources-javascript-libraries-trystero",
+                  "title": "Trystero",
+                  "kind": "repo",
+                  "repo": "dmotz/trystero",
+                  "url": "https://github.com/dmotz/trystero",
+                  "description": "Browser WebRTC library for peer-to-peer rooms, media and data with interchangeable signaling strategies.",
+                  "external": false,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Developer Resources",
+                    "JavaScript Libraries",
+                    "Trystero"
                   ],
                   "parentId": "root-networking-real-time-communications-developer-resources-javascript-libraries"
                 },
@@ -2139,6 +2973,33 @@
                   "parentId": "root-networking-real-time-communications-developer-resources-c-c-libraries"
                 },
                 {
+                  "id": "root-networking-real-time-communications-developer-resources-c-c-libraries-libnice",
+                  "title": "libnice",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://libnice.freedesktop.org/",
+                  "description": "GLib library for ICE connectivity checks and STUN and TURN integration.",
+                  "external": true,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Developer Resources",
+                    "C/C++ Libraries",
+                    "libnice"
+                  ],
+                  "parentId": "root-networking-real-time-communications-developer-resources-c-c-libraries"
+                },
+                {
                   "id": "root-networking-real-time-communications-developer-resources-c-c-libraries-libsrtp",
                   "title": "libSRTP",
                   "kind": "repo",
@@ -2271,6 +3132,33 @@
               "url": "https://github.com/rtckit/awesome-rtc#go-libraries",
               "children": [
                 {
+                  "id": "root-networking-real-time-communications-developer-resources-go-libraries-sipgo",
+                  "title": "sipgo",
+                  "kind": "repo",
+                  "repo": "emiago/sipgo",
+                  "url": "https://github.com/emiago/sipgo",
+                  "description": "Go SIP stack for building user agents, clients and servers.",
+                  "external": false,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Developer Resources",
+                    "Go Libraries",
+                    "sipgo"
+                  ],
+                  "parentId": "root-networking-real-time-communications-developer-resources-go-libraries"
+                },
+                {
                   "id": "root-networking-real-time-communications-developer-resources-go-libraries-pion",
                   "title": "Pion",
                   "kind": "link",
@@ -2294,6 +3182,33 @@
                     "Developer Resources",
                     "Go Libraries",
                     "Pion"
+                  ],
+                  "parentId": "root-networking-real-time-communications-developer-resources-go-libraries"
+                },
+                {
+                  "id": "root-networking-real-time-communications-developer-resources-go-libraries-diago",
+                  "title": "Diago",
+                  "kind": "repo",
+                  "repo": "emiago/diago",
+                  "url": "https://github.com/emiago/diago",
+                  "description": "Go library for answering SIP calls and handling RTP media, playback and DTMF.",
+                  "external": false,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Developer Resources",
+                    "Go Libraries",
+                    "Diago"
                   ],
                   "parentId": "root-networking-real-time-communications-developer-resources-go-libraries"
                 },
@@ -2323,6 +3238,33 @@
                     "go-diameter"
                   ],
                   "parentId": "root-networking-real-time-communications-developer-resources-go-libraries"
+                },
+                {
+                  "id": "root-networking-real-time-communications-developer-resources-go-libraries-gosrt",
+                  "title": "GoSRT",
+                  "kind": "repo",
+                  "repo": "datarhei/gosrt",
+                  "url": "https://github.com/datarhei/gosrt",
+                  "description": "Go implementation of Secure Reliable Transport with caller and listener APIs for live media.",
+                  "external": false,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Developer Resources",
+                    "Go Libraries",
+                    "GoSRT"
+                  ],
+                  "parentId": "root-networking-real-time-communications-developer-resources-go-libraries"
                 }
               ],
               "stars": 0,
@@ -2349,6 +3291,60 @@
               "url": "https://github.com/rtckit/awesome-rtc#php-libraries",
               "children": [
                 {
+                  "id": "root-networking-real-time-communications-developer-resources-php-libraries-pami",
+                  "title": "PAMI",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://packagist.org/packages/cristianovalenca/pami",
+                  "description": "Composer package for sending Asterisk Manager Interface actions and consuming events in PHP.",
+                  "external": true,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Developer Resources",
+                    "PHP Libraries",
+                    "PAMI"
+                  ],
+                  "parentId": "root-networking-real-time-communications-developer-resources-php-libraries"
+                },
+                {
+                  "id": "root-networking-real-time-communications-developer-resources-php-libraries-phpagi",
+                  "title": "PHPAGI",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://packagist.org/packages/radiusone/phpagi",
+                  "description": "PHP library for writing Asterisk Gateway Interface dialplan applications.",
+                  "external": true,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Developer Resources",
+                    "PHP Libraries",
+                    "PHPAGI"
+                  ],
+                  "parentId": "root-networking-real-time-communications-developer-resources-php-libraries"
+                },
+                {
                   "id": "root-networking-real-time-communications-developer-resources-php-libraries-rtckit-sip",
                   "title": "RTCKit/SIP",
                   "kind": "repo",
@@ -2372,6 +3368,60 @@
                     "Developer Resources",
                     "PHP Libraries",
                     "RTCKit/SIP"
+                  ],
+                  "parentId": "root-networking-real-time-communications-developer-resources-php-libraries"
+                },
+                {
+                  "id": "root-networking-real-time-communications-developer-resources-php-libraries-php-rtc-rtp",
+                  "title": "PHP RTC RTP",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://packagist.org/packages/danog/php-rtc-rtp",
+                  "description": "PHP library for RTP packet processing and media transport with Amp v3.",
+                  "external": true,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Developer Resources",
+                    "PHP Libraries",
+                    "PHP RTC RTP"
+                  ],
+                  "parentId": "root-networking-real-time-communications-developer-resources-php-libraries"
+                },
+                {
+                  "id": "root-networking-real-time-communications-developer-resources-php-libraries-apntalk-esl-core",
+                  "title": "apntalk/esl-core",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://packagist.org/packages/apntalk/esl-core",
+                  "description": "PHP library for parsing and serializing FreeSWITCH Event Socket commands, replies and events.",
+                  "external": true,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Developer Resources",
+                    "PHP Libraries",
+                    "apntalk/esl-core"
                   ],
                   "parentId": "root-networking-real-time-communications-developer-resources-php-libraries"
                 }
@@ -2400,6 +3450,33 @@
               "url": "https://github.com/rtckit/awesome-rtc#python-libraries",
               "children": [
                 {
+                  "id": "root-networking-real-time-communications-developer-resources-python-libraries-genesis",
+                  "title": "Genesis",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://otoru.github.io/Genesis/",
+                  "description": "Asyncio FreeSWITCH Event Socket library with inbound clients and outbound call controllers.",
+                  "external": true,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Developer Resources",
+                    "Python Libraries",
+                    "Genesis"
+                  ],
+                  "parentId": "root-networking-real-time-communications-developer-resources-python-libraries"
+                },
+                {
                   "id": "root-networking-real-time-communications-developer-resources-python-libraries-aiortc",
                   "title": "aiortc",
                   "kind": "repo",
@@ -2423,6 +3500,87 @@
                     "Developer Resources",
                     "Python Libraries",
                     "aiortc"
+                  ],
+                  "parentId": "root-networking-real-time-communications-developer-resources-python-libraries"
+                },
+                {
+                  "id": "root-networking-real-time-communications-developer-resources-python-libraries-livekit-python-rtc-sdk",
+                  "title": "LiveKit Python RTC SDK",
+                  "kind": "repo",
+                  "repo": "livekit/python-sdks",
+                  "url": "https://github.com/livekit/python-sdks",
+                  "description": "Python SDK for joining LiveKit rooms and processing audio, video and data tracks.",
+                  "external": false,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Developer Resources",
+                    "Python Libraries",
+                    "LiveKit Python RTC SDK"
+                  ],
+                  "parentId": "root-networking-real-time-communications-developer-resources-python-libraries"
+                },
+                {
+                  "id": "root-networking-real-time-communications-developer-resources-python-libraries-baresip-python",
+                  "title": "baresip-python",
+                  "kind": "repo",
+                  "repo": "daily-co/baresip-python",
+                  "url": "https://github.com/daily-co/baresip-python",
+                  "description": "Asyncio SIP client library for Python whose wheels contain baresip, so it needs no separate baresip install and no compiler.",
+                  "external": false,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Developer Resources",
+                    "Python Libraries",
+                    "baresip-python"
+                  ],
+                  "parentId": "root-networking-real-time-communications-developer-resources-python-libraries"
+                },
+                {
+                  "id": "root-networking-real-time-communications-developer-resources-python-libraries-asyncari",
+                  "title": "asyncari",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://pypi.org/project/asyncari/",
+                  "description": "AnyIO client for controlling Asterisk channels and bridges through ARI.",
+                  "external": true,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Developer Resources",
+                    "Python Libraries",
+                    "asyncari"
                   ],
                   "parentId": "root-networking-real-time-communications-developer-resources-python-libraries"
                 }
@@ -2451,6 +3609,60 @@
               "url": "https://github.com/rtckit/awesome-rtc#erlang-libraries",
               "children": [
                 {
+                  "id": "root-networking-real-time-communications-developer-resources-erlang-libraries-p1stun",
+                  "title": "p1stun",
+                  "kind": "repo",
+                  "repo": "processone/stun",
+                  "url": "https://github.com/processone/stun",
+                  "description": "Erlang STUN and TURN library used by ejabberd for NAT traversal and media relay.",
+                  "external": false,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Developer Resources",
+                    "Erlang Libraries",
+                    "p1stun"
+                  ],
+                  "parentId": "root-networking-real-time-communications-developer-resources-erlang-libraries"
+                },
+                {
+                  "id": "root-networking-real-time-communications-developer-resources-erlang-libraries-esip",
+                  "title": "esip",
+                  "kind": "repo",
+                  "repo": "processone/esip",
+                  "url": "https://github.com/processone/esip",
+                  "description": "Erlang SIP stack with transport, parsing and transaction support.",
+                  "external": false,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Developer Resources",
+                    "Erlang Libraries",
+                    "esip"
+                  ],
+                  "parentId": "root-networking-real-time-communications-developer-resources-erlang-libraries"
+                },
+                {
                   "id": "root-networking-real-time-communications-developer-resources-erlang-libraries-ersip",
                   "title": "ersip",
                   "kind": "repo",
@@ -2474,6 +3686,60 @@
                     "Developer Resources",
                     "Erlang Libraries",
                     "ersip"
+                  ],
+                  "parentId": "root-networking-real-time-communications-developer-resources-erlang-libraries"
+                },
+                {
+                  "id": "root-networking-real-time-communications-developer-resources-erlang-libraries-erlang-otp-diameter",
+                  "title": "Erlang/OTP Diameter",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://www.erlang.org/doc/apps/diameter/diameter.html",
+                  "description": "Erlang/OTP application for implementing Diameter endpoints and proxies.",
+                  "external": true,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Developer Resources",
+                    "Erlang Libraries",
+                    "Erlang/OTP Diameter"
+                  ],
+                  "parentId": "root-networking-real-time-communications-developer-resources-erlang-libraries"
+                },
+                {
+                  "id": "root-networking-real-time-communications-developer-resources-erlang-libraries-eradius",
+                  "title": "eradius",
+                  "kind": "repo",
+                  "repo": "travelping/eradius",
+                  "url": "https://github.com/travelping/eradius",
+                  "description": "Erlang RADIUS client, server and proxy library for authentication and accounting.",
+                  "external": false,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Developer Resources",
+                    "Erlang Libraries",
+                    "eradius"
                   ],
                   "parentId": "root-networking-real-time-communications-developer-resources-erlang-libraries"
                 }
@@ -2502,6 +3768,60 @@
               "url": "https://github.com/rtckit/awesome-rtc#rust-libraries",
               "children": [
                 {
+                  "id": "root-networking-real-time-communications-developer-resources-rust-libraries-str0m",
+                  "title": "str0m",
+                  "kind": "repo",
+                  "repo": "algesten/str0m",
+                  "url": "https://github.com/algesten/str0m",
+                  "description": "Sans-I/O Rust WebRTC library with RTP and media-frame APIs.",
+                  "external": false,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Developer Resources",
+                    "Rust Libraries",
+                    "str0m"
+                  ],
+                  "parentId": "root-networking-real-time-communications-developer-resources-rust-libraries"
+                },
+                {
+                  "id": "root-networking-real-time-communications-developer-resources-rust-libraries-rsipstack",
+                  "title": "rsipstack",
+                  "kind": "repo",
+                  "repo": "restsend/rsipstack",
+                  "url": "https://github.com/restsend/rsipstack",
+                  "description": "Rust SIP stack for transactions, dialogs, registrations and call applications.",
+                  "external": false,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Developer Resources",
+                    "Rust Libraries",
+                    "rsipstack"
+                  ],
+                  "parentId": "root-networking-real-time-communications-developer-resources-rust-libraries"
+                },
+                {
                   "id": "root-networking-real-time-communications-developer-resources-rust-libraries-webrtc-rs",
                   "title": "WebRTC.rs",
                   "kind": "repo",
@@ -2525,6 +3845,60 @@
                     "Developer Resources",
                     "Rust Libraries",
                     "WebRTC.rs"
+                  ],
+                  "parentId": "root-networking-real-time-communications-developer-resources-rust-libraries"
+                },
+                {
+                  "id": "root-networking-real-time-communications-developer-resources-rust-libraries-rtp-types",
+                  "title": "rtp-types",
+                  "kind": "repo",
+                  "repo": "ystreet/rtp-types",
+                  "url": "https://github.com/ystreet/rtp-types",
+                  "description": "Rust library for parsing and serializing RTP packets and header extensions.",
+                  "external": false,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Developer Resources",
+                    "Rust Libraries",
+                    "rtp-types"
+                  ],
+                  "parentId": "root-networking-real-time-communications-developer-resources-rust-libraries"
+                },
+                {
+                  "id": "root-networking-real-time-communications-developer-resources-rust-libraries-rtci",
+                  "title": "RTCI",
+                  "kind": "repo",
+                  "repo": "brainwires/rtci",
+                  "url": "https://github.com/brainwires/rtci",
+                  "description": "Sans-I/O Rust WebRTC engine with optional runtime adapters and browser interoperability tests.",
+                  "external": false,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Developer Resources",
+                    "Rust Libraries",
+                    "RTCI"
                   ],
                   "parentId": "root-networking-real-time-communications-developer-resources-rust-libraries"
                 }
@@ -2553,6 +3927,33 @@
               "url": "https://github.com/rtckit/awesome-rtc#dart-libraries",
               "children": [
                 {
+                  "id": "root-networking-real-time-communications-developer-resources-dart-libraries-livekit-flutter-client",
+                  "title": "LiveKit Flutter Client",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://pub.dev/packages/livekit_client",
+                  "description": "Flutter client for publishing and subscribing to audio, video and data in LiveKit rooms.",
+                  "external": true,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Developer Resources",
+                    "Dart Libraries",
+                    "LiveKit Flutter Client"
+                  ],
+                  "parentId": "root-networking-real-time-communications-developer-resources-dart-libraries"
+                },
+                {
                   "id": "root-networking-real-time-communications-developer-resources-dart-libraries-dart-sip-ua",
                   "title": "dart-sip-ua",
                   "kind": "repo",
@@ -2580,6 +3981,33 @@
                   "parentId": "root-networking-real-time-communications-developer-resources-dart-libraries"
                 },
                 {
+                  "id": "root-networking-real-time-communications-developer-resources-dart-libraries-mediasfumediasoupclient",
+                  "title": "mediasfumediasoupclient",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://pub.dev/packages/mediasfu_mediasoup_client",
+                  "description": "Flutter mediasoup client with Unified Plan, simulcast and data channels.",
+                  "external": true,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Developer Resources",
+                    "Dart Libraries",
+                    "mediasfumediasoupclient"
+                  ],
+                  "parentId": "root-networking-real-time-communications-developer-resources-dart-libraries"
+                },
+                {
                   "id": "root-networking-real-time-communications-developer-resources-dart-libraries-flutter-webrtc",
                   "title": "Flutter WebRTC",
                   "kind": "repo",
@@ -2603,6 +4031,33 @@
                     "Developer Resources",
                     "Dart Libraries",
                     "Flutter WebRTC"
+                  ],
+                  "parentId": "root-networking-real-time-communications-developer-resources-dart-libraries"
+                },
+                {
+                  "id": "root-networking-real-time-communications-developer-resources-dart-libraries-flutter-callkit-incoming",
+                  "title": "Flutter CallKit Incoming",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://pub.dev/packages/flutter_callkit_incoming",
+                  "description": "Flutter plugin for native incoming call notifications and call actions on iOS and Android.",
+                  "external": true,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Developer Resources",
+                    "Dart Libraries",
+                    "Flutter CallKit Incoming"
                   ],
                   "parentId": "root-networking-real-time-communications-developer-resources-dart-libraries"
                 }
@@ -2658,6 +4113,33 @@
                   "parentId": "root-networking-real-time-communications-developer-resources-media-over-quic"
                 },
                 {
+                  "id": "root-networking-real-time-communications-developer-resources-media-over-quic-moq-kit",
+                  "title": "moq-kit",
+                  "kind": "repo",
+                  "repo": "software-mansion-labs/moq-kit",
+                  "url": "https://github.com/software-mansion-labs/moq-kit",
+                  "description": "Swift and Kotlin SDKs for publishing and playing moq-lite media on mobile devices.",
+                  "external": false,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Developer Resources",
+                    "Media over QUIC",
+                    "moq-kit"
+                  ],
+                  "parentId": "root-networking-real-time-communications-developer-resources-media-over-quic"
+                },
+                {
                   "id": "root-networking-real-time-communications-developer-resources-media-over-quic-moq",
                   "title": "moq",
                   "kind": "repo",
@@ -2681,6 +4163,33 @@
                     "Developer Resources",
                     "Media over QUIC",
                     "moq"
+                  ],
+                  "parentId": "root-networking-real-time-communications-developer-resources-media-over-quic"
+                },
+                {
+                  "id": "root-networking-real-time-communications-developer-resources-media-over-quic-qumo",
+                  "title": "qumo",
+                  "kind": "repo",
+                  "repo": "qumo-dev/qumo",
+                  "url": "https://github.com/qumo-dev/qumo",
+                  "description": "Go moq-lite relay with peer-based stream discovery and Prometheus metrics.",
+                  "external": false,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Developer Resources",
+                    "Media over QUIC",
+                    "qumo"
                   ],
                   "parentId": "root-networking-real-time-communications-developer-resources-media-over-quic"
                 },
@@ -2739,6 +4248,33 @@
                   "parentId": "root-networking-real-time-communications-developer-resources-media-over-quic"
                 },
                 {
+                  "id": "root-networking-real-time-communications-developer-resources-media-over-quic-roq",
+                  "title": "roq",
+                  "kind": "repo",
+                  "repo": "mengelbart/roq",
+                  "url": "https://github.com/mengelbart/roq",
+                  "description": "Go implementation of RTP over QUIC with APIs for sending and receiving RTP flows.",
+                  "external": false,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Developer Resources",
+                    "Media over QUIC",
+                    "roq"
+                  ],
+                  "parentId": "root-networking-real-time-communications-developer-resources-media-over-quic"
+                },
+                {
                   "id": "root-networking-real-time-communications-developer-resources-media-over-quic-libquicr",
                   "title": "libquicr",
                   "kind": "repo",
@@ -2762,6 +4298,33 @@
                     "Developer Resources",
                     "Media over QUIC",
                     "libquicr"
+                  ],
+                  "parentId": "root-networking-real-time-communications-developer-resources-media-over-quic"
+                },
+                {
+                  "id": "root-networking-real-time-communications-developer-resources-media-over-quic-gstreamer-rtp-over-quic",
+                  "title": "GStreamer RTP over QUIC",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://gstreamer.freedesktop.org/documentation/quinn/index.html",
+                  "description": "GStreamer elements for sending and receiving RTP streams over QUIC.",
+                  "external": true,
+                  "sourceRepo": "rtckit/awesome-rtc",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Real-Time Communications",
+                    "Developer Resources",
+                    "Media over QUIC",
+                    "GStreamer RTP over QUIC"
                   ],
                   "parentId": "root-networking-real-time-communications-developer-resources-media-over-quic"
                 },
@@ -2858,6 +4421,32 @@
               "parentId": "root-networking-real-time-communications-blogs"
             },
             {
+              "id": "root-networking-real-time-communications-blogs-advancing-webrtc",
+              "title": "Advancing WebRTC",
+              "kind": "link",
+              "repo": "",
+              "url": "https://blog.mozilla.org/webrtc/",
+              "description": "Mozilla engineering blog on Firefox WebRTC implementation, browser interoperability and APIs.",
+              "external": true,
+              "sourceRepo": "rtckit/awesome-rtc",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Real-Time Communications",
+                "Blogs",
+                "Advancing WebRTC"
+              ],
+              "parentId": "root-networking-real-time-communications-blogs"
+            },
+            {
               "id": "root-networking-real-time-communications-blogs-webrtc-for-developers",
               "title": "WebRTC For Developers",
               "kind": "link",
@@ -2880,6 +4469,32 @@
                 "Real-Time Communications",
                 "Blogs",
                 "WebRTC For Developers"
+              ],
+              "parentId": "root-networking-real-time-communications-blogs"
+            },
+            {
+              "id": "root-networking-real-time-communications-blogs-opensips-blog",
+              "title": "OpenSIPS Blog",
+              "kind": "link",
+              "repo": "",
+              "url": "https://blog.opensips.org/",
+              "description": "Technical articles on SIP routing, OpenSIPS modules and VoIP operations.",
+              "external": true,
+              "sourceRepo": "rtckit/awesome-rtc",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Real-Time Communications",
+                "Blogs",
+                "OpenSIPS Blog"
               ],
               "parentId": "root-networking-real-time-communications-blogs"
             },
@@ -2933,6 +4548,32 @@
           "url": "https://github.com/rtckit/awesome-rtc#discussion",
           "children": [
             {
+              "id": "root-networking-real-time-communications-discussion-asterisk-community",
+              "title": "Asterisk Community",
+              "kind": "link",
+              "repo": "",
+              "url": "https://community.asterisk.org/latest",
+              "description": "Public Asterisk forum for dialplan, PJSIP, media and deployment questions.",
+              "external": true,
+              "sourceRepo": "rtckit/awesome-rtc",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Real-Time Communications",
+                "Discussion",
+                "Asterisk Community"
+              ],
+              "parentId": "root-networking-real-time-communications-discussion"
+            },
+            {
               "id": "root-networking-real-time-communications-discussion-freeswitch-community",
               "title": "FreeSWITCH Community",
               "kind": "link",
@@ -2959,6 +4600,32 @@
               "parentId": "root-networking-real-time-communications-discussion"
             },
             {
+              "id": "root-networking-real-time-communications-discussion-kamailio-sr-users",
+              "title": "Kamailio sr-users",
+              "kind": "link",
+              "repo": "",
+              "url": "https://kamailio.org/mailman3/hyperkitty/list/sr-users%40lists.kamailio.org/",
+              "description": "Public Kamailio user mailing list and searchable archives.",
+              "external": true,
+              "sourceRepo": "rtckit/awesome-rtc",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Real-Time Communications",
+                "Discussion",
+                "Kamailio sr-users"
+              ],
+              "parentId": "root-networking-real-time-communications-discussion"
+            },
+            {
               "id": "root-networking-real-time-communications-discussion-discuss-webrtc",
               "title": "discuss-webrtc",
               "kind": "link",
@@ -2981,6 +4648,32 @@
                 "Real-Time Communications",
                 "Discussion",
                 "discuss-webrtc"
+              ],
+              "parentId": "root-networking-real-time-communications-discussion"
+            },
+            {
+              "id": "root-networking-real-time-communications-discussion-pion-community",
+              "title": "Pion Community",
+              "kind": "link",
+              "repo": "",
+              "url": "https://discord.gg/PngbdqpFbt",
+              "description": "Developer chat for Go WebRTC, Pion and interoperability questions.",
+              "external": true,
+              "sourceRepo": "rtckit/awesome-rtc",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Real-Time Communications",
+                "Discussion",
+                "Pion Community"
               ],
               "parentId": "root-networking-real-time-communications-discussion"
             }
@@ -3086,6 +4779,32 @@
               "parentId": "root-networking-real-time-communications-events-and-talks"
             },
             {
+              "id": "root-networking-real-time-communications-events-and-talks-rtc-on",
+              "title": "RTC.ON",
+              "kind": "link",
+              "repo": "",
+              "url": "https://rtcon.swmansion.com/",
+              "description": "Conference on real-time audio, video and streaming with public technical talk recordings.",
+              "external": true,
+              "sourceRepo": "rtckit/awesome-rtc",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Real-Time Communications",
+                "Events and Talks",
+                "RTC.ON"
+              ],
+              "parentId": "root-networking-real-time-communications-events-and-talks"
+            },
+            {
               "id": "root-networking-real-time-communications-events-and-talks-commcon",
               "title": "CommCon",
               "kind": "link",
@@ -3160,6 +4879,32 @@
                 "Real-Time Communications",
                 "Events and Talks",
                 "FOSDEM"
+              ],
+              "parentId": "root-networking-real-time-communications-events-and-talks"
+            },
+            {
+              "id": "root-networking-real-time-communications-events-and-talks-ieee-rtc-conference-and-expo",
+              "title": "IEEE RTC Conference & Expo",
+              "kind": "link",
+              "repo": "",
+              "url": "https://rtc-conference.com/2026/recordings",
+              "description": "Technical talks and slides from the IEEE and Illinois Tech Real-Time Communications Conference.",
+              "external": true,
+              "sourceRepo": "rtckit/awesome-rtc",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Real-Time Communications",
+                "Events and Talks",
+                "IEEE RTC Conference & Expo"
               ],
               "parentId": "root-networking-real-time-communications-events-and-talks"
             },
@@ -3249,7 +4994,7 @@
               "sourceRepo": "rtckit/awesome-rtc",
               "depth": 2,
               "children": [],
-              "stars": 568,
+              "stars": 570,
               "forks": 53,
               "language": null,
               "license": "CC0-1.0",
@@ -3268,7 +5013,7 @@
                 "volte",
                 "webrtc"
               ],
-              "updated": "2026-12-05T04:20:32Z",
+              "updated": "2026-12-18T10:36:41Z",
               "pushed": "2026-06-30T08:25:18Z",
               "awesome": true,
               "path": [
@@ -3299,13 +5044,45 @@
                 "awesome-lists",
                 "resources"
               ],
-              "updated": "2026-12-06T08:25:44Z",
+              "updated": "2026-12-18T17:41:58Z",
               "pushed": "2026-02-03T11:09:03Z",
               "awesome": true,
               "path": [
                 "Real-Time Communications",
                 "Related Lists",
                 "Awesome 5G"
+              ],
+              "parentId": "root-networking-real-time-communications-related-lists"
+            },
+            {
+              "id": "root-networking-real-time-communications-related-lists-awesome-pion",
+              "title": "Awesome Pion",
+              "kind": "repo",
+              "repo": "pion/awesome-pion",
+              "url": "https://github.com/pion/awesome-pion",
+              "description": "Curated index of Pion applications, examples and WebRTC developer resources.",
+              "external": false,
+              "sourceRepo": "rtckit/awesome-rtc",
+              "depth": 2,
+              "children": [],
+              "stars": 947,
+              "forks": 80,
+              "language": "Shell",
+              "license": null,
+              "topics": [
+                "go",
+                "golang",
+                "pion",
+                "rtc",
+                "webrtc"
+              ],
+              "updated": "2026-12-14T21:38:35Z",
+              "pushed": "2026-12-09T21:02:47Z",
+              "awesome": true,
+              "path": [
+                "Real-Time Communications",
+                "Related Lists",
+                "Awesome Pion"
               ],
               "parentId": "root-networking-real-time-communications-related-lists"
             },
@@ -3320,8 +5097,8 @@
               "sourceRepo": "rtckit/awesome-rtc",
               "depth": 2,
               "children": [],
-              "stars": 4184,
-              "forks": 684,
+              "stars": 4189,
+              "forks": 687,
               "language": null,
               "license": null,
               "topics": [
@@ -3334,7 +5111,7 @@
                 "rogue-bts",
                 "sdr"
               ],
-              "updated": "2026-12-12T23:41:41Z",
+              "updated": "2026-12-19T03:43:34Z",
               "pushed": "2026-12-05T04:06:06Z",
               "awesome": true,
               "path": [
@@ -3355,18 +5132,50 @@
               "sourceRepo": "rtckit/awesome-rtc",
               "depth": 2,
               "children": [],
-              "stars": 1045,
-              "forks": 229,
+              "stars": 1047,
+              "forks": 233,
               "language": "Python",
               "license": "MIT",
               "topics": [],
-              "updated": "2026-12-11T21:22:33Z",
-              "pushed": "2026-12-12T13:06:02Z",
+              "updated": "2026-12-16T22:47:15Z",
+              "pushed": "2026-12-20T00:20:13Z",
               "awesome": true,
               "path": [
                 "Real-Time Communications",
                 "Related Lists",
                 "Awesome Telco"
+              ],
+              "parentId": "root-networking-real-time-communications-related-lists"
+            },
+            {
+              "id": "root-networking-real-time-communications-related-lists-awesome-hep",
+              "title": "Awesome HEP",
+              "kind": "repo",
+              "repo": "sipcapture/awesome-hep",
+              "url": "https://github.com/sipcapture/awesome-hep",
+              "description": "Index of HEP capture agents, collectors and SIP and RTCP integrations.",
+              "external": false,
+              "sourceRepo": "rtckit/awesome-rtc",
+              "depth": 2,
+              "children": [],
+              "stars": 28,
+              "forks": 8,
+              "language": null,
+              "license": "MIT",
+              "topics": [
+                "eep",
+                "hep",
+                "hep-agent",
+                "hepic",
+                "homer"
+              ],
+              "updated": "2026-08-21T09:11:09Z",
+              "pushed": "2026-08-21T09:07:28Z",
+              "awesome": true,
+              "path": [
+                "Real-Time Communications",
+                "Related Lists",
+                "Awesome HEP"
               ],
               "parentId": "root-networking-real-time-communications-related-lists"
             },
@@ -3381,7 +5190,7 @@
               "sourceRepo": "rtckit/awesome-rtc",
               "depth": 2,
               "children": [],
-              "stars": 13,
+              "stars": 14,
               "forks": 4,
               "language": null,
               "license": "NOASSERTION",
@@ -3395,7 +5204,7 @@
                 "telephony",
                 "voip"
               ],
-              "updated": "2026-10-24T03:51:39Z",
+              "updated": "2026-12-14T21:25:01Z",
               "pushed": "2026-10-24T03:51:36Z",
               "awesome": true,
               "path": [
@@ -3437,6 +5246,32 @@
                 "Real-Time Communications",
                 "Related Lists",
                 "Awesome FreeSWITCH"
+              ],
+              "parentId": "root-networking-real-time-communications-related-lists"
+            },
+            {
+              "id": "root-networking-real-time-communications-related-lists-moq-interop",
+              "title": "MoQ Interop",
+              "kind": "repo",
+              "repo": "moq-wg/moq-transport",
+              "url": "https://github.com/moq-wg/moq-transport",
+              "description": "Media over QUIC interoperability index with implementations and interop event links.",
+              "external": false,
+              "sourceRepo": "rtckit/awesome-rtc",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Real-Time Communications",
+                "Related Lists",
+                "MoQ Interop"
               ],
               "parentId": "root-networking-real-time-communications-related-lists"
             },
@@ -3505,7 +5340,7 @@
         }
       ],
       "stars": 500,
-      "forks": 53,
+      "forks": 56,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -3519,8 +5354,8 @@
         "voip",
         "webrtc"
       ],
-      "updated": "2026-11-19T09:17:36Z",
-      "pushed": "2026-11-18T22:28:47Z",
+      "updated": "2026-12-17T18:50:07Z",
+      "pushed": "2026-12-19T22:31:23Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -8090,7 +9925,7 @@
           "parentId": "root-networking-snmp"
         }
       ],
-      "stars": 198,
+      "stars": 199,
       "forks": 20,
       "language": null,
       "license": "CC0-1.0",
@@ -8099,7 +9934,7 @@
         "awesome-list",
         "snmp"
       ],
-      "updated": "2026-11-14T08:05:17Z",
+      "updated": "2026-12-16T12:13:06Z",
       "pushed": "2026-03-30T11:47:03Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -9388,7 +11223,7 @@
           "parentId": "root-networking-scapy"
         }
       ],
-      "stars": 377,
+      "stars": 378,
       "forks": 50,
       "language": null,
       "license": "CC-BY-4.0",
@@ -9397,7 +11232,7 @@
         "awesome-list",
         "scapy"
       ],
-      "updated": "2026-12-13T14:16:00Z",
+      "updated": "2026-12-16T00:48:54Z",
       "pushed": "2025-06-09T20:16:19Z",
       "awesome": true,
       "readmeStatus": "expanded",

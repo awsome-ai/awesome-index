@@ -244,7 +244,7 @@
         }
       ],
       "stars": 1381,
-      "forks": 186,
+      "forks": 187,
       "language": null,
       "license": null,
       "topics": [],
@@ -1760,6 +1760,32 @@
                 "MySQL",
                 "Deployment",
                 "MariaDB4j"
+              ],
+              "parentId": "root-databases-mysql-deployment"
+            },
+            {
+              "id": "root-databases-mysql-deployment-openeverest",
+              "title": "OpenEverest",
+              "kind": "repo",
+              "repo": "openeverest/openeverest",
+              "url": "https://github.com/openeverest/openeverest",
+              "description": "Open-source, self-hosted database-as-a-service platform for Kubernetes (CNCF Sandbox project). Web UI and API to provision, scale, back up and restore highly available MySQL clusters (Percona XtraDB Cluster) on any cloud or on-premises, alongside PostgreSQL, MongoDB and other engines.",
+              "external": false,
+              "sourceRepo": "shlomi-noach/awesome-mysql",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "MySQL",
+                "Deployment",
+                "OpenEverest"
               ],
               "parentId": "root-databases-mysql-deployment"
             }
@@ -3663,13 +3689,13 @@
           "parentId": "root-databases-mysql"
         }
       ],
-      "stars": 2619,
-      "forks": 437,
+      "stars": 2620,
+      "forks": 439,
       "language": "Python",
       "license": "NOASSERTION",
       "topics": [],
-      "updated": "2026-12-05T02:40:20Z",
-      "pushed": "2026-12-01T15:48:30Z",
+      "updated": "2026-12-19T22:48:35Z",
+      "pushed": "2026-12-14T07:38:19Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -3688,8 +3714,8 @@
       "sourceRepo": "sindresorhus/awesome",
       "depth": 1,
       "children": [],
-      "stars": 3072,
-      "forks": 171,
+      "stars": 3074,
+      "forks": 172,
       "language": "Python",
       "license": null,
       "topics": [
@@ -3702,7 +3728,7 @@
         "rdbms",
         "sqlalchemy"
       ],
-      "updated": "2026-12-11T21:50:36Z",
+      "updated": "2026-12-19T07:00:59Z",
       "pushed": "2026-06-08T08:36:57Z",
       "awesome": true,
       "readmeStatus": "empty",
@@ -4230,7 +4256,7 @@
         }
       ],
       "stars": 819,
-      "forks": 63,
+      "forks": 64,
       "language": null,
       "license": null,
       "topics": [
@@ -11594,8 +11620,8 @@
           "parentId": "root-databases-mongodb"
         }
       ],
-      "stars": 2686,
-      "forks": 392,
+      "stars": 2684,
+      "forks": 396,
       "language": null,
       "license": null,
       "topics": [
@@ -11605,7 +11631,7 @@
         "mongodb",
         "mongodb-resources"
       ],
-      "updated": "2026-12-12T03:12:10Z",
+      "updated": "2026-12-16T23:26:32Z",
       "pushed": "2026-12-08T07:21:53Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -16286,8 +16312,8 @@
           "parentId": "root-databases-postgresql"
         }
       ],
-      "stars": 12206,
-      "forks": 1141,
+      "stars": 12205,
+      "forks": 1160,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -16295,7 +16321,7 @@
         "postgres",
         "postgresql"
       ],
-      "updated": "2026-12-13T14:42:59Z",
+      "updated": "2026-12-19T22:52:10Z",
       "pushed": "2026-12-01T08:35:14Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -20427,7 +20453,7 @@
         }
       ],
       "stars": 300,
-      "forks": 30,
+      "forks": 31,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -30059,8 +30085,8 @@
           "parentId": "root-databases-database-tools"
         }
       ],
-      "stars": 5381,
-      "forks": 530,
+      "stars": 5384,
+      "forks": 531,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -30074,7 +30100,7 @@
         "sql-client",
         "visualization"
       ],
-      "updated": "2026-12-11T21:44:41Z",
+      "updated": "2026-12-19T06:06:26Z",
       "pushed": "2026-10-03T22:23:45Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -32009,7 +32035,7 @@
         }
       ],
       "stars": 489,
-      "forks": 107,
+      "forks": 109,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -35419,7 +35445,7 @@
           "parentId": "root-databases-pocketbase"
         }
       ],
-      "stars": 1213,
+      "stars": 1214,
       "forks": 68,
       "language": null,
       "license": "CC0-1.0",
@@ -35429,7 +35455,7 @@
         "golang",
         "pocketbase"
       ],
-      "updated": "2026-12-03T01:43:45Z",
+      "updated": "2026-12-18T12:14:13Z",
       "pushed": "2026-12-03T11:36:58Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -37168,7 +37194,7 @@
           "parentId": "root-databases-neon"
         }
       ],
-      "stars": 33,
+      "stars": 32,
       "forks": 4,
       "language": null,
       "license": "CC0-1.0",
@@ -37178,7 +37204,7 @@
         "neon-postgres",
         "postgres-database"
       ],
-      "updated": "2026-12-13T15:15:35Z",
+      "updated": "2026-12-13T23:12:55Z",
       "pushed": "2024-07-29T10:26:37Z",
       "awesome": true,
       "readmeStatus": "expanded",

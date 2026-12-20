@@ -238,14 +238,14 @@
           "parentId": "root-hardware-robotics"
         }
       ],
-      "stars": 7360,
-      "forks": 1115,
+      "stars": 7364,
+      "forks": 1117,
       "language": null,
       "license": "NOASSERTION",
       "topics": [
         "robotics"
       ],
-      "updated": "2026-12-13T08:41:19Z",
+      "updated": "2026-12-19T13:35:44Z",
       "pushed": "2024-09-22T20:24:10Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -1949,6 +1949,33 @@
                     "Software",
                     "Frameworks",
                     "Eclipse Smarthome"
+                  ],
+                  "parentId": "root-hardware-internet-of-things-software-frameworks"
+                },
+                {
+                  "id": "root-hardware-internet-of-things-software-frameworks-esphome",
+                  "title": "ESPHome",
+                  "kind": "repo",
+                  "repo": "esphome/esphome",
+                  "url": "https://github.com/esphome/esphome",
+                  "description": "System to configure ESP8266/ESP32 microcontrollers with YAML and control them remotely through home automation systems.",
+                  "external": false,
+                  "sourceRepo": "hqarroum/awesome-iot",
+                  "depth": 4,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Internet of Things",
+                    "Software",
+                    "Frameworks",
+                    "ESPHome"
                   ],
                   "parentId": "root-hardware-internet-of-things-software-frameworks"
                 },
@@ -4185,6 +4212,33 @@
                   "parentId": "root-hardware-internet-of-things-software-miscellaneous"
                 },
                 {
+                  "id": "root-hardware-internet-of-things-software-miscellaneous-home-twin",
+                  "title": "Home Twin",
+                  "kind": "repo",
+                  "repo": "alex-2t/home-twin",
+                  "url": "https://github.com/alex-2t/home-twin",
+                  "description": "Live 3D floor plan of your home for Home Assistant: draw it over a photo of your plan or let AI read the photo; lights, doors, curtains, climate and sensors live in 3D. No Blender, no YAML.",
+                  "external": false,
+                  "sourceRepo": "hqarroum/awesome-iot",
+                  "depth": 4,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Internet of Things",
+                    "Software",
+                    "Miscellaneous",
+                    "Home Twin"
+                  ],
+                  "parentId": "root-hardware-internet-of-things-software-miscellaneous"
+                },
+                {
                   "id": "root-hardware-internet-of-things-software-miscellaneous-authbroker",
                   "title": "authBroker",
                   "kind": "repo",
@@ -5852,6 +5906,33 @@
                     "How to begin with the Amazon Timestream"
                   ],
                   "parentId": "root-hardware-internet-of-things-resources-articles"
+                },
+                {
+                  "id": "root-hardware-internet-of-things-resources-articles-rtos-vs-embedded-linux-vs-bare-metal-how-to-choose-for-a-connected-device",
+                  "title": "RTOS vs Embedded Linux vs Bare Metal: How to Choose for a Connected Device",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://indeema.com/blog/rtos-vs-embedded-linux",
+                  "description": "How the choice between bare metal, an RTOS and embedded Linux affects hardware cost, power, boot time and long-term security maintenance.",
+                  "external": true,
+                  "sourceRepo": "hqarroum/awesome-iot",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Internet of Things",
+                    "Resources",
+                    "Articles",
+                    "RTOS vs Embedded Linux vs Bare Metal: How to Choose for a Connected Device"
+                  ],
+                  "parentId": "root-hardware-internet-of-things-resources-articles"
                 }
               ],
               "stars": 0,
@@ -6095,8 +6176,8 @@
           "parentId": "root-hardware-internet-of-things"
         }
       ],
-      "stars": 4586,
-      "forks": 556,
+      "stars": 4589,
+      "forks": 565,
       "language": null,
       "license": "MIT",
       "topics": [
@@ -6108,8 +6189,8 @@
         "internet-of-things",
         "iot"
       ],
-      "updated": "2026-12-13T15:37:07Z",
-      "pushed": "2026-12-06T09:41:59Z",
+      "updated": "2026-12-20T05:27:05Z",
+      "pushed": "2026-12-18T16:21:11Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -8305,7 +8386,7 @@
                   "sourceRepo": "kitspace/awesome-electronics",
                   "depth": 3,
                   "children": [],
-                  "stars": 284,
+                  "stars": 293,
                   "forks": 30,
                   "language": "Python",
                   "license": "CC-BY-4.0",
@@ -8325,7 +8406,7 @@
                     "pcb-designer",
                     "pcb-layout"
                   ],
-                  "updated": "2026-12-11T10:27:46Z",
+                  "updated": "2026-12-19T06:26:35Z",
                   "pushed": "2026-11-13T09:52:49Z",
                   "awesome": true,
                   "path": [
@@ -10743,12 +10824,12 @@
               "sourceRepo": "kitspace/awesome-electronics",
               "depth": 2,
               "children": [],
-              "stars": 1048,
-              "forks": 123,
+              "stars": 1049,
+              "forks": 122,
               "language": null,
               "license": null,
               "topics": [],
-              "updated": "2026-12-12T19:09:31Z",
+              "updated": "2026-12-19T01:37:58Z",
               "pushed": "2024-01-04T03:35:24Z",
               "awesome": true,
               "path": [
@@ -10828,7 +10909,7 @@
               "depth": 2,
               "children": [],
               "stars": 89,
-              "forks": 8,
+              "forks": 9,
               "language": null,
               "license": "GPL-3.0",
               "topics": [
@@ -10859,8 +10940,8 @@
               "sourceRepo": "kitspace/awesome-electronics",
               "depth": 2,
               "children": [],
-              "stars": 1154,
-              "forks": 75,
+              "stars": 1159,
+              "forks": 84,
               "language": null,
               "license": "CC0-1.0",
               "topics": [
@@ -10870,7 +10951,7 @@
                 "open-hardware",
                 "open-source-hardware"
               ],
-              "updated": "2026-12-13T03:58:40Z",
+              "updated": "2026-12-20T03:31:10Z",
               "pushed": "2026-11-30T16:01:15Z",
               "awesome": true,
               "path": [
@@ -10891,7 +10972,7 @@
               "sourceRepo": "kitspace/awesome-electronics",
               "depth": 2,
               "children": [],
-              "stars": 399,
+              "stars": 402,
               "forks": 72,
               "language": null,
               "license": null,
@@ -10900,7 +10981,7 @@
                 "open-source",
                 "power-electronics"
               ],
-              "updated": "2026-12-08T11:35:00Z",
+              "updated": "2026-12-16T15:21:23Z",
               "pushed": "2026-11-24T08:09:41Z",
               "awesome": true,
               "path": [
@@ -11053,8 +11134,8 @@
           "parentId": "root-hardware-electronics"
         }
       ],
-      "stars": 8458,
-      "forks": 566,
+      "stars": 8480,
+      "forks": 567,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -11067,7 +11148,7 @@
         "kicad",
         "pcb"
       ],
-      "updated": "2026-12-13T14:46:51Z",
+      "updated": "2026-12-20T00:56:29Z",
       "pushed": "2026-11-30T14:01:07Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -11462,7 +11543,7 @@
           "parentId": "root-hardware-bluetooth-beacons"
         }
       ],
-      "stars": 961,
+      "stars": 962,
       "forks": 109,
       "language": null,
       "license": null,
@@ -11474,7 +11555,7 @@
         "eddystone-url",
         "ibeacon"
       ],
-      "updated": "2026-12-11T13:23:44Z",
+      "updated": "2026-12-15T08:59:28Z",
       "pushed": "2019-05-03T11:40:22Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -19875,8 +19956,8 @@
               "sourceRepo": "beardicus/awesome-plotters",
               "depth": 2,
               "children": [],
-              "stars": 1863,
-              "forks": 112,
+              "stars": 1864,
+              "forks": 111,
               "language": null,
               "license": null,
               "topics": [
@@ -19889,7 +19970,7 @@
                 "vjing",
                 "vvvv"
               ],
-              "updated": "2026-12-11T23:12:21Z",
+              "updated": "2026-12-18T18:36:47Z",
               "pushed": "2024-06-04T08:35:54Z",
               "awesome": true,
               "path": [
@@ -19910,8 +19991,8 @@
               "sourceRepo": "beardicus/awesome-plotters",
               "depth": 2,
               "children": [],
-              "stars": 15731,
-              "forks": 1047,
+              "stars": 15752,
+              "forks": 1048,
               "language": "HTML",
               "license": null,
               "topics": [
@@ -19933,7 +20014,7 @@
                 "shaders",
                 "webgl"
               ],
-              "updated": "2026-12-13T09:05:45Z",
+              "updated": "2026-12-20T03:29:14Z",
               "pushed": "2026-07-21T15:01:30Z",
               "awesome": true,
               "path": [
@@ -19985,8 +20066,8 @@
           "parentId": "root-hardware-plotters"
         }
       ],
-      "stars": 1500,
-      "forks": 105,
+      "stars": 1504,
+      "forks": 107,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -20004,7 +20085,7 @@
         "roland-plotters",
         "vector-graphics"
       ],
-      "updated": "2026-12-11T22:05:47Z",
+      "updated": "2026-12-18T01:12:43Z",
       "pushed": "2025-12-03T21:39:31Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -28765,6 +28846,32 @@
           "url": "https://github.com/szenergy/awesome-lidar#others",
           "children": [
             {
+              "id": "root-hardware-lidar-others-cadground",
+              "title": "CADground",
+              "kind": "repo",
+              "repo": "flatlogic/cadground",
+              "url": "https://github.com/flatlogic/cadground",
+              "description": "Open-source 3D agent harness for inspecting and measuring LiDAR point clouds, including E57 scans, and reconstructing editable CAD geometry with STEP export.",
+              "external": false,
+              "sourceRepo": "szenergy/awesome-lidar",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "LIDAR",
+                "Others",
+                "CADground"
+              ],
+              "parentId": "root-hardware-lidar-others"
+            },
+            {
               "id": "root-hardware-lidar-others-arheadsetkit",
               "title": "ARHeadsetKit",
               "kind": "repo",
@@ -29430,6 +29537,140 @@
                 "LidarKit"
               ],
               "parentId": "root-hardware-lidar-others"
+            },
+            {
+              "id": "root-hardware-lidar-others-argus-survey",
+              "title": "argus-survey",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "Turns airborne, drone or terrestrial point clouds (LAS/LAZ/COPC/E57) into land-survey deliverables: QA, ground classification, DTM/DSM, contours, volumes and ASPRS vertical accuracy, with every datum, PROJ transformation and PDAL/GDAL command recorded.",
+              "external": false,
+              "sourceRepo": "szenergy/awesome-lidar",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "LIDAR",
+                "Others",
+                "argus-survey"
+              ],
+              "parentId": "root-hardware-lidar-others"
+            },
+            {
+              "id": "root-hardware-lidar-others-dioramap-lab",
+              "title": "Dioramap Lab",
+              "kind": "repo",
+              "repo": "fl-antoinedurand/dioramap-lab",
+              "url": "https://github.com/fl-antoinedurand/dioramap-lab",
+              "description": "C engine and browser lab for aerial LiDAR: LoD2 roof reconstruction that recovers laser-beam directions from scan angle and flight strip and uses them as \"no roof here\" evidence, plus streamed three.js scenes of real places built from IGN LiDAR HD.",
+              "external": false,
+              "sourceRepo": "szenergy/awesome-lidar",
+              "depth": 2,
+              "children": [
+                {
+                  "id": "root-hardware-lidar-others-dioramap-lab-github-repository",
+                  "title": "GitHub repository",
+                  "kind": "topic",
+                  "repo": "",
+                  "url": "",
+                  "description": "",
+                  "external": false,
+                  "sourceRepo": "szenergy/awesome-lidar",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "LIDAR",
+                    "Others",
+                    "Dioramap Lab",
+                    "GitHub repository"
+                  ],
+                  "parentId": "root-hardware-lidar-others-dioramap-lab"
+                }
+              ],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "LIDAR",
+                "Others",
+                "Dioramap Lab"
+              ],
+              "parentId": "root-hardware-lidar-others"
+            },
+            {
+              "id": "root-hardware-lidar-others-terrain-viewer",
+              "title": "Terrain Viewer",
+              "kind": "link",
+              "repo": "",
+              "url": "https://terrain-viewer.iconem.com/",
+              "description": "Browser app for airborne LiDAR terrain: hillshade, slope, local relief model, sky-view factor and contours on national LiDAR DEMs or your own COG, in 2D, 3D or globe, with DEM differencing and GeoTIFF export, all client-side.",
+              "external": true,
+              "sourceRepo": "szenergy/awesome-lidar",
+              "depth": 2,
+              "children": [
+                {
+                  "id": "root-hardware-lidar-others-terrain-viewer-github-repository",
+                  "title": "GitHub repository",
+                  "kind": "topic",
+                  "repo": "",
+                  "url": "",
+                  "description": "",
+                  "external": false,
+                  "sourceRepo": "szenergy/awesome-lidar",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "LIDAR",
+                    "Others",
+                    "Terrain Viewer",
+                    "GitHub repository"
+                  ],
+                  "parentId": "root-hardware-lidar-others-terrain-viewer"
+                }
+              ],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "LIDAR",
+                "Others",
+                "Terrain Viewer"
+              ],
+              "parentId": "root-hardware-lidar-others"
             }
           ],
           "stars": 0,
@@ -29447,8 +29688,8 @@
           "parentId": "root-hardware-lidar"
         }
       ],
-      "stars": 1389,
-      "forks": 146,
+      "stars": 1393,
+      "forks": 148,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -29467,8 +29708,8 @@
         "szegyetem",
         "szenergy"
       ],
-      "updated": "2026-12-13T03:58:33Z",
-      "pushed": "2026-11-06T16:55:35Z",
+      "updated": "2026-12-19T22:27:29Z",
+      "pushed": "2026-12-17T08:39:01Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -29870,8 +30111,8 @@
           "parentId": "root-hardware-open-hardware"
         }
       ],
-      "stars": 1154,
-      "forks": 75,
+      "stars": 1159,
+      "forks": 84,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -29881,7 +30122,7 @@
         "open-hardware",
         "open-source-hardware"
       ],
-      "updated": "2026-12-13T03:58:40Z",
+      "updated": "2026-12-20T03:31:10Z",
       "pushed": "2026-11-30T16:01:15Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -31899,8 +32140,8 @@
           "parentId": "root-hardware-ads-b"
         }
       ],
-      "stars": 408,
-      "forks": 47,
+      "stars": 409,
+      "forks": 50,
       "language": "HTML",
       "license": "CC0-1.0",
       "topics": [
@@ -31911,7 +32152,7 @@
         "resources",
         "tools"
       ],
-      "updated": "2026-12-13T03:58:46Z",
+      "updated": "2026-12-16T02:41:59Z",
       "pushed": "2026-11-01T09:01:03Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -32726,8 +32967,8 @@
           "parentId": "root-hardware-flying-fpv"
         }
       ],
-      "stars": 737,
-      "forks": 71,
+      "stars": 739,
+      "forks": 73,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -32743,7 +32984,7 @@
         "uav",
         "vtol"
       ],
-      "updated": "2026-12-13T00:03:02Z",
+      "updated": "2026-12-19T16:43:42Z",
       "pushed": "2026-03-06T11:49:48Z",
       "awesome": true,
       "readmeStatus": "expanded",
