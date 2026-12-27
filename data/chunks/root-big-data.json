@@ -1043,8 +1043,8 @@
       "sourceRepo": "sindresorhus/awesome",
       "depth": 1,
       "children": [],
-      "stars": 81091,
-      "forks": 12026,
+      "stars": 81212,
+      "forks": 12036,
       "language": null,
       "license": "MIT",
       "topics": [
@@ -1053,8 +1053,8 @@
         "datasets",
         "opendata"
       ],
-      "updated": "2026-12-20T07:26:24Z",
-      "pushed": "2026-12-19T15:02:49Z",
+      "updated": "2026-12-27T08:17:12Z",
+      "pushed": "2026-12-26T15:45:31Z",
       "awesome": true,
       "readmeStatus": "empty",
       "path": [
@@ -11203,15 +11203,15 @@
           "parentId": "root-big-data-data-engineering"
         }
       ],
-      "stars": 9356,
-      "forks": 1724,
+      "stars": 9373,
+      "forks": 1739,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
         "awesome",
         "awesome-list"
       ],
-      "updated": "2026-12-20T03:21:01Z",
+      "updated": "2026-12-27T04:39:09Z",
       "pushed": "2026-12-13T01:24:35Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -11930,6 +11930,32 @@
                 "Streaming",
                 "Engines and Platforms",
                 "HStreamDB ![Haskell][language-haskell]"
+              ],
+              "parentId": "root-big-data-streaming-engines-and-platforms"
+            },
+            {
+              "id": "root-big-data-streaming-engines-and-platforms-iggy-rust-language-rust",
+              "title": "Iggy ![Rust][language-rust]",
+              "kind": "topic",
+              "repo": "",
+              "url": "",
+              "description": "Persistent message streaming platform with topic-based partitioning, consumer groups and low-latency streaming.",
+              "external": false,
+              "sourceRepo": "manuzhang/awesome-streaming",
+              "depth": 3,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Streaming",
+                "Engines and Platforms",
+                "Iggy ![Rust][language-rust]"
               ],
               "parentId": "root-big-data-streaming-engines-and-platforms"
             },
@@ -15128,7 +15154,7 @@
           "parentId": "root-big-data-streaming"
         }
       ],
-      "stars": 3044,
+      "stars": 3045,
       "forks": 333,
       "language": "JavaScript",
       "license": null,
@@ -15138,8 +15164,8 @@
         "list",
         "stream-processing"
       ],
-      "updated": "2026-12-19T06:48:14Z",
-      "pushed": "2026-12-19T20:57:51Z",
+      "updated": "2026-12-23T15:33:17Z",
+      "pushed": "2026-12-26T21:29:36Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -36047,7 +36073,7 @@
               "depth": 2,
               "children": [],
               "stars": 4802,
-              "forks": 724,
+              "forks": 725,
               "language": "Python",
               "license": "CC0-1.0",
               "topics": [
@@ -36072,7 +36098,7 @@
                 "structural-attention",
                 "weisfeiler-lehman"
               ],
-              "updated": "2026-12-16T22:07:37Z",
+              "updated": "2026-12-24T14:30:18Z",
               "pushed": "2023-03-18T12:10:08Z",
               "awesome": true,
               "path": [
@@ -36093,7 +36119,7 @@
               "sourceRepo": "briatte/awesome-network-analysis",
               "depth": 2,
               "children": [],
-              "stars": 2456,
+              "stars": 2457,
               "forks": 355,
               "language": "Python",
               "license": "CC0-1.0",
@@ -36119,7 +36145,7 @@
                 "social-network",
                 "unsupervised-learning"
               ],
-              "updated": "2026-12-15T03:21:56Z",
+              "updated": "2026-12-20T17:55:16Z",
               "pushed": "2025-12-20T17:06:00Z",
               "awesome": true,
               "path": [
@@ -39313,8 +39339,8 @@
           "parentId": "root-big-data-network-analysis"
         }
       ],
-      "stars": 4166,
-      "forks": 644,
+      "stars": 4171,
+      "forks": 646,
       "language": "R",
       "license": null,
       "topics": [
@@ -39334,7 +39360,7 @@
         "social-network-analysis",
         "social-networks"
       ],
-      "updated": "2026-12-18T04:53:59Z",
+      "updated": "2026-12-26T11:29:59Z",
       "pushed": "2026-08-20T13:22:11Z",
       "awesome": true,
       "readmeStatus": "expanded",

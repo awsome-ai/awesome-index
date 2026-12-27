@@ -238,14 +238,14 @@
           "parentId": "root-hardware-robotics"
         }
       ],
-      "stars": 7364,
-      "forks": 1117,
+      "stars": 7447,
+      "forks": 1129,
       "language": null,
       "license": "NOASSERTION",
       "topics": [
         "robotics"
       ],
-      "updated": "2026-12-19T13:35:44Z",
+      "updated": "2026-12-27T02:43:35Z",
       "pushed": "2024-09-22T20:24:10Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -556,6 +556,32 @@
                 "Internet of Things",
                 "Hardware",
                 "Odroid"
+              ],
+              "parentId": "root-hardware-internet-of-things-hardware"
+            },
+            {
+              "id": "root-hardware-internet-of-things-hardware-onion-ring",
+              "title": "Onion Ring",
+              "kind": "repo",
+              "repo": "oniondas/onion-ring",
+              "url": "https://github.com/oniondas/onion-ring",
+              "description": "Open source smart ring design with hardware, firmware and a web app, verified in simulation.",
+              "external": false,
+              "sourceRepo": "hqarroum/awesome-iot",
+              "depth": 3,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Internet of Things",
+                "Hardware",
+                "Onion Ring"
               ],
               "parentId": "root-hardware-internet-of-things-hardware"
             },
@@ -954,6 +980,33 @@
                     "Software",
                     "Operating systems",
                     "Contiki"
+                  ],
+                  "parentId": "root-hardware-internet-of-things-software-operating-systems"
+                },
+                {
+                  "id": "root-hardware-internet-of-things-software-operating-systems-frameos",
+                  "title": "FrameOS",
+                  "kind": "repo",
+                  "repo": "frameos/frameos",
+                  "url": "https://github.com/frameos/frameos",
+                  "description": "Operating system for single-function smart frames.",
+                  "external": false,
+                  "sourceRepo": "hqarroum/awesome-iot",
+                  "depth": 4,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Internet of Things",
+                    "Software",
+                    "Operating systems",
+                    "FrameOS"
                   ],
                   "parentId": "root-hardware-internet-of-things-software-operating-systems"
                 },
@@ -2142,6 +2195,33 @@
                   "parentId": "root-hardware-internet-of-things-software-frameworks"
                 },
                 {
+                  "id": "root-hardware-internet-of-things-software-frameworks-matter-js",
+                  "title": "Matter.js",
+                  "kind": "repo",
+                  "repo": "matter-js/matter.js",
+                  "url": "https://github.com/matter-js/matter.js",
+                  "description": "Complete TypeScript implementation of the Matter protocol specification with a full test suite.",
+                  "external": false,
+                  "sourceRepo": "hqarroum/awesome-iot",
+                  "depth": 4,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Internet of Things",
+                    "Software",
+                    "Frameworks",
+                    "Matter.js"
+                  ],
+                  "parentId": "root-hardware-internet-of-things-software-frameworks"
+                },
+                {
                   "id": "root-hardware-internet-of-things-software-frameworks-mihini",
                   "title": "Mihini",
                   "kind": "link",
@@ -2327,6 +2407,33 @@
                     "Software",
                     "Frameworks",
                     "Pimatic"
+                  ],
+                  "parentId": "root-hardware-internet-of-things-software-frameworks"
+                },
+                {
+                  "id": "root-hardware-internet-of-things-software-frameworks-tasmota",
+                  "title": "Tasmota",
+                  "kind": "repo",
+                  "repo": "arendst/tasmota",
+                  "url": "https://github.com/arendst/tasmota",
+                  "description": "Alternative open-source firmware for ESP8266 and ESP32 devices with local control, OTA updates, and MQTT automation.",
+                  "external": false,
+                  "sourceRepo": "hqarroum/awesome-iot",
+                  "depth": 4,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Internet of Things",
+                    "Software",
+                    "Frameworks",
+                    "Tasmota"
                   ],
                   "parentId": "root-hardware-internet-of-things-software-frameworks"
                 },
@@ -2544,6 +2651,33 @@
                   "parentId": "root-hardware-internet-of-things-software-middlewares"
                 },
                 {
+                  "id": "root-hardware-internet-of-things-software-middlewares-home-assistant-mcp",
+                  "title": "Home Assistant MCP",
+                  "kind": "repo",
+                  "repo": "homeassistant-ai/ha-mcp",
+                  "url": "https://github.com/homeassistant-ai/ha-mcp",
+                  "description": "Configure and automate Home Assistant with Claude, ChatGPT and other AI assistants through MCP.",
+                  "external": false,
+                  "sourceRepo": "hqarroum/awesome-iot",
+                  "depth": 4,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Internet of Things",
+                    "Software",
+                    "Middlewares",
+                    "Home Assistant MCP"
+                  ],
+                  "parentId": "root-hardware-internet-of-things-software-middlewares"
+                },
+                {
                   "id": "root-hardware-internet-of-things-software-middlewares-ifttt",
                   "title": "IFTTT",
                   "kind": "link",
@@ -2594,6 +2728,33 @@
                     "Software",
                     "Middlewares",
                     "OPC Router"
+                  ],
+                  "parentId": "root-hardware-internet-of-things-software-middlewares"
+                },
+                {
+                  "id": "root-hardware-internet-of-things-software-middlewares-openremote",
+                  "title": "OpenRemote",
+                  "kind": "repo",
+                  "repo": "openremote/core",
+                  "url": "https://github.com/openremote/core",
+                  "description": "Open-source IoT platform for device integration, automation, and real-time dashboards.",
+                  "external": false,
+                  "sourceRepo": "hqarroum/awesome-iot",
+                  "depth": 4,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Internet of Things",
+                    "Software",
+                    "Middlewares",
+                    "OpenRemote"
                   ],
                   "parentId": "root-hardware-internet-of-things-software-middlewares"
                 },
@@ -3432,6 +3593,33 @@
                   "parentId": "root-hardware-internet-of-things-software-libraries-and-tools"
                 },
                 {
+                  "id": "root-hardware-internet-of-things-software-libraries-and-tools-ruview",
+                  "title": "RuView",
+                  "kind": "repo",
+                  "repo": "ruvnet/ruview",
+                  "url": "https://github.com/ruvnet/ruview",
+                  "description": "Turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring and presence detection.",
+                  "external": false,
+                  "sourceRepo": "hqarroum/awesome-iot",
+                  "depth": 4,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Internet of Things",
+                    "Software",
+                    "Libraries and Tools",
+                    "RuView"
+                  ],
+                  "parentId": "root-hardware-internet-of-things-software-libraries-and-tools"
+                },
+                {
                   "id": "root-hardware-internet-of-things-software-libraries-and-tools-wiringpi",
                   "title": "WiringPi",
                   "kind": "link",
@@ -4262,6 +4450,33 @@
                     "Software",
                     "Miscellaneous",
                     "authBroker"
+                  ],
+                  "parentId": "root-hardware-internet-of-things-software-miscellaneous"
+                },
+                {
+                  "id": "root-hardware-internet-of-things-software-miscellaneous-lumen",
+                  "title": "Lumen",
+                  "kind": "repo",
+                  "repo": "ozeranskii/lumen",
+                  "url": "https://github.com/ozeranskii/lumen",
+                  "description": "Native macOS app that controls Matter lights directly, over Thread or Wi-Fi, with no vendor cloud.",
+                  "external": false,
+                  "sourceRepo": "hqarroum/awesome-iot",
+                  "depth": 4,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Internet of Things",
+                    "Software",
+                    "Miscellaneous",
+                    "Lumen"
                   ],
                   "parentId": "root-hardware-internet-of-things-software-miscellaneous"
                 },
@@ -6176,8 +6391,8 @@
           "parentId": "root-hardware-internet-of-things"
         }
       ],
-      "stars": 4589,
-      "forks": 565,
+      "stars": 4593,
+      "forks": 575,
       "language": null,
       "license": "MIT",
       "topics": [
@@ -6189,8 +6404,8 @@
         "internet-of-things",
         "iot"
       ],
-      "updated": "2026-12-20T05:27:05Z",
-      "pushed": "2026-12-18T16:21:11Z",
+      "updated": "2026-12-26T21:47:42Z",
+      "pushed": "2026-12-24T12:20:30Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -6332,6 +6547,33 @@
                     "How to design a motherboard for your electronics project"
                   ],
                   "parentId": "root-hardware-electronics-learning-technical-tutorials"
+                },
+                {
+                  "id": "root-hardware-electronics-learning-technical-tutorials-electronics-tutorials",
+                  "title": "Electronics Tutorials",
+                  "kind": "link",
+                  "repo": "",
+                  "url": "https://www.electronics-tutorials.ws/",
+                  "description": "Free high quality, organized electronic device and theory tutorials by topic area. Everything from AC/DC Circuits to Systems.",
+                  "external": true,
+                  "sourceRepo": "kitspace/awesome-electronics",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Electronics",
+                    "Learning",
+                    "Technical Tutorials",
+                    "Electronics Tutorials"
+                  ],
+                  "parentId": "root-hardware-electronics-learning-technical-tutorials"
                 }
               ],
               "stars": 0,
@@ -6416,7 +6658,7 @@
                   "title": "NPTEL",
                   "kind": "link",
                   "repo": "",
-                  "url": "https://nptel.ac.in/course.html",
+                  "url": "https://nptel.ac.in/courses",
                   "description": "Has all free engineering courses including electronics, electrical and communcation engineering.",
                   "external": true,
                   "sourceRepo": "kitspace/awesome-electronics",
@@ -7417,7 +7659,7 @@
                   "title": "Icarus Verilog",
                   "kind": "link",
                   "repo": "",
-                  "url": "http://iverilog.icarus.com/",
+                  "url": "https://steveicarus.github.io/iverilog/",
                   "description": "Free, open source verilog interpreter. Test benches are in behavioral verilog. Simulation is 4-state, and event-based.",
                   "external": true,
                   "sourceRepo": "kitspace/awesome-electronics",
@@ -8386,8 +8628,8 @@
                   "sourceRepo": "kitspace/awesome-electronics",
                   "depth": 3,
                   "children": [],
-                  "stars": 293,
-                  "forks": 30,
+                  "stars": 317,
+                  "forks": 34,
                   "language": "Python",
                   "license": "CC-BY-4.0",
                   "topics": [
@@ -8406,7 +8648,7 @@
                     "pcb-designer",
                     "pcb-layout"
                   ],
-                  "updated": "2026-12-19T06:26:35Z",
+                  "updated": "2026-12-26T22:52:08Z",
                   "pushed": "2026-11-13T09:52:49Z",
                   "awesome": true,
                   "path": [
@@ -10684,6 +10926,52 @@
           "url": "https://github.com/kitspace/awesome-electronics#other-lists",
           "children": [
             {
+              "id": "root-hardware-electronics-other-lists-nhivp-awesome-embedded",
+              "title": "nhivp/Awesome-Embedded",
+              "kind": "repo",
+              "repo": "nhivp/awesome-embedded",
+              "url": "https://github.com/nhivp/awesome-embedded",
+              "description": "Embedded software development resources",
+              "external": false,
+              "sourceRepo": "kitspace/awesome-electronics",
+              "depth": 2,
+              "children": [],
+              "stars": 9466,
+              "forks": 1294,
+              "language": null,
+              "license": "Unlicense",
+              "topics": [
+                "ai",
+                "autosar",
+                "awesome",
+                "beaglebone",
+                "bootloader",
+                "embedded",
+                "embedded-ai",
+                "embedded-gui",
+                "freertos",
+                "linux-programming",
+                "machine-learning",
+                "microcontroller",
+                "msp430",
+                "operating-systems",
+                "raspberry-pi",
+                "rtos",
+                "stm32",
+                "tiva-c-series",
+                "tm4c123"
+              ],
+              "updated": "2026-12-27T02:50:45Z",
+              "pushed": "2026-12-19T02:50:04Z",
+              "awesome": true,
+              "path": [
+                "Electronics",
+                "Other Lists",
+                "nhivp/Awesome-Embedded"
+              ],
+              "parentId": "root-hardware-electronics-other-lists"
+            },
+            {
               "id": "root-hardware-electronics-other-lists-pwnkitteh-insanelycheapelectronics",
               "title": "PwnKitteh/InsanelyCheapElectronics",
               "kind": "repo",
@@ -10824,12 +11112,12 @@
               "sourceRepo": "kitspace/awesome-electronics",
               "depth": 2,
               "children": [],
-              "stars": 1049,
-              "forks": 122,
+              "stars": 1055,
+              "forks": 123,
               "language": null,
               "license": null,
               "topics": [],
-              "updated": "2026-12-19T01:37:58Z",
+              "updated": "2026-12-27T01:06:53Z",
               "pushed": "2024-01-04T03:35:24Z",
               "awesome": true,
               "path": [
@@ -10876,7 +11164,7 @@
               "sourceRepo": "kitspace/awesome-electronics",
               "depth": 2,
               "children": [],
-              "stars": 369,
+              "stars": 368,
               "forks": 22,
               "language": null,
               "license": null,
@@ -10887,7 +11175,7 @@
                 "icestorm",
                 "lattice-fpga"
               ],
-              "updated": "2026-12-05T02:38:35Z",
+              "updated": "2026-12-21T20:18:59Z",
               "pushed": "2026-09-27T19:14:13Z",
               "awesome": true,
               "path": [
@@ -10940,8 +11228,8 @@
               "sourceRepo": "kitspace/awesome-electronics",
               "depth": 2,
               "children": [],
-              "stars": 1159,
-              "forks": 84,
+              "stars": 1168,
+              "forks": 90,
               "language": null,
               "license": "CC0-1.0",
               "topics": [
@@ -10951,7 +11239,7 @@
                 "open-hardware",
                 "open-source-hardware"
               ],
-              "updated": "2026-12-20T03:31:10Z",
+              "updated": "2026-12-27T02:55:44Z",
               "pushed": "2026-11-30T16:01:15Z",
               "awesome": true,
               "path": [
@@ -10972,8 +11260,8 @@
               "sourceRepo": "kitspace/awesome-electronics",
               "depth": 2,
               "children": [],
-              "stars": 402,
-              "forks": 72,
+              "stars": 408,
+              "forks": 74,
               "language": null,
               "license": null,
               "topics": [
@@ -10981,7 +11269,7 @@
                 "open-source",
                 "power-electronics"
               ],
-              "updated": "2026-12-16T15:21:23Z",
+              "updated": "2026-12-24T18:20:21Z",
               "pushed": "2026-11-24T08:09:41Z",
               "awesome": true,
               "path": [
@@ -11134,8 +11422,8 @@
           "parentId": "root-hardware-electronics"
         }
       ],
-      "stars": 8480,
-      "forks": 567,
+      "stars": 8516,
+      "forks": 576,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -11148,8 +11436,8 @@
         "kicad",
         "pcb"
       ],
-      "updated": "2026-12-20T00:56:29Z",
-      "pushed": "2026-11-30T14:01:07Z",
+      "updated": "2026-12-27T07:59:59Z",
+      "pushed": "2026-12-22T12:22:21Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -11543,7 +11831,7 @@
           "parentId": "root-hardware-bluetooth-beacons"
         }
       ],
-      "stars": 962,
+      "stars": 961,
       "forks": 109,
       "language": null,
       "license": null,
@@ -11555,7 +11843,7 @@
         "eddystone-url",
         "ibeacon"
       ],
-      "updated": "2026-12-15T08:59:28Z",
+      "updated": "2026-12-23T19:28:40Z",
       "pushed": "2019-05-03T11:40:22Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -19956,8 +20244,8 @@
               "sourceRepo": "beardicus/awesome-plotters",
               "depth": 2,
               "children": [],
-              "stars": 1864,
-              "forks": 111,
+              "stars": 1867,
+              "forks": 110,
               "language": null,
               "license": null,
               "topics": [
@@ -19970,7 +20258,7 @@
                 "vjing",
                 "vvvv"
               ],
-              "updated": "2026-12-18T18:36:47Z",
+              "updated": "2026-12-24T02:01:51Z",
               "pushed": "2024-06-04T08:35:54Z",
               "awesome": true,
               "path": [
@@ -19991,8 +20279,8 @@
               "sourceRepo": "beardicus/awesome-plotters",
               "depth": 2,
               "children": [],
-              "stars": 15752,
-              "forks": 1048,
+              "stars": 15784,
+              "forks": 1049,
               "language": "HTML",
               "license": null,
               "topics": [
@@ -20014,7 +20302,7 @@
                 "shaders",
                 "webgl"
               ],
-              "updated": "2026-12-20T03:29:14Z",
+              "updated": "2026-12-27T07:43:48Z",
               "pushed": "2026-07-21T15:01:30Z",
               "awesome": true,
               "path": [
@@ -20066,8 +20354,8 @@
           "parentId": "root-hardware-plotters"
         }
       ],
-      "stars": 1504,
-      "forks": 107,
+      "stars": 1505,
+      "forks": 108,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -20085,7 +20373,7 @@
         "roland-plotters",
         "vector-graphics"
       ],
-      "updated": "2026-12-18T01:12:43Z",
+      "updated": "2026-12-27T03:02:01Z",
       "pushed": "2025-12-03T21:39:31Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -27155,6 +27443,34 @@
                       "parentId": "root-hardware-lidar-algorithms-simultaneous-localization-and-mapping-slam-and-lidar-based-odometry-and-or-mapping-loam-mola"
                     },
                     {
+                      "id": "root-hardware-lidar-algorithms-simultaneous-localization-and-mapping-slam-and-lidar-based-odometry-and-or-mapping-loam-mola-documentation",
+                      "title": "Documentation",
+                      "kind": "topic",
+                      "repo": "",
+                      "url": "",
+                      "description": "",
+                      "external": false,
+                      "sourceRepo": "szenergy/awesome-lidar",
+                      "depth": 4,
+                      "children": [],
+                      "stars": 0,
+                      "forks": 0,
+                      "language": null,
+                      "license": null,
+                      "topics": [],
+                      "updated": null,
+                      "pushed": null,
+                      "awesome": false,
+                      "path": [
+                        "LIDAR",
+                        "Algorithms",
+                        "Simultaneous localization and mapping SLAM and LIDAR-based odometry and or mapping LOAM",
+                        "MOLA",
+                        "Documentation"
+                      ],
+                      "parentId": "root-hardware-lidar-algorithms-simultaneous-localization-and-mapping-slam-and-lidar-based-odometry-and-or-mapping-loam-mola"
+                    },
+                    {
                       "id": "root-hardware-lidar-algorithms-simultaneous-localization-and-mapping-slam-and-lidar-based-odometry-and-or-mapping-loam-mola-youtube-video",
                       "title": "YouTube video",
                       "kind": "topic",
@@ -29688,8 +30004,8 @@
           "parentId": "root-hardware-lidar"
         }
       ],
-      "stars": 1393,
-      "forks": 148,
+      "stars": 1394,
+      "forks": 153,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -29708,8 +30024,8 @@
         "szegyetem",
         "szenergy"
       ],
-      "updated": "2026-12-19T22:27:29Z",
-      "pushed": "2026-12-17T08:39:01Z",
+      "updated": "2026-12-22T04:33:22Z",
+      "pushed": "2026-12-21T10:52:05Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -30111,8 +30427,8 @@
           "parentId": "root-hardware-open-hardware"
         }
       ],
-      "stars": 1159,
-      "forks": 84,
+      "stars": 1168,
+      "forks": 90,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -30122,7 +30438,7 @@
         "open-hardware",
         "open-source-hardware"
       ],
-      "updated": "2026-12-20T03:31:10Z",
+      "updated": "2026-12-27T02:55:44Z",
       "pushed": "2026-11-30T16:01:15Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -32140,8 +32456,8 @@
           "parentId": "root-hardware-ads-b"
         }
       ],
-      "stars": 409,
-      "forks": 50,
+      "stars": 408,
+      "forks": 55,
       "language": "HTML",
       "license": "CC0-1.0",
       "topics": [
@@ -32152,7 +32468,7 @@
         "resources",
         "tools"
       ],
-      "updated": "2026-12-16T02:41:59Z",
+      "updated": "2026-12-21T19:50:07Z",
       "pushed": "2026-11-01T09:01:03Z",
       "awesome": true,
       "readmeStatus": "expanded",
@@ -32967,7 +33283,7 @@
           "parentId": "root-hardware-flying-fpv"
         }
       ],
-      "stars": 739,
+      "stars": 743,
       "forks": 73,
       "language": null,
       "license": "CC0-1.0",
@@ -32984,7 +33300,7 @@
         "uav",
         "vtol"
       ],
-      "updated": "2026-12-19T16:43:42Z",
+      "updated": "2026-12-23T09:47:54Z",
       "pushed": "2026-03-06T11:49:48Z",
       "awesome": true,
       "readmeStatus": "expanded",

@@ -3481,6 +3481,32 @@
           "url": "https://github.com/rockerboo/awesome-neovim#ai",
           "children": [
             {
+              "id": "root-editors-neovim-ai-dusk1644-agent-buffer-nvim",
+              "title": "dusk1644/agent-buffer.nvim",
+              "kind": "repo",
+              "repo": "dusk1644/agent-buffer.nvim",
+              "url": "https://github.com/dusk1644/agent-buffer.nvim",
+              "description": "Run any CLI agent as a native terminal buffer, with built-in agent-to-agent messaging and coordination.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "AI",
+                "dusk1644/agent-buffer.nvim"
+              ],
+              "parentId": "root-editors-neovim-ai"
+            },
+            {
               "id": "root-editors-neovim-ai-coder-claudecode-nvim",
               "title": "coder/claudecode.nvim",
               "kind": "repo",
@@ -4259,32 +4285,6 @@
                 "Neovim",
                 "AI",
                 "milanglacier/minuet-ai.nvim"
-              ],
-              "parentId": "root-editors-neovim-ai"
-            },
-            {
-              "id": "root-editors-neovim-ai-pyman666-agent-buffer-nvim",
-              "title": "pyman666/agent-buffer.nvim",
-              "kind": "repo",
-              "repo": "pyman666/agent-buffer.nvim",
-              "url": "https://github.com/pyman666/agent-buffer.nvim",
-              "description": "Run any CLI coding agent as a native terminal buffer.",
-              "external": false,
-              "sourceRepo": "rockerboo/awesome-neovim",
-              "depth": 2,
-              "children": [],
-              "stars": 0,
-              "forks": 0,
-              "language": null,
-              "license": null,
-              "topics": [],
-              "updated": null,
-              "pushed": null,
-              "awesome": false,
-              "path": [
-                "Neovim",
-                "AI",
-                "pyman666/agent-buffer.nvim"
               ],
               "parentId": "root-editors-neovim-ai"
             },
@@ -5117,6 +5117,58 @@
                 "Neovim",
                 "AI",
                 "folke/sidekick.nvim"
+              ],
+              "parentId": "root-editors-neovim-ai"
+            },
+            {
+              "id": "root-editors-neovim-ai-drealform-contrepoint-nvim",
+              "title": "drealform/contrepoint.nvim",
+              "kind": "repo",
+              "repo": "drealform/contrepoint.nvim",
+              "url": "https://github.com/drealform/contrepoint.nvim",
+              "description": "Apply AI-generated code from the Contrepoint app one change at a time, so you understand and decide what lands.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "AI",
+                "drealform/contrepoint.nvim"
+              ],
+              "parentId": "root-editors-neovim-ai"
+            },
+            {
+              "id": "root-editors-neovim-ai-akythedev-iz-nvim",
+              "title": "akyTheDev/iz.nvim",
+              "kind": "repo",
+              "repo": "akythedev/iz.nvim",
+              "url": "https://github.com/akythedev/iz.nvim",
+              "description": "Review loop for AI coding agents: stage hunks to approve them, send line comments to the agent, and check its replies in the diff.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "AI",
+                "akyTheDev/iz.nvim"
               ],
               "parentId": "root-editors-neovim-ai"
             }
@@ -8310,6 +8362,33 @@
                     "Programming Languages Support",
                     "Markdown and LaTeX",
                     "ice345/markdown-table-wrap.nvim"
+                  ],
+                  "parentId": "root-editors-neovim-programming-languages-support-markdown-and-latex"
+                },
+                {
+                  "id": "root-editors-neovim-programming-languages-support-markdown-and-latex-winsdk-leaf-md-nvim",
+                  "title": "WINSDK/leaf-md.nvim",
+                  "kind": "repo",
+                  "repo": "winsdk/leaf-md.nvim",
+                  "url": "https://github.com/winsdk/leaf-md.nvim",
+                  "description": "Terminal Markdown reader following the style from leaf, with block-letter headings, math formulas, Mermaid diagrams, and images through the kitty graphics protocol.",
+                  "external": false,
+                  "sourceRepo": "rockerboo/awesome-neovim",
+                  "depth": 3,
+                  "children": [],
+                  "stars": 0,
+                  "forks": 0,
+                  "language": null,
+                  "license": null,
+                  "topics": [],
+                  "updated": null,
+                  "pushed": null,
+                  "awesome": false,
+                  "path": [
+                    "Neovim",
+                    "Programming Languages Support",
+                    "Markdown and LaTeX",
+                    "WINSDK/leaf-md.nvim"
                   ],
                   "parentId": "root-editors-neovim-programming-languages-support-markdown-and-latex"
                 }
@@ -14040,11 +14119,11 @@
               "parentId": "root-editors-neovim-colorscheme"
             },
             {
-              "id": "root-editors-neovim-colorscheme-pyman666-loong-nvim",
-              "title": "pyman666/loong.nvim",
+              "id": "root-editors-neovim-colorscheme-dusk1644-loong-nvim",
+              "title": "dusk1644/loong.nvim",
               "kind": "repo",
-              "repo": "pyman666/loong.nvim",
-              "url": "https://github.com/pyman666/loong.nvim",
+              "repo": "dusk1644/loong.nvim",
+              "url": "https://github.com/dusk1644/loong.nvim",
               "description": "[TS][LSP][L/D][Lua] Traditional Chinese Han-style colorscheme.",
               "external": false,
               "sourceRepo": "rockerboo/awesome-neovim",
@@ -14061,7 +14140,33 @@
               "path": [
                 "Neovim",
                 "Colorscheme",
-                "pyman666/loong.nvim"
+                "dusk1644/loong.nvim"
+              ],
+              "parentId": "root-editors-neovim-colorscheme"
+            },
+            {
+              "id": "root-editors-neovim-colorscheme-vishnupeas-patagonia-nvim",
+              "title": "vishnupeas/patagonia.nvim",
+              "kind": "repo",
+              "repo": "vishnupeas/patagonia.nvim",
+              "url": "https://github.com/vishnupeas/patagonia.nvim",
+              "description": "[TS][LSP][L/D][Lua] Purple colorscheme with gold accents, with a matching lualine theme.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "Colorscheme",
+                "vishnupeas/patagonia.nvim"
               ],
               "parentId": "root-editors-neovim-colorscheme"
             },
@@ -16272,6 +16377,32 @@
                 "Neovim",
                 "Colorscheme",
                 "thesimonho/kanagawa-paper"
+              ],
+              "parentId": "root-editors-neovim-colorscheme"
+            },
+            {
+              "id": "root-editors-neovim-colorscheme-karawangdev-karawang-theme",
+              "title": "karawangdev/Karawang-theme",
+              "kind": "repo",
+              "repo": "karawangdev/karawang-theme",
+              "url": "https://github.com/karawangdev/karawang-theme",
+              "description": "[TS][LSP][L/D][Lua] Dual-climate colorscheme inspired by Karawang geography.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "Colorscheme",
+                "karawangdev/Karawang-theme"
               ],
               "parentId": "root-editors-neovim-colorscheme"
             },
@@ -20844,6 +20975,32 @@
                 "hawknewton/matrix-splash.nvim"
               ],
               "parentId": "root-editors-neovim-startup"
+            },
+            {
+              "id": "root-editors-neovim-startup-shellheim-ashaar-nvim",
+              "title": "shellheim/ashaar.nvim",
+              "kind": "repo",
+              "repo": "shellheim/ashaar.nvim",
+              "url": "https://github.com/shellheim/ashaar.nvim",
+              "description": "Random Urdu couplets in Roman script for the footer of an alpha start screen.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "Startup",
+                "shellheim/ashaar.nvim"
+              ],
+              "parentId": "root-editors-neovim-startup"
             }
           ],
           "stars": 0,
@@ -24292,6 +24449,32 @@
               "parentId": "root-editors-neovim-utility"
             },
             {
+              "id": "root-editors-neovim-utility-unirate-api-unirate-nvim",
+              "title": "UniRate-API/unirate.nvim",
+              "kind": "repo",
+              "repo": "unirate-api/unirate.nvim",
+              "url": "https://github.com/unirate-api/unirate.nvim",
+              "description": "Convert currencies and look up live exchange rates, or replace the number under the cursor with its converted amount, using the UniRate API.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "Utility",
+                "UniRate-API/unirate.nvim"
+              ],
+              "parentId": "root-editors-neovim-utility"
+            },
+            {
               "id": "root-editors-neovim-utility-csv-files",
               "title": "CSV Files",
               "kind": "section",
@@ -26548,6 +26731,32 @@
               "parentId": "root-editors-neovim-test"
             },
             {
+              "id": "root-editors-neovim-test-ajmal-amirzad-neotest-kotlin",
+              "title": "ajmal-amirzad/neotest-kotlin",
+              "kind": "repo",
+              "repo": "ajmal-amirzad/neotest-kotlin",
+              "url": "https://github.com/ajmal-amirzad/neotest-kotlin",
+              "description": "Neotest adapter for running and debugging Kotlin's Kotest, kotlin.test and JUnit tests in Gradle and Maven projects.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "Test",
+                "ajmal-amirzad/neotest-kotlin"
+              ],
+              "parentId": "root-editors-neovim-test"
+            },
+            {
               "id": "root-editors-neovim-test-mr-u0b0dy-crazy-coverage-nvim",
               "title": "mr-u0b0dy/crazy-coverage.nvim",
               "kind": "repo",
@@ -28488,6 +28697,32 @@
                 "Neovim",
                 "Neovim Lua Development",
                 "jrop/morph.nvim"
+              ],
+              "parentId": "root-editors-neovim-neovim-lua-development"
+            },
+            {
+              "id": "root-editors-neovim-neovim-lua-development-olimorris-agentsdk-nvim",
+              "title": "olimorris/agentsdk.nvim",
+              "kind": "repo",
+              "repo": "olimorris/agentsdk.nvim",
+              "url": "https://github.com/olimorris/agentsdk.nvim",
+              "description": "SDK for connecting plugins to LLMs and agents, over HTTP and ACP.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "Neovim Lua Development",
+                "olimorris/agentsdk.nvim"
               ],
               "parentId": "root-editors-neovim-neovim-lua-development"
             }
@@ -30722,32 +30957,6 @@
                 "Neovim",
                 "Motion",
                 "smoka7/hop.nvim"
-              ],
-              "parentId": "root-editors-neovim-motion"
-            },
-            {
-              "id": "root-editors-neovim-motion-ggandor-lightspeed-nvim",
-              "title": "ggandor/lightspeed.nvim",
-              "kind": "repo",
-              "repo": "ggandor/lightspeed.nvim",
-              "url": "https://github.com/ggandor/lightspeed.nvim",
-              "description": "A Sneak-like plugin offering unparalleled navigation speed via ahead-of-time displayed labels, that eliminate the pause between entering the search pattern and selecting the target.",
-              "external": false,
-              "sourceRepo": "rockerboo/awesome-neovim",
-              "depth": 2,
-              "children": [],
-              "stars": 0,
-              "forks": 0,
-              "language": null,
-              "license": null,
-              "topics": [],
-              "updated": null,
-              "pushed": null,
-              "awesome": false,
-              "path": [
-                "Neovim",
-                "Motion",
-                "ggandor/lightspeed.nvim"
               ],
               "parentId": "root-editors-neovim-motion"
             },
@@ -34961,6 +35170,32 @@
                 "Neovim",
                 "Editing Support",
                 "LongYinStudio/suda.nvim"
+              ],
+              "parentId": "root-editors-neovim-editing-support"
+            },
+            {
+              "id": "root-editors-neovim-editing-support-neur1n-mcursor-nvim",
+              "title": "neur1n/mcursor.nvim",
+              "kind": "repo",
+              "repo": "neur1n/mcursor.nvim",
+              "url": "https://github.com/neur1n/mcursor.nvim",
+              "description": "Extend native multicursor editing with commands to mark or skip search matches.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "Editing Support",
+                "neur1n/mcursor.nvim"
               ],
               "parentId": "root-editors-neovim-editing-support"
             },
@@ -39878,6 +40113,32 @@
                 "clang-engineer/dadbod-vertica.nvim"
               ],
               "parentId": "root-editors-neovim-database"
+            },
+            {
+              "id": "root-editors-neovim-database-luigimorel-schemalint-nvim",
+              "title": "luigimorel/schemalint.nvim",
+              "kind": "repo",
+              "repo": "luigimorel/schemalint.nvim",
+              "url": "https://github.com/luigimorel/schemalint.nvim",
+              "description": "An adapter for schemalint, the PostgreSQL database-schema linter.",
+              "external": false,
+              "sourceRepo": "rockerboo/awesome-neovim",
+              "depth": 2,
+              "children": [],
+              "stars": 0,
+              "forks": 0,
+              "language": null,
+              "license": null,
+              "topics": [],
+              "updated": null,
+              "pushed": null,
+              "awesome": false,
+              "path": [
+                "Neovim",
+                "Database",
+                "luigimorel/schemalint.nvim"
+              ],
+              "parentId": "root-editors-neovim-database"
             }
           ],
           "stars": 0,
@@ -41418,7 +41679,7 @@
                     "nix-flake"
                   ],
                   "updated": "2026-12-11T13:00:24Z",
-                  "pushed": "2026-12-19T20:33:33Z",
+                  "pushed": "2026-12-26T21:08:07Z",
                   "awesome": true,
                   "path": [
                     "Neovim",
@@ -42389,8 +42650,8 @@
           "parentId": "root-editors-neovim"
         }
       ],
-      "stars": 21677,
-      "forks": 1121,
+      "stars": 21695,
+      "forks": 1140,
       "language": "Shell",
       "license": "CC0-1.0",
       "topics": [
@@ -42400,8 +42661,8 @@
         "neovim-plugins",
         "nvim-lua"
       ],
-      "updated": "2026-12-20T06:52:40Z",
-      "pushed": "2026-12-19T20:01:18Z",
+      "updated": "2026-12-27T03:11:20Z",
+      "pushed": "2026-12-27T07:31:29Z",
       "awesome": true,
       "readmeStatus": "expanded",
       "path": [
@@ -42420,15 +42681,15 @@
       "sourceRepo": "sindresorhus/awesome",
       "depth": 1,
       "children": [],
-      "stars": 9444,
-      "forks": 605,
+      "stars": 9440,
+      "forks": 607,
       "language": null,
       "license": "Unlicense",
       "topics": [
         "awesome-list",
         "emacs"
       ],
-      "updated": "2026-12-19T16:45:00Z",
+      "updated": "2026-12-26T05:09:51Z",
       "pushed": "2026-09-02T15:57:43Z",
       "awesome": true,
       "readmeStatus": "empty",
@@ -48899,8 +49160,8 @@
           "parentId": "root-editors-visual-studio-code"
         }
       ],
-      "stars": 29317,
-      "forks": 1477,
+      "stars": 29320,
+      "forks": 1481,
       "language": "JavaScript",
       "license": "CC0-1.0",
       "topics": [
@@ -48916,7 +49177,7 @@
         "vscode-extension",
         "vscode-theme"
       ],
-      "updated": "2026-12-20T04:38:18Z",
+      "updated": "2026-12-27T01:22:50Z",
       "pushed": "2026-06-21T09:36:55Z",
       "awesome": true,
       "readmeStatus": "expanded",
